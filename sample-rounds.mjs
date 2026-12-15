@@ -15,7 +15,7 @@ const js = readFileSync(new URL("./data.js", import.meta.url), "utf8")
 const towns = JSON.parse(js.replace("window.TOWN_QUIZ_DATA = ", "").replace(/;\s*$/, ""));
 
 const SPECIFIC = new Set(["namedFor", "demonym", "nickname", "motto", "homeOf", "birthplace", "countySeat"]);
-const EARLY = new Set(["county", "settled", "established", "population", "elevation"]);
+const EARLY = new Set(["county", "established", "population", "elevation"]);
 
 // How many of the answer's clue values does the decoy also carry?
 const sharedCount = (a, b) => {

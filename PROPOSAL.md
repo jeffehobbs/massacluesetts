@@ -41,6 +41,17 @@ cleanly in the prose. Effects: distribution now 4–11 per town (mode 5);
 towns with at least one distinguishing clue rose 134 → 149 (weak 217 →
 202). §3.1 rows 15–19 are the additions.
 
+**Revision 4 (Dec 2026, playtest feedback):** the `settled` and
+`established` clues are merged into one — "settled and incorporated should
+be part of the same clue." Towns with distinct years now show "First
+settled in 1726; established in 1761."; settle = incorporate towns keep the
+single-year "Incorporated in 1635." The `settled` type is deleted; the
+merged clue carries a composite value (both years) for twin-matching.
+Effects: 329 towns lost one clue — distribution 3–10 per town (mode 4);
+the two floor towns with distinct years and no plain Elevation row (Great
+Barrington, Provincetown) sit at 3 clues and still clear the gate
+(MIN_CLUES 4 → 3). Weak count unchanged (202).
+
 ---
 
 ## 1. Concept
@@ -85,8 +96,8 @@ Identical pacing to Personal Life (proven on iOS, PWA-installable):
   in `localStorage`, end screen as a fake Wikipedia article with an
   `.infobox` result table. All of this lifts directly.
 
-A round uses **all** of a town's clues (measured, rev 3: 4–11 per town;
-198 of 351 towns have exactly 5), revealed generic → specific. The player
+A round uses **all** of a town's clues (measured, rev 4: 3–10 per town;
+200 of 351 towns have exactly 4), revealed generic → specific. The player
 never sees a "clue budget" — the tension is how long they can resist
 guessing.
 
@@ -105,8 +116,8 @@ own article — richer, but variable).
 | 1 | ~~`official` — city vs. town~~ *(removed, rev 2 — arbitrary)* | list | — | — |
 | 2 | `county` + region | list | 100% | "Sits in Berkshire County, in western Massachusetts." |
 | 3 | ~~`gov` — form of government~~ *(removed, rev 2 — arbitrary)* | list | — | — |
-| 4 | `settled` — first settlement year | article | 94%\* | "First settled in 1634." |
-| 5 | `established` — incorporation year | list | 100% | "Incorporated in 1646." |
+| 4 | `established` — settled + incorporation years | article + list | 100% | "First settled in 1634; incorporated in 1668." |
+| ~~5~~ | ~~`settled` — first settlement year~~ | ~~article~~ | — | *removed, rev 4 — merged into row 4* |
 | 6 | `population` — 2020 census tier | list | 100% | "Between 20,000 and 50,000 people call this place home." |
 | 7 | `elevation` | article | 99% | "Sits about 180 feet above sea level." |
 | 8 | `countySeat` | list | 5% (17 towns) | "Serves as the county seat of Essex County." |
@@ -122,62 +133,59 @@ own article — richer, but variable).
 | 18 | `college` — institution in the lead | article | 2.6% (9 towns) | "Home to Harvard University." (Cambridge) |
 | 19 | `popCulture` — hand-curated pop-culture tie | article | 3.7% (13 towns) | "The Fig Newton cookie is named after this city." (Newton) |
 
-\* 343 towns carry a "Settled" row; 14 of them settle and incorporate in the
-same year, where the clue would duplicate `established`, so it's suppressed.
-8 towns have no "Settled" row at all.
 † The first crawl found 0 nickname/motto rows — an extractor bug: these live
 in `<td>` full-data rows (Lenox's motto is exactly one), not the `<th>` label
 rows the first extractor expected. The fixed extractor's second crawl
 recaptures 59 nicknames and 41 mottos; the values still need the §6 human
 pass (the cells carry Wikipedia-side noise).
 
-Types 11–14 are **review-flagged** — 137 clues in total. The nickname/motto
-cells are machine-cleaned (quotes, language tags, translation glosses) but
-noisy at the margins (§6); the lead-paragraph regexes are good but not
-perfect ("Is home to the Charles River" — Newton — is technically true and
-quiz-useless). 61 articles say "home of/home to" in the lead; only 35
-survive the strict present-tense capture. The curation workflow (§6) puts
-all of these through a human pass before shipping; the game can launch on
-types 1–10 alone.
+Six types are **review-flagged** — 147 clues in total (rev 3): nickname,
+motto, homeOf, birthplace, firsts, college. The nickname/motto cells are
+machine-cleaned (quotes, language tags, translation glosses) but noisy at
+the margins (§6); the lead-paragraph regexes are good but not perfect ("Is
+home to the Charles River" — Newton — is technically true and quiz-useless).
+The curation workflow (§6) puts all of these through a human pass before
+shipping; the curated maps (etymology, popCulture, BIRTHPLACE_EXTRA) are
+hand-verified and unflagged.
 
 ### 3.2 Why this mix works
 
-- **Every town clears the bar.** Guaranteed list facts (1, 2, 3, 5, 6) plus
-  near-universal article facts (4, 7) give every town ≥6 clues. The curation
-  gate (≥6 total, ≥1 article-derived) includes **351 of 351 towns**. The 9
-  towns sitting exactly at the 6-clue floor (Hopkinton, Uxbridge, Dighton,
-  Great Barrington, Rockport, Newbury, Provincetown, Wellfleet, Buckland)
-  are cases where the settled clue dedupes away or is missing and/or the
-  infobox lacks a plain Elevation row. Concord was on this floor in the
-  first crawl; the re-crawl's motto clue — "Quam Firma Res Concordia" —
-  lifted it off.
+- **Every town clears the bar.** Guaranteed list facts (county, established,
+  population) plus near-universal article facts (elevation, the merged
+  settled/incorporated clue) give every town ≥3 clues. The curation gate
+  (≥3 total, ≥1 article-derived) includes **351 of 351 towns**. The 2 towns
+  at the 3-clue floor (Great Barrington, Provincetown) have distinct
+  settlement years and no plain Elevation row. Concord was on the rev-1
+  floor; the re-crawl's motto clue — "Quam Firma Res Concordia" — lifted
+  it off.
 - **The ladder is real, and its rungs are measured.** The early clues are
-  true of dozens of towns each — 292 share "officially a town", 260 share
-  the open-town-meeting gov clue, 86 share the 10–20k population tier, 60
-  share Worcester County, 59 share "city", 54 share Middlesex County —
+  true of dozens of towns each — 86 share the 10–20k population tier, 60
+  share Worcester County, 54 share Middlesex County —
   while years discriminate harder (165 distinct incorporation years across
   351 towns, though 1775 alone accounts for 35) and elevations give 189
   distinct values. `namedFor`/`demonym`/`nickname`/`motto`/`homeOf` are
   usually true of exactly one town. Guessing on clue 1 is a 1-in-3 coin
   flip with extra steps; waiting for clue 8 is nearly knowing the answer.
   That gradient is exactly what makes the 5→1 scoring honest.
-- **Honest caveat: most rounds still ride the universal ladder.** Only 146
+- **Honest caveat: most rounds still ride the universal ladder.** Only 149
   of 351 towns (42%) carry at least one *distinguishing* clue (county seat,
-  namesake, demonym, nickname, motto, "home to", birthplace). The other 205
-  rounds resolve on county → gov → years → tier → elevation — still
-  diagnostic, just less flavorful. The curator flags those towns `weak` and
-  the round sampler caps weak rounds at ≤4 per game. The second crawl
-  already lifted this rate from 26% to 42% via nickname/motto recapture;
-  the §3.3 sources are the next lift.
-- **Massachusetts flavor is the hook.** The `gov` clue is the surprise
-  factor: 260 of 351 municipalities (74%) run **open town meetings** —
-  residents vote on budgets in person, one day a year. Players who think
-  they know New England get to discover how weirdly direct local government
-  is. The city/town distinction (clue 1) is another: MA has 59 "cities",
-  most of them the size of Andover (36k) — Framingham became a city in 2018
-  largely for state-aid reasons, and Amherst — home of Amherst College — is
-  officially a city too (verified in both the municipality list and its
-  article).
+  namesake, demonym, nickname, motto, "home to", birthplace, plus the rev-3
+  firsts / college / pop-culture / etymology facts). The other 202 rounds
+  resolve on county → years → tier → elevation — still diagnostic, just
+  less flavorful. The curator flags those towns `weak` and the round sampler
+  caps weak rounds at ≤4 per game. The second crawl lifted this rate from
+  26% to 42% via nickname/motto recapture, and rev 3's five new clue types
+  added the rest.
+- **Massachusetts flavor is the hook.** 260 of 351 municipalities (74%) run
+  **open town meetings** — residents vote on budgets in person, one day a
+  year; add the 32 representative-town-meeting towns and every municipality
+  outside the 59 cities runs some form of town meeting. The rev-1 `gov`
+  clue surfaced this and was cut in rev 2 as dry, but the city/town split
+  still shapes the game invisibly: the decoy picker never offers a town as
+  an option against a city answer, and the city/town quirks (Framingham
+  became a city in 2018 largely for state-aid reasons; Amherst — home of
+  Amherst College — is officially a city) stay in the trivia file, not the
+  clues.
 - **Namesakes are the rare spice.** 48 towns (14%) carry a `namedFor` fact,
   and they're delightful: Boston ← Boston (Lincolnshire); Worcester ←
   Worcester (Worcestershire); Springfield ← Springfield (Essex); Lowell ←
@@ -461,11 +469,10 @@ rounds like Lenox's from a statistics lesson into a reveal.
    twin rule + shared-value index handle the pathological cases; the
    curator report is the safety net.
 2. **Thin articles — solved, with a floor.** The ≥1-article-clue gate admits
-   all 351 towns. The 9 towns at the 6-clue floor (Hopkinton, Uxbridge,
-   Dighton, Great Barrington, Rockport, Newbury, Provincetown, Wellfleet,
-   Buckland) resolve purely on years + elevation + tier; playable but bland,
-   hence the weak-round cap (§5). If playtesting shows the floor rounds feel
-   arbitrary, hand-curate a settled year from their History sections via the
+   all 351 towns. The 2 towns at the 3-clue floor (Great Barrington,
+   Provincetown) resolve purely on years + tier; playable but bland, hence
+   the weak-round cap (§5). If playtesting shows the floor rounds feel
+   arbitrary, hand-curate a fact from their Geography sections via the
    overrides table.
 3. **Wikipedia drift and errors.** Infobox labels vary ("ZIP Code"/"ZIP
    Codes", "Area code"/"Area code(s)", en-dash "Mayor–council"). The
@@ -475,12 +482,12 @@ rounds like Lenox's from a statistics lesson into a reveal.
    is what the human review pass (§6) is for. Re-crawl annually or when
    the game stalls.
 4. **Obscure-town fairness.** 58% of towns carry no distinguishing clue
-   (§3.2) — rounds about them resolve on elevation + years. Acceptable: the
-   years are exact (165 distinct incorporation years across the state) and
-   Timerless mode exists for exactly these. The ≤4-weak-round cap trades
-   pool breadth for round quality — 6 of 10 rounds would come from the 146
-   distinguishing-clue towns; loosen the cap if playtesting wants more
-   obscurity.
+   (§3.2) — rounds about them resolve on years, tier and elevation.
+   Acceptable: the years are exact (165 distinct incorporation years across
+   the state) and Timerless mode exists for exactly these. The ≤4-weak-round
+   cap trades pool breadth for round quality — 6 of 10 rounds would come
+   from the 149 distinguishing-clue towns; loosen the cap if playtesting
+   wants more obscurity.
 5. **Name collisions across the state.** There are multiple towns named
    for the same English places, and near-duplicate names (West
    Springfield / Springfield; North Andover / Andover / North Reading…).

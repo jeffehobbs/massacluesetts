@@ -39,7 +39,7 @@
 
   // Early clues should AGREE with the decoys (no free 5-point guesses);
   // late specific clues should DIVERGE (the round resolves on them).
-  const EARLY = new Set(["county", "settled", "established", "population", "elevation"]);
+  const EARLY = new Set(["county", "established", "population", "elevation"]);
 
   const differsOn = (a, b) => {
     const bv = new Map(b.clues.map((c) => [c.type, c.value]));

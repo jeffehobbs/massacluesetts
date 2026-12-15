@@ -20,15 +20,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1625",
-    "value": "1625",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1630",
-    "value": "1630",
+    "text": "First settled in 1625; incorporated in 1630",
+    "value": "1625-1630",
     "review": false
    },
    {
@@ -100,15 +94,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1673",
-    "value": "1673",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1722",
-    "value": "1722",
+    "text": "First settled in 1673; incorporated in 1722",
+    "value": "1673-1722",
     "review": false
    },
    {
@@ -230,15 +218,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1630",
-    "value": "1630",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1636",
-    "value": "1636",
+    "text": "First settled in 1630; incorporated in 1636",
+    "value": "1630-1636",
     "review": false
    },
    {
@@ -310,15 +292,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1652",
-    "value": "1652",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1826",
-    "value": "1826",
+    "text": "First settled in 1652; incorporated in 1826",
+    "value": "1652-1826",
     "review": false
    },
    {
@@ -384,15 +360,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1700",
-    "value": "1700",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1821",
-    "value": "1821",
+    "text": "First settled in 1700; incorporated in 1821",
+    "value": "1700-1821",
     "review": false
    },
    {
@@ -446,15 +416,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1625",
-    "value": "1625",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1792",
-    "value": "1792",
+    "text": "First settled in 1625; incorporated in 1792",
+    "value": "1625-1792",
     "review": false
    },
    {
@@ -576,15 +540,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1652",
-    "value": "1652",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1787",
-    "value": "1787",
+    "text": "First settled in 1652; incorporated in 1787",
+    "value": "1652-1787",
     "review": false
    },
    {
@@ -638,15 +596,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1670",
-    "value": "1670",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1803",
-    "value": "1803",
+    "text": "First settled in 1670; incorporated in 1803",
+    "value": "1670-1803",
     "review": false
    },
    {
@@ -682,15 +634,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1655",
-    "value": "1655",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1847",
-    "value": "1847",
+    "text": "First settled in 1655; incorporated in 1847",
+    "value": "1655-1847",
     "review": false
    },
    {
@@ -750,15 +696,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1630",
-    "value": "1630",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1688",
-    "value": "1688",
+    "text": "First settled in 1630; established in 1688",
+    "value": "1630-1688",
     "review": false
    },
    {
@@ -806,15 +746,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1629",
-    "value": "1629",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1842",
-    "value": "1842",
+    "text": "First settled in 1629; incorporated in 1842",
+    "value": "1629-1842",
     "review": false
    },
    {
@@ -862,15 +796,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1650",
-    "value": "1650",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1700",
-    "value": "1700",
+    "text": "First settled in 1650; incorporated in 1700",
+    "value": "1650-1700",
     "review": false
    },
    {
@@ -906,15 +834,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1640",
-    "value": "1640",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1641",
-    "value": "1641",
+    "text": "First settled in 1640; incorporated in 1641",
+    "value": "1640-1641",
     "review": false
    },
    {
@@ -962,15 +884,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1640",
-    "value": "1640",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1649",
-    "value": "1649",
+    "text": "First settled in 1640; incorporated in 1649",
+    "value": "1640-1649",
     "review": false
    },
    {
@@ -1012,15 +928,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1634",
-    "value": "1634",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1738",
-    "value": "1738",
+    "text": "First settled in 1634; incorporated in 1738",
+    "value": "1634-1738",
     "review": false
    },
    {
@@ -1080,15 +990,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1638",
-    "value": "1638",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1705",
-    "value": "1705",
+    "text": "First settled in 1638; incorporated in 1705",
+    "value": "1638-1705",
     "review": false
    },
    {
@@ -1136,15 +1040,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1630",
-    "value": "1630",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1846",
-    "value": "1846",
+    "text": "First settled in 1630; incorporated in 1846",
+    "value": "1630-1846",
     "review": false
    },
    {
@@ -1366,15 +1264,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1622",
-    "value": "1622",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1635",
-    "value": "1635",
+    "text": "First settled in 1622; incorporated in 1635",
+    "value": "1622-1635",
     "review": false
    },
    {
@@ -1422,15 +1314,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1640",
-    "value": "1640",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1848",
-    "value": "1848",
+    "text": "First settled in 1640; established in 1848",
+    "value": "1640-1848",
     "review": false
    },
    {
@@ -1484,15 +1370,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1626",
-    "value": "1626",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1868",
-    "value": "1868",
+    "text": "First settled in 1626; established in 1868",
+    "value": "1626-1868",
     "review": false
    },
    {
@@ -1540,15 +1420,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1642",
-    "value": "1642",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1725",
-    "value": "1725",
+    "text": "First settled in 1642; incorporated in 1725",
+    "value": "1642-1725",
     "review": false
    },
    {
@@ -1590,15 +1464,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1630",
-    "value": "1630",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1870",
-    "value": "1870",
+    "text": "First settled in 1630; incorporated in 1870",
+    "value": "1630-1870",
     "review": false
    },
    {
@@ -1640,15 +1508,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1638",
-    "value": "1638",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1639",
-    "value": "1639",
+    "text": "First settled in 1638; incorporated in 1639",
+    "value": "1638-1639",
     "review": false
    },
    {
@@ -1696,15 +1558,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1634",
-    "value": "1634",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1694",
-    "value": "1694",
+    "text": "First settled in 1634; incorporated in 1694",
+    "value": "1634-1694",
     "review": false
    },
    {
@@ -1758,15 +1614,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1635",
-    "value": "1635",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1807",
-    "value": "1807",
+    "text": "First settled in 1635; incorporated in 1807",
+    "value": "1635-1807",
     "review": false
    },
    {
@@ -1876,15 +1726,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1752",
-    "value": "1752",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1761",
-    "value": "1761",
+    "text": "First settled in 1752; incorporated in 1761",
+    "value": "1752-1761",
     "review": false
    },
    {
@@ -1932,15 +1776,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1640",
-    "value": "1640",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1740",
-    "value": "1740",
+    "text": "First settled in 1640; incorporated in 1740",
+    "value": "1640-1740",
     "review": false
    },
    {
@@ -1982,15 +1820,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1626",
-    "value": "1626",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1668",
-    "value": "1668",
+    "text": "First settled in 1626; incorporated in 1668",
+    "value": "1626-1668",
     "review": false
    },
    {
@@ -2038,15 +1870,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1652",
-    "value": "1652",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1655",
-    "value": "1655",
+    "text": "First settled in 1652; incorporated in 1655",
+    "value": "1652-1655",
     "review": false
    },
    {
@@ -2094,15 +1920,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1730",
-    "value": "1730",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1764",
-    "value": "1764",
+    "text": "First settled in 1730; incorporated in 1764",
+    "value": "1730-1764",
     "review": false
    },
    {
@@ -2156,15 +1976,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1657",
-    "value": "1657",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1660",
-    "value": "1660",
+    "text": "First settled in 1657; incorporated in 1660",
+    "value": "1657-1660",
     "review": false
    },
    {
@@ -2206,15 +2020,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1640",
-    "value": "1640",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1642",
-    "value": "1642",
+    "text": "First settled in 1640; incorporated in 1642",
+    "value": "1640-1642",
     "review": false
    },
    {
@@ -2262,15 +2070,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1660",
-    "value": "1660",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1669",
-    "value": "1669",
+    "text": "First settled in 1660; incorporated in 1669",
+    "value": "1660-1669",
     "review": false
    },
    {
@@ -2318,15 +2120,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1624",
-    "value": "1624",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1739",
-    "value": "1739",
+    "text": "First settled in 1624; incorporated in 1739",
+    "value": "1624-1739",
     "review": false
    },
    {
@@ -2368,15 +2164,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1703",
-    "value": "1703",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1775",
-    "value": "1775",
+    "text": "First settled in 1703; established in 1775",
+    "value": "1703-1775",
     "review": false
    },
    {
@@ -2430,15 +2220,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1625",
-    "value": "1625",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1640",
-    "value": "1640",
+    "text": "First settled in 1625; incorporated in 1640",
+    "value": "1625-1640",
     "review": false
    },
    {
@@ -2474,15 +2258,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1722",
-    "value": "1722",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1727",
-    "value": "1727",
+    "text": "First settled in 1722; incorporated in 1727",
+    "value": "1722-1727",
     "review": false
    },
    {
@@ -2524,15 +2302,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1655",
-    "value": "1655",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1850",
-    "value": "1850",
+    "text": "First settled in 1655; established in 1850",
+    "value": "1655-1850",
     "review": false
    },
    {
@@ -2586,15 +2358,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1651",
-    "value": "1651",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1781",
-    "value": "1781",
+    "text": "First settled in 1651; incorporated in 1781",
+    "value": "1651-1781",
     "review": false
    },
    {
@@ -2636,15 +2402,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1634",
-    "value": "1634",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1646",
-    "value": "1646",
+    "text": "First settled in 1634; incorporated in 1646",
+    "value": "1634-1646",
     "review": false
    },
    {
@@ -2780,15 +2540,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1710",
-    "value": "1710",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1793",
-    "value": "1793",
+    "text": "First settled in 1710; incorporated in 1793",
+    "value": "1710-1793",
     "review": false
    },
    {
@@ -2830,15 +2584,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1642",
-    "value": "1642",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1713",
-    "value": "1713",
+    "text": "First settled in 1642; incorporated in 1713",
+    "value": "1642-1713",
     "review": false
    },
    {
@@ -2898,15 +2646,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1652",
-    "value": "1652",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1664",
-    "value": "1664",
+    "text": "First settled in 1652; incorporated in 1664",
+    "value": "1652-1664",
     "review": false
    },
    {
@@ -2954,15 +2696,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1660",
-    "value": "1660",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1778",
-    "value": "1778",
+    "text": "First settled in 1660; incorporated in 1778",
+    "value": "1660-1778",
     "review": false
    },
    {
@@ -3010,15 +2746,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1653",
-    "value": "1653",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1701",
-    "value": "1701",
+    "text": "First settled in 1653; incorporated in 1701",
+    "value": "1653-1701",
     "review": false
    },
    {
@@ -3060,15 +2790,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1660",
-    "value": "1660",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1686",
-    "value": "1686",
+    "text": "First settled in 1660; incorporated in 1686",
+    "value": "1660-1686",
     "review": false
    },
    {
@@ -3104,15 +2828,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1680",
-    "value": "1680",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1711",
-    "value": "1711",
+    "text": "First settled in 1680; incorporated in 1711",
+    "value": "1680-1711",
     "review": false
    },
    {
@@ -3160,15 +2878,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1678",
-    "value": "1678",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1872",
-    "value": "1872",
+    "text": "First settled in 1678; incorporated in 1872",
+    "value": "1678-1872",
     "review": false
    },
    {
@@ -3204,15 +2916,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1637",
-    "value": "1637",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1734",
-    "value": "1734",
+    "text": "First settled in 1637; incorporated in 1734",
+    "value": "1637-1734",
     "review": false
    },
    {
@@ -3248,15 +2954,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1634",
-    "value": "1634",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1855",
-    "value": "1855",
+    "text": "First settled in 1634; established in 1855",
+    "value": "1634-1855",
     "review": false
    },
    {
@@ -3298,15 +2998,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1669",
-    "value": "1669",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1887",
-    "value": "1887",
+    "text": "First settled in 1669; incorporated in 1887",
+    "value": "1669-1887",
     "review": false
    },
    {
@@ -3342,15 +3036,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1662",
-    "value": "1662",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1780",
-    "value": "1780",
+    "text": "First settled in 1662; incorporated in 1780",
+    "value": "1662-1780",
     "review": false
    },
    {
@@ -3392,15 +3080,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1629",
-    "value": "1629",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1850",
-    "value": "1850",
+    "text": "First settled in 1629; incorporated in 1850",
+    "value": "1629-1850",
     "review": false
    },
    {
@@ -3554,15 +3236,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1660",
-    "value": "1660",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1881",
-    "value": "1881",
+    "text": "First settled in 1660; incorporated in 1881",
+    "value": "1660-1881",
     "review": false
    },
    {
@@ -3604,15 +3280,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1713",
-    "value": "1713",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1726",
-    "value": "1726",
+    "text": "First settled in 1713; incorporated in 1726",
+    "value": "1713-1726",
     "review": false
    },
    {
@@ -3648,15 +3318,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1655",
-    "value": "1655",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1774",
-    "value": "1774",
+    "text": "First settled in 1655; incorporated in 1774",
+    "value": "1655-1774",
     "review": false
    },
    {
@@ -3698,15 +3362,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1636",
-    "value": "1636",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1855",
-    "value": "1855",
+    "text": "First settled in 1636; incorporated in 1855",
+    "value": "1636-1855",
     "review": false
    },
    {
@@ -3742,15 +3400,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1650",
-    "value": "1650",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1656",
-    "value": "1656",
+    "text": "First settled in 1650; incorporated in 1656",
+    "value": "1650-1656",
     "review": false
    },
    {
@@ -3786,15 +3438,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1640",
-    "value": "1640",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1662",
-    "value": "1662",
+    "text": "First settled in 1640; incorporated in 1662",
+    "value": "1640-1662",
     "review": false
    },
    {
@@ -3830,15 +3476,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1629",
-    "value": "1629",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1815",
-    "value": "1815",
+    "text": "First settled in 1629; incorporated in 1815",
+    "value": "1629-1815",
     "review": false
    },
    {
@@ -3886,15 +3526,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1636",
-    "value": "1636",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1775",
-    "value": "1775",
+    "text": "First settled in 1636; established in 1775",
+    "value": "1636-1775",
     "review": false
    },
    {
@@ -3954,15 +3588,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1636",
-    "value": "1636",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1859",
-    "value": "1859",
+    "text": "First settled in 1636; incorporated in 1859",
+    "value": "1636-1859",
     "review": false
    },
    {
@@ -3998,15 +3626,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1638",
-    "value": "1638",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1812",
-    "value": "1812",
+    "text": "First settled in 1638; incorporated in 1812",
+    "value": "1638-1812",
     "review": false
    },
    {
@@ -4060,15 +3682,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1659",
-    "value": "1659",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1724",
-    "value": "1724",
+    "text": "First settled in 1659; incorporated in 1724",
+    "value": "1659-1724",
     "review": false
    },
    {
@@ -4110,15 +3726,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1640",
-    "value": "1640",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1799",
-    "value": "1799",
+    "text": "First settled in 1640; incorporated in 1799",
+    "value": "1640-1799",
     "review": false
    },
    {
@@ -4166,15 +3776,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1632",
-    "value": "1632",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1640",
-    "value": "1640",
+    "text": "First settled in 1632; incorporated in 1640",
+    "value": "1632-1640",
     "review": false
    },
    {
@@ -4254,15 +3858,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1635",
-    "value": "1635",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1636",
-    "value": "1636",
+    "text": "First settled in 1635; incorporated in 1636",
+    "value": "1635-1636",
     "review": false
    },
    {
@@ -4322,15 +3920,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1694",
-    "value": "1694",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1725",
-    "value": "1725",
+    "text": "First settled in 1694; incorporated in 1725",
+    "value": "1694-1725",
     "review": false
    },
    {
@@ -4416,15 +4008,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1635",
-    "value": "1635",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1729",
-    "value": "1729",
+    "text": "First settled in 1635; incorporated in 1729",
+    "value": "1635-1729",
     "review": false
    },
    {
@@ -4460,15 +4046,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1630",
-    "value": "1630",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1797",
-    "value": "1797",
+    "text": "First settled in 1630; incorporated in 1797",
+    "value": "1630-1797",
     "review": false
    },
    {
@@ -4510,15 +4090,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1633",
-    "value": "1633",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1635",
-    "value": "1635",
+    "text": "First settled in 1633; incorporated in 1635",
+    "value": "1633-1635",
     "review": false
    },
    {
@@ -4566,15 +4140,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1660",
-    "value": "1660",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1669",
-    "value": "1669",
+    "text": "First settled in 1660; incorporated in 1669",
+    "value": "1660-1669",
     "review": false
    },
    {
@@ -4616,15 +4184,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1639",
-    "value": "1639",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1735",
-    "value": "1735",
+    "text": "First settled in 1639; incorporated in 1735",
+    "value": "1639-1735",
     "review": false
    },
    {
@@ -4666,15 +4228,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1658",
-    "value": "1658",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1775",
-    "value": "1775",
+    "text": "First settled in 1658; incorporated in 1775",
+    "value": "1658-1775",
     "review": false
    },
    {
@@ -4710,15 +4266,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1665",
-    "value": "1665",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1730",
-    "value": "1730",
+    "text": "First settled in 1665; incorporated in 1730",
+    "value": "1665-1730",
     "review": false
    },
    {
@@ -4766,15 +4316,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1678",
-    "value": "1678",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1739",
-    "value": "1739",
+    "text": "First settled in 1678; incorporated in 1739",
+    "value": "1678-1739",
     "review": false
    },
    {
@@ -4810,15 +4354,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1645",
-    "value": "1645",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1725",
-    "value": "1725",
+    "text": "First settled in 1645; incorporated in 1725",
+    "value": "1645-1725",
     "review": false
    },
    {
@@ -4860,15 +4398,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1640",
-    "value": "1640",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1850",
-    "value": "1850",
+    "text": "First settled in 1640; incorporated in 1850",
+    "value": "1640-1850",
     "review": false
    },
    {
@@ -4910,15 +4442,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1675",
-    "value": "1675",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1717",
-    "value": "1717",
+    "text": "First settled in 1675; incorporated in 1717",
+    "value": "1675-1717",
     "review": false
    },
    {
@@ -4960,15 +4486,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1764",
-    "value": "1764",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1785",
-    "value": "1785",
+    "text": "First settled in 1764; incorporated in 1785",
+    "value": "1764-1785",
     "review": false
    },
    {
@@ -5010,15 +4530,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1751",
-    "value": "1751",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1775",
-    "value": "1775",
+    "text": "First settled in 1751; established in 1775",
+    "value": "1751-1775",
     "review": false
    },
    {
@@ -5054,15 +4568,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1640",
-    "value": "1640",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1884",
-    "value": "1884",
+    "text": "First settled in 1640; incorporated in 1884",
+    "value": "1640-1884",
     "review": false
    },
    {
@@ -5142,15 +4650,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1637",
-    "value": "1637",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1638",
-    "value": "1638",
+    "text": "First settled in 1637; established in 1638",
+    "value": "1637-1638",
     "review": false
    },
    {
@@ -5192,15 +4694,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1698",
-    "value": "1698",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1866",
-    "value": "1866",
+    "text": "First settled in 1698; incorporated in 1866",
+    "value": "1698-1866",
     "review": false
    },
    {
@@ -5236,15 +4732,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1723",
-    "value": "1723",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1741",
-    "value": "1741",
+    "text": "First settled in 1723; incorporated in 1741",
+    "value": "1723-1741",
     "review": false
    },
    {
@@ -5280,15 +4770,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1718",
-    "value": "1718",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1735",
-    "value": "1735",
+    "text": "First settled in 1718; incorporated in 1735",
+    "value": "1718-1735",
     "review": false
    },
    {
@@ -5336,15 +4820,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1630",
-    "value": "1630",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1852",
-    "value": "1852",
+    "text": "First settled in 1630; incorporated in 1852",
+    "value": "1630-1852",
     "review": false
    },
    {
@@ -5392,15 +4870,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1669",
-    "value": "1669",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1711",
-    "value": "1711",
+    "text": "First settled in 1669; incorporated in 1711",
+    "value": "1669-1711",
     "review": false
    },
    {
@@ -5442,15 +4914,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1630",
-    "value": "1630",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1636",
-    "value": "1636",
+    "text": "First settled in 1630; incorporated in 1636",
+    "value": "1630-1636",
     "review": false
    },
    {
@@ -5486,15 +4952,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1638",
-    "value": "1638",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1639",
-    "value": "1639",
+    "text": "First settled in 1638; incorporated in 1639",
+    "value": "1638-1639",
     "review": false
    },
    {
@@ -5530,15 +4990,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1750",
-    "value": "1750",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1846",
-    "value": "1846",
+    "text": "First settled in 1750; incorporated in 1846",
+    "value": "1750-1846",
     "review": false
    },
    {
@@ -5618,15 +5072,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1704",
-    "value": "1704",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1778",
-    "value": "1778",
+    "text": "First settled in 1704; incorporated in 1778",
+    "value": "1704-1778",
     "review": false
    },
    {
@@ -5674,15 +5122,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1650",
-    "value": "1650",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1775",
-    "value": "1775",
+    "text": "First settled in 1650; incorporated in 1775",
+    "value": "1650-1775",
     "review": false
    },
    {
@@ -5774,15 +5216,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1650",
-    "value": "1650",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1712",
-    "value": "1712",
+    "text": "First settled in 1650; incorporated in 1712",
+    "value": "1650-1712",
     "review": false
    },
    {
@@ -5824,15 +5260,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1677",
-    "value": "1677",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1790",
-    "value": "1790",
+    "text": "First settled in 1677; incorporated in 1790",
+    "value": "1677-1790",
     "review": false
    },
    {
@@ -5868,15 +5298,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1635",
-    "value": "1635",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1764",
-    "value": "1764",
+    "text": "First settled in 1635; incorporated in 1764",
+    "value": "1635-1764",
     "review": false
    },
    {
@@ -5918,15 +5342,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1721",
-    "value": "1721",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1775",
-    "value": "1775",
+    "text": "First settled in 1721; incorporated in 1775",
+    "value": "1721-1775",
     "review": false
    },
    {
@@ -5974,15 +5392,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1673",
-    "value": "1673",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1874",
-    "value": "1874",
+    "text": "First settled in 1673; incorporated in 1874",
+    "value": "1673-1874",
     "review": false
    },
    {
@@ -6018,15 +5430,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1713",
-    "value": "1713",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1832",
-    "value": "1832",
+    "text": "First settled in 1713; incorporated in 1832",
+    "value": "1713-1832",
     "review": false
    },
    {
@@ -6062,15 +5468,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1686",
-    "value": "1686",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1775",
-    "value": "1775",
+    "text": "First settled in 1686; established in 1775",
+    "value": "1686-1775",
     "review": false
    },
    {
@@ -6118,15 +5518,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1730",
-    "value": "1730",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1816",
-    "value": "1816",
+    "text": "First settled in 1730; incorporated in 1816",
+    "value": "1730-1816",
     "review": false
    },
    {
@@ -6168,15 +5562,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1642",
-    "value": "1642",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1668",
-    "value": "1668",
+    "text": "First settled in 1642; incorporated in 1668",
+    "value": "1642-1668",
     "review": false
    },
    {
@@ -6218,15 +5606,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1662",
-    "value": "1662",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1667",
-    "value": "1667",
+    "text": "First settled in 1662; incorporated in 1667",
+    "value": "1662-1667",
     "review": false
    },
    {
@@ -6262,15 +5644,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1668",
-    "value": "1668",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1712",
-    "value": "1712",
+    "text": "First settled in 1668; incorporated in 1712",
+    "value": "1668-1712",
     "review": false
    },
    {
@@ -6312,15 +5688,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1713",
-    "value": "1713",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1719",
-    "value": "1719",
+    "text": "First settled in 1713; incorporated in 1719",
+    "value": "1713-1719",
     "review": false
    },
    {
@@ -6356,15 +5726,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1714",
-    "value": "1714",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1778",
-    "value": "1778",
+    "text": "First settled in 1714; incorporated in 1778",
+    "value": "1714-1778",
     "review": false
    },
    {
@@ -6400,15 +5764,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1720",
-    "value": "1720",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1894",
-    "value": "1894",
+    "text": "First settled in 1720; incorporated in 1894",
+    "value": "1720-1894",
     "review": false
    },
    {
@@ -6444,15 +5802,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1670",
-    "value": "1670",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1787",
-    "value": "1787",
+    "text": "First settled in 1670; incorporated in 1787",
+    "value": "1670-1787",
     "review": false
    },
    {
@@ -6488,15 +5840,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1704",
-    "value": "1704",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1775",
-    "value": "1775",
+    "text": "First settled in 1704; established in 1775",
+    "value": "1704-1775",
     "review": false
    },
    {
@@ -6532,15 +5878,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1641",
-    "value": "1641",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1897",
-    "value": "1897",
+    "text": "First settled in 1641; incorporated in 1897",
+    "value": "1641-1897",
     "review": false
    },
    {
@@ -6576,15 +5916,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1664",
-    "value": "1664",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1809",
-    "value": "1809",
+    "text": "First settled in 1664; established in 1809",
+    "value": "1664-1809",
     "review": false
    },
    {
@@ -6626,15 +5960,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1624",
-    "value": "1624",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1637",
-    "value": "1637",
+    "text": "First settled in 1624; incorporated in 1637",
+    "value": "1624-1637",
     "review": false
    },
    {
@@ -6670,15 +5998,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1659",
-    "value": "1659",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1812",
-    "value": "1812",
+    "text": "First settled in 1659; incorporated in 1812",
+    "value": "1659-1812",
     "review": false
    },
    {
@@ -6714,15 +6036,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1644",
-    "value": "1644",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1783",
-    "value": "1783",
+    "text": "First settled in 1644; incorporated in 1783",
+    "value": "1644-1783",
     "review": false
    },
    {
@@ -6758,15 +6074,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1672",
-    "value": "1672",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1775",
-    "value": "1775",
+    "text": "First settled in 1672; established in 1775",
+    "value": "1672-1775",
     "review": false
    },
    {
@@ -6808,15 +6118,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1651",
-    "value": "1651",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1853",
-    "value": "1853",
+    "text": "First settled in 1651; incorporated in 1853",
+    "value": "1651-1853",
     "review": false
    },
    {
@@ -6852,15 +6156,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1636",
-    "value": "1636",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1812",
-    "value": "1812",
+    "text": "First settled in 1636; incorporated in 1812",
+    "value": "1636-1812",
     "review": false
    },
    {
@@ -6896,15 +6194,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1654",
-    "value": "1654",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1850",
-    "value": "1850",
+    "text": "First settled in 1654; incorporated in 1850",
+    "value": "1654-1850",
     "review": false
    },
    {
@@ -6940,15 +6232,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1731",
-    "value": "1731",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1761",
-    "value": "1761",
+    "text": "First settled in 1731; incorporated in 1761",
+    "value": "1731-1761",
     "review": false
    },
    {
@@ -6990,15 +6276,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1652",
-    "value": "1652",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1731",
-    "value": "1731",
+    "text": "First settled in 1652; incorporated in 1731",
+    "value": "1652-1731",
     "review": false
    },
    {
@@ -7034,15 +6314,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1670",
-    "value": "1670",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1875",
-    "value": "1875",
+    "text": "First settled in 1670; incorporated in 1875",
+    "value": "1670-1875",
     "review": false
    },
    {
@@ -7078,15 +6352,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1629",
-    "value": "1629",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1852",
-    "value": "1852",
+    "text": "First settled in 1629; incorporated in 1852",
+    "value": "1629-1852",
     "review": false
    },
    {
@@ -7122,15 +6390,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1660",
-    "value": "1660",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1870",
-    "value": "1870",
+    "text": "First settled in 1660; incorporated in 1870",
+    "value": "1660-1870",
     "review": false
    },
    {
@@ -7166,15 +6428,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1659",
-    "value": "1659",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1724",
-    "value": "1724",
+    "text": "First settled in 1659; incorporated in 1724",
+    "value": "1659-1724",
     "review": false
    },
    {
@@ -7216,15 +6472,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1649",
-    "value": "1649",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1727",
-    "value": "1727",
+    "text": "First settled in 1649; incorporated in 1727",
+    "value": "1649-1727",
     "review": false
    },
    {
@@ -7260,15 +6510,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1639",
-    "value": "1639",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1793",
-    "value": "1793",
+    "text": "First settled in 1639; incorporated in 1793",
+    "value": "1639-1793",
     "review": false
    },
    {
@@ -7304,15 +6548,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1730",
-    "value": "1730",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1763",
-    "value": "1763",
+    "text": "First settled in 1730; incorporated in 1763",
+    "value": "1730-1763",
     "review": false
    },
    {
@@ -7348,15 +6586,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1649",
-    "value": "1649",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1823",
-    "value": "1823",
+    "text": "First settled in 1649; incorporated in 1823",
+    "value": "1649-1823",
     "review": false
    },
    {
@@ -7398,15 +6630,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1640",
-    "value": "1640",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1729",
-    "value": "1729",
+    "text": "First settled in 1640; incorporated in 1729",
+    "value": "1640-1729",
     "review": false
    },
    {
@@ -7448,15 +6674,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1641",
-    "value": "1641",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1671",
-    "value": "1671",
+    "text": "First settled in 1641; incorporated in 1671",
+    "value": "1641-1671",
     "review": false
    },
    {
@@ -7542,15 +6762,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1638",
-    "value": "1638",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1780",
-    "value": "1780",
+    "text": "First settled in 1638; incorporated in 1780",
+    "value": "1638-1780",
     "review": false
    },
    {
@@ -7586,15 +6800,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1716",
-    "value": "1716",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1813",
-    "value": "1813",
+    "text": "First settled in 1716; incorporated in 1813",
+    "value": "1716-1813",
     "review": false
    },
    {
@@ -7630,15 +6838,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1633",
-    "value": "1633",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1634",
-    "value": "1634",
+    "text": "First settled in 1633; incorporated in 1634",
+    "value": "1633-1634",
     "review": false
    },
    {
@@ -7686,15 +6888,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1620",
-    "value": "1620",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1726",
-    "value": "1726",
+    "text": "First settled in 1620; incorporated in 1726",
+    "value": "1620-1726",
     "review": false
    },
    {
@@ -7730,15 +6926,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1670",
-    "value": "1670",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1694",
-    "value": "1694",
+    "text": "First settled in 1670; incorporated in 1694",
+    "value": "1670-1694",
     "review": false
    },
    {
@@ -7774,15 +6964,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1687",
-    "value": "1687",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1713",
-    "value": "1713",
+    "text": "First settled in 1687; incorporated in 1713",
+    "value": "1687-1713",
     "review": false
    },
    {
@@ -7824,15 +7008,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1735",
-    "value": "1735",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1755",
-    "value": "1755",
+    "text": "First settled in 1735; established in 1755",
+    "value": "1735-1755",
     "review": false
    },
    {
@@ -7868,15 +7046,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1657",
-    "value": "1657",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1713",
-    "value": "1713",
+    "text": "First settled in 1657; incorporated in 1713",
+    "value": "1657-1713",
     "review": false
    },
    {
@@ -7918,15 +7090,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1638",
-    "value": "1638",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1814",
-    "value": "1814",
+    "text": "First settled in 1638; incorporated in 1814",
+    "value": "1638-1814",
     "review": false
    },
    {
@@ -7962,15 +7128,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1745",
-    "value": "1745",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1878",
-    "value": "1878",
+    "text": "First settled in 1745; incorporated in 1878",
+    "value": "1745-1878",
     "review": false
    },
    {
@@ -8012,15 +7172,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1649",
-    "value": "1649",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1651",
-    "value": "1651",
+    "text": "First settled in 1649; incorporated in 1651",
+    "value": "1649-1651",
     "review": false
    },
    {
@@ -8056,15 +7210,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1643",
-    "value": "1643",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1645",
-    "value": "1645",
+    "text": "First settled in 1643; incorporated in 1645",
+    "value": "1643-1645",
     "review": false
    },
    {
@@ -8100,15 +7248,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1727",
-    "value": "1727",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1775",
-    "value": "1775",
+    "text": "First settled in 1727; incorporated in 1775",
+    "value": "1727-1775",
     "review": false
    },
    {
@@ -8150,15 +7292,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1661",
-    "value": "1661",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1809",
-    "value": "1809",
+    "text": "First settled in 1661; incorporated in 1809",
+    "value": "1661-1809",
     "review": false
    },
    {
@@ -8194,15 +7330,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1660",
-    "value": "1660",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1673",
-    "value": "1673",
+    "text": "First settled in 1660; incorporated in 1673",
+    "value": "1660-1673",
     "review": false
    },
    {
@@ -8238,15 +7368,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1721",
-    "value": "1721",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1775",
-    "value": "1775",
+    "text": "First settled in 1721; established in 1775",
+    "value": "1721-1775",
     "review": false
    },
    {
@@ -8288,15 +7412,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1735",
-    "value": "1735",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1762",
-    "value": "1762",
+    "text": "First settled in 1735; incorporated in 1762",
+    "value": "1735-1762",
     "review": false
    },
    {
@@ -8338,15 +7456,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1714",
-    "value": "1714",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1732",
-    "value": "1732",
+    "text": "First settled in 1714; incorporated in 1732",
+    "value": "1714-1732",
     "review": false
    },
    {
@@ -8382,15 +7494,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1642",
-    "value": "1642",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1713",
-    "value": "1713",
+    "text": "First settled in 1642; incorporated in 1713",
+    "value": "1642-1713",
     "review": false
    },
    {
@@ -8426,15 +7532,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1718",
-    "value": "1718",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1728",
-    "value": "1728",
+    "text": "First settled in 1718; incorporated in 1728",
+    "value": "1718-1728",
     "review": false
    },
    {
@@ -8470,15 +7570,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1695",
-    "value": "1695",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1870",
-    "value": "1870",
+    "text": "First settled in 1695; incorporated in 1870",
+    "value": "1695-1870",
     "review": false
    },
    {
@@ -8514,15 +7608,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1660",
-    "value": "1660",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1790",
-    "value": "1790",
+    "text": "First settled in 1660; incorporated in 1790",
+    "value": "1660-1790",
     "review": false
    },
    {
@@ -8558,15 +7646,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1720",
-    "value": "1720",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1775",
-    "value": "1775",
+    "text": "First settled in 1720; incorporated in 1775",
+    "value": "1720-1775",
     "review": false
    },
    {
@@ -8614,15 +7696,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1717",
-    "value": "1717",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1853",
-    "value": "1853",
+    "text": "First settled in 1717; incorporated in 1853",
+    "value": "1717-1853",
     "review": false
    },
    {
@@ -8658,15 +7734,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1710",
-    "value": "1710",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1872",
-    "value": "1872",
+    "text": "First settled in 1710; incorporated in 1872",
+    "value": "1710-1872",
     "review": false
    },
    {
@@ -8702,15 +7772,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1634",
-    "value": "1634",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1849",
-    "value": "1849",
+    "text": "First settled in 1634; incorporated in 1849",
+    "value": "1634-1849",
     "review": false
    },
    {
@@ -8790,15 +7854,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1713",
-    "value": "1713",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1714",
-    "value": "1714",
+    "text": "First settled in 1713; incorporated in 1714",
+    "value": "1713-1714",
     "review": false
    },
    {
@@ -8834,15 +7892,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1638",
-    "value": "1638",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1871",
-    "value": "1871",
+    "text": "First settled in 1638; incorporated in 1871",
+    "value": "1638-1871",
     "review": false
    },
    {
@@ -8884,15 +7936,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1632",
-    "value": "1632",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1820",
-    "value": "1820",
+    "text": "First settled in 1632; incorporated in 1820",
+    "value": "1632-1820",
     "review": false
    },
    {
@@ -8934,15 +7980,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1659",
-    "value": "1659",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1860",
-    "value": "1860",
+    "text": "First settled in 1659; incorporated in 1860",
+    "value": "1659-1860",
     "review": false
    },
    {
@@ -8978,15 +8018,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1660",
-    "value": "1660",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1727",
-    "value": "1727",
+    "text": "First settled in 1660; incorporated in 1727",
+    "value": "1660-1727",
     "review": false
    },
    {
@@ -9028,15 +8062,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1753",
-    "value": "1753",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1764",
-    "value": "1764",
+    "text": "First settled in 1753; incorporated in 1764",
+    "value": "1753-1764",
     "review": false
    },
    {
@@ -9078,15 +8106,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1656",
-    "value": "1656",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1803",
-    "value": "1803",
+    "text": "First settled in 1656; incorporated in 1803",
+    "value": "1656-1803",
     "review": false
    },
    {
@@ -9122,15 +8144,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1686",
-    "value": "1686",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1715",
-    "value": "1715",
+    "text": "First settled in 1686; incorporated in 1715",
+    "value": "1686-1715",
     "review": false
    },
    {
@@ -9166,15 +8182,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1622",
-    "value": "1622",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1644",
-    "value": "1644",
+    "text": "First settled in 1622; incorporated in 1644",
+    "value": "1622-1644",
     "review": false
    },
    {
@@ -9210,15 +8220,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1717",
-    "value": "1717",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1775",
-    "value": "1775",
+    "text": "First settled in 1717; incorporated in 1775",
+    "value": "1717-1775",
     "review": false
    },
    {
@@ -9254,15 +8258,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1661",
-    "value": "1661",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1905",
-    "value": "1905",
+    "text": "First settled in 1661; incorporated in 1905",
+    "value": "1661-1905",
     "review": false
    },
    {
@@ -9298,15 +8296,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1729",
-    "value": "1729",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1738",
-    "value": "1738",
+    "text": "First settled in 1729; incorporated in 1738",
+    "value": "1729-1738",
     "review": false
    },
    {
@@ -9348,15 +8340,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1659",
-    "value": "1659",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1728",
-    "value": "1728",
+    "text": "First settled in 1659; incorporated in 1728",
+    "value": "1659-1728",
     "review": false
    },
    {
@@ -9392,15 +8378,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1704",
-    "value": "1704",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1714",
-    "value": "1714",
+    "text": "First settled in 1704; established in 1714",
+    "value": "1704-1714",
     "review": false
    },
    {
@@ -9436,15 +8416,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1638",
-    "value": "1638",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1639",
-    "value": "1639",
+    "text": "First settled in 1638; incorporated in 1639",
+    "value": "1638-1639",
     "review": false
    },
    {
@@ -9486,15 +8460,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1690",
-    "value": "1690",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1775",
-    "value": "1775",
+    "text": "First settled in 1690; established in 1775",
+    "value": "1690-1775",
     "review": false
    },
    {
@@ -9530,15 +8498,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1662",
-    "value": "1662",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1845",
-    "value": "1845",
+    "text": "First settled in 1662; incorporated in 1845",
+    "value": "1662-1845",
     "review": false
    },
    {
@@ -9574,15 +8536,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1659",
-    "value": "1659",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1683",
-    "value": "1683",
+    "text": "First settled in 1659; incorporated in 1683",
+    "value": "1659-1683",
     "review": false
    },
    {
@@ -9624,15 +8580,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1676",
-    "value": "1676",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1732",
-    "value": "1732",
+    "text": "First settled in 1676; incorporated in 1732",
+    "value": "1676-1732",
     "review": false
    },
    {
@@ -9668,15 +8618,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1686",
-    "value": "1686",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1713",
-    "value": "1713",
+    "text": "First settled in 1686; incorporated in 1713",
+    "value": "1686-1713",
     "review": false
    },
    {
@@ -9718,15 +8662,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1721",
-    "value": "1721",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1775",
-    "value": "1775",
+    "text": "First settled in 1721; established in 1775",
+    "value": "1721-1775",
     "review": false
    },
    {
@@ -9768,15 +8706,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1715",
-    "value": "1715",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1775",
-    "value": "1775",
+    "text": "First settled in 1715; established in 1775",
+    "value": "1715-1775",
     "review": false
    },
    {
@@ -9818,15 +8750,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1668",
-    "value": "1668",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1871",
-    "value": "1871",
+    "text": "First settled in 1668; incorporated in 1871",
+    "value": "1668-1871",
     "review": false
    },
    {
@@ -9862,15 +8788,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1639",
-    "value": "1639",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1838",
-    "value": "1838",
+    "text": "First settled in 1639; incorporated in 1838",
+    "value": "1639-1838",
     "review": false
    },
    {
@@ -9906,15 +8826,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1657",
-    "value": "1657",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1885",
-    "value": "1885",
+    "text": "First settled in 1657; incorporated in 1885",
+    "value": "1657-1885",
     "review": false
    },
    {
@@ -9956,15 +8870,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1643",
-    "value": "1643",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1653",
-    "value": "1653",
+    "text": "First settled in 1643; incorporated in 1653",
+    "value": "1643-1653",
     "review": false
    },
    {
@@ -10006,15 +8914,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1647",
-    "value": "1647",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1775",
-    "value": "1775",
+    "text": "First settled in 1647; established in 1775",
+    "value": "1647-1775",
     "review": false
    },
    {
@@ -10050,15 +8952,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1737",
-    "value": "1737",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1770",
-    "value": "1770",
+    "text": "First settled in 1737; established in 1770",
+    "value": "1737-1770",
     "review": false
    },
    {
@@ -10094,15 +8990,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1645",
-    "value": "1645",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1685",
-    "value": "1685",
+    "text": "First settled in 1645; incorporated in 1685",
+    "value": "1645-1685",
     "review": false
    },
    {
@@ -10138,15 +9028,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1762",
-    "value": "1762",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1778",
-    "value": "1778",
+    "text": "First settled in 1762; incorporated in 1778",
+    "value": "1762-1778",
     "review": false
    },
    {
@@ -10182,15 +9066,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1715",
-    "value": "1715",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1775",
-    "value": "1775",
+    "text": "First settled in 1715; incorporated in 1775",
+    "value": "1715-1775",
     "review": false
    },
    {
@@ -10226,15 +9104,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1751",
-    "value": "1751",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1762",
-    "value": "1762",
+    "text": "First settled in 1751; incorporated in 1762",
+    "value": "1751-1762",
     "review": false
    },
    {
@@ -10308,15 +9180,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1728",
-    "value": "1728",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1735",
-    "value": "1735",
+    "text": "First settled in 1728; established in 1735",
+    "value": "1728-1735",
     "review": false
    },
    {
@@ -10352,15 +9218,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1720",
-    "value": "1720",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1781",
-    "value": "1781",
+    "text": "First settled in 1720; incorporated in 1781",
+    "value": "1720-1781",
     "review": false
    },
    {
@@ -10396,15 +9256,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1642",
-    "value": "1642",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1808",
-    "value": "1808",
+    "text": "First settled in 1642; incorporated in 1808",
+    "value": "1642-1808",
     "review": false
    },
    {
@@ -10440,15 +9294,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1670",
-    "value": "1670",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1734",
-    "value": "1734",
+    "text": "First settled in 1670; incorporated in 1734",
+    "value": "1670-1734",
     "review": false
    },
    {
@@ -10484,15 +9332,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1651",
-    "value": "1651",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1822",
-    "value": "1822",
+    "text": "First settled in 1651; incorporated in 1822",
+    "value": "1651-1822",
     "review": false
    },
    {
@@ -10528,15 +9370,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1746",
-    "value": "1746",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1810",
-    "value": "1810",
+    "text": "First settled in 1746; incorporated in 1810",
+    "value": "1746-1810",
     "review": false
    },
    {
@@ -10572,15 +9408,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1638",
-    "value": "1638",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1793",
-    "value": "1793",
+    "text": "First settled in 1638; incorporated in 1793",
+    "value": "1638-1793",
     "review": false
    },
    {
@@ -10616,15 +9446,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1749",
-    "value": "1749",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1765",
-    "value": "1765",
+    "text": "First settled in 1749; incorporated in 1765",
+    "value": "1749-1765",
     "review": false
    },
    {
@@ -10672,15 +9496,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1720",
-    "value": "1720",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1775",
-    "value": "1775",
+    "text": "First settled in 1720; established in 1775",
+    "value": "1720-1775",
     "review": false
    },
    {
@@ -10722,15 +9540,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1660",
-    "value": "1660",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1683",
-    "value": "1683",
+    "text": "First settled in 1660; incorporated in 1683",
+    "value": "1660-1683",
     "review": false
    },
    {
@@ -10766,15 +9578,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1726",
-    "value": "1726",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1761",
-    "value": "1761",
+    "text": "First settled in 1726; established in 1761",
+    "value": "1726-1761",
     "review": false
    },
    {
@@ -10804,15 +9610,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1650",
-    "value": "1650",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1754",
-    "value": "1754",
+    "text": "First settled in 1650; incorporated in 1754",
+    "value": "1650-1754",
     "review": false
    },
    {
@@ -10892,15 +9692,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1658",
-    "value": "1658",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1732",
-    "value": "1732",
+    "text": "First settled in 1658; incorporated in 1732",
+    "value": "1658-1732",
     "review": false
    },
    {
@@ -10936,15 +9730,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1638",
-    "value": "1638",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1735",
-    "value": "1735",
+    "text": "First settled in 1638; incorporated in 1735",
+    "value": "1638-1735",
     "review": false
    },
    {
@@ -10980,15 +9768,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1639",
-    "value": "1639",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1850",
-    "value": "1850",
+    "text": "First settled in 1639; incorporated in 1850",
+    "value": "1639-1850",
     "review": false
    },
    {
@@ -11024,15 +9806,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1638",
-    "value": "1638",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1876",
-    "value": "1876",
+    "text": "First settled in 1638; incorporated in 1876",
+    "value": "1638-1876",
     "review": false
    },
    {
@@ -11106,15 +9882,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1664",
-    "value": "1664",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1712",
-    "value": "1712",
+    "text": "First settled in 1664; incorporated in 1712",
+    "value": "1664-1712",
     "review": false
    },
    {
@@ -11156,15 +9926,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1635",
-    "value": "1635",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1650",
-    "value": "1650",
+    "text": "First settled in 1635; incorporated in 1650",
+    "value": "1635-1650",
     "review": false
    },
    {
@@ -11200,15 +9964,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1750",
-    "value": "1750",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1857",
-    "value": "1857",
+    "text": "First settled in 1750; incorporated in 1857",
+    "value": "1750-1857",
     "review": false
    },
    {
@@ -11244,15 +10002,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1755",
-    "value": "1755",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1784",
-    "value": "1784",
+    "text": "First settled in 1755; incorporated in 1784",
+    "value": "1755-1784",
     "review": false
    },
    {
@@ -11300,15 +10052,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1736",
-    "value": "1736",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1765",
-    "value": "1765",
+    "text": "First settled in 1736; incorporated in 1765",
+    "value": "1736-1765",
     "review": false
    },
    {
@@ -11350,15 +10096,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1693",
-    "value": "1693",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1797",
-    "value": "1797",
+    "text": "First settled in 1693; incorporated in 1797",
+    "value": "1693-1797",
     "review": false
    },
    {
@@ -11394,15 +10134,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1660",
-    "value": "1660",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1667",
-    "value": "1667",
+    "text": "First settled in 1660; incorporated in 1667",
+    "value": "1660-1667",
     "review": false
    },
    {
@@ -11438,15 +10172,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1732",
-    "value": "1732",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1775",
-    "value": "1775",
+    "text": "First settled in 1732; incorporated in 1775",
+    "value": "1732-1775",
     "review": false
    },
    {
@@ -11482,15 +10210,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1638",
-    "value": "1638",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1639",
-    "value": "1639",
+    "text": "First settled in 1638; incorporated in 1639",
+    "value": "1638-1639",
     "review": false
    },
    {
@@ -11526,15 +10248,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1727",
-    "value": "1727",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1768",
-    "value": "1768",
+    "text": "First settled in 1727; incorporated in 1768",
+    "value": "1727-1768",
     "review": false
    },
    {
@@ -11576,15 +10292,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1660",
-    "value": "1660",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1886",
-    "value": "1886",
+    "text": "First settled in 1660; incorporated in 1886",
+    "value": "1660-1886",
     "review": false
    },
    {
@@ -11620,15 +10330,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1635",
-    "value": "1635",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1836",
-    "value": "1836",
+    "text": "First settled in 1635; incorporated in 1836",
+    "value": "1635-1836",
     "review": false
    },
    {
@@ -11670,15 +10374,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1760",
-    "value": "1760",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1777",
-    "value": "1777",
+    "text": "First settled in 1760; incorporated in 1777",
+    "value": "1760-1777",
     "review": false
    },
    {
@@ -11714,15 +10412,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1644",
-    "value": "1644",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1646",
-    "value": "1646",
+    "text": "First settled in 1644; established in 1646",
+    "value": "1644-1646",
     "review": false
    },
    {
@@ -11758,15 +10450,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1679",
-    "value": "1679",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1686",
-    "value": "1686",
+    "text": "First settled in 1679; incorporated in 1686",
+    "value": "1679-1686",
     "review": false
    },
    {
@@ -11802,15 +10488,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1682",
-    "value": "1682",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1738",
-    "value": "1738",
+    "text": "First settled in 1682; incorporated in 1738",
+    "value": "1682-1738",
     "review": false
    },
    {
@@ -11846,15 +10526,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1720",
-    "value": "1720",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1774",
-    "value": "1774",
+    "text": "First settled in 1720; incorporated in 1774",
+    "value": "1720-1774",
     "review": false
    },
    {
@@ -11890,15 +10564,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1680",
-    "value": "1680",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1835",
-    "value": "1835",
+    "text": "First settled in 1680; established in 1835",
+    "value": "1680-1835",
     "review": false
    },
    {
@@ -11934,15 +10602,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1629",
-    "value": "1629",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1645",
-    "value": "1645",
+    "text": "First settled in 1629; incorporated in 1645",
+    "value": "1629-1645",
     "review": false
    },
    {
@@ -11978,15 +10640,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1679",
-    "value": "1679",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1852",
-    "value": "1852",
+    "text": "First settled in 1679; incorporated in 1852",
+    "value": "1679-1852",
     "review": false
    },
    {
@@ -12022,15 +10678,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1642",
-    "value": "1642",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1880",
-    "value": "1880",
+    "text": "First settled in 1642; incorporated in 1880",
+    "value": "1642-1880",
     "review": false
    },
    {
@@ -12066,15 +10716,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1659",
-    "value": "1659",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1661",
-    "value": "1661",
+    "text": "First settled in 1659; incorporated in 1661",
+    "value": "1659-1661",
     "review": false
    },
    {
@@ -12110,15 +10754,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1651",
-    "value": "1651",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1780",
-    "value": "1780",
+    "text": "First settled in 1651; established in 1780",
+    "value": "1651-1780",
     "review": false
    },
    {
@@ -12154,15 +10792,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1642",
-    "value": "1642",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1671",
-    "value": "1671",
+    "text": "First settled in 1642; incorporated in 1671",
+    "value": "1642-1671",
     "review": false
    },
    {
@@ -12204,15 +10836,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1750",
-    "value": "1750",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1775",
-    "value": "1775",
+    "text": "First settled in 1750; established in 1775",
+    "value": "1750-1775",
     "review": false
    },
    {
@@ -12260,15 +10886,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1673",
-    "value": "1673",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1677",
-    "value": "1677",
+    "text": "First settled in 1673; incorporated in 1677",
+    "value": "1673-1677",
     "review": false
    },
    {
@@ -12310,15 +10930,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1749",
-    "value": "1749",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1775",
-    "value": "1775",
+    "text": "First settled in 1749; established in 1775",
+    "value": "1749-1775",
     "review": false
    },
    {
@@ -12354,15 +10968,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1635",
-    "value": "1635",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1643",
-    "value": "1643",
+    "text": "First settled in 1635; incorporated in 1643",
+    "value": "1635-1643",
     "review": false
    },
    {
@@ -12398,15 +11006,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1664",
-    "value": "1664",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1742",
-    "value": "1742",
+    "text": "First settled in 1664; incorporated in 1742",
+    "value": "1664-1742",
     "review": false
    },
    {
@@ -12448,15 +11050,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1741",
-    "value": "1741",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1878",
-    "value": "1878",
+    "text": "First settled in 1741; incorporated in 1878",
+    "value": "1741-1878",
     "review": false
    },
    {
@@ -12492,15 +11088,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1705",
-    "value": "1705",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1785",
-    "value": "1785",
+    "text": "First settled in 1705; established in 1785",
+    "value": "1705-1785",
     "review": false
    },
    {
@@ -12542,15 +11132,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1660",
-    "value": "1660",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1671",
-    "value": "1671",
+    "text": "First settled in 1660; incorporated in 1671",
+    "value": "1660-1671",
     "review": false
    },
    {
@@ -12586,15 +11170,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1700",
-    "value": "1700",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1888",
-    "value": "1888",
+    "text": "First settled in 1700; incorporated in 1888",
+    "value": "1700-1888",
     "review": false
    },
    {
@@ -12630,15 +11208,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1664",
-    "value": "1664",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1812",
-    "value": "1812",
+    "text": "First settled in 1664; incorporated in 1812",
+    "value": "1664-1812",
     "review": false
    },
    {
@@ -12674,15 +11246,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1635",
-    "value": "1635",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1819",
-    "value": "1819",
+    "text": "First settled in 1635; incorporated in 1819",
+    "value": "1635-1819",
     "review": false
    },
    {
@@ -12724,15 +11290,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1652",
-    "value": "1652",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1674",
-    "value": "1674",
+    "text": "First settled in 1652; incorporated in 1674",
+    "value": "1652-1674",
     "review": false
    },
    {
@@ -12768,15 +11328,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1737",
-    "value": "1737",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1775",
-    "value": "1775",
+    "text": "First settled in 1737; established in 1775",
+    "value": "1737-1775",
     "review": false
    },
    {
@@ -12812,15 +11366,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1664",
-    "value": "1664",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1848",
-    "value": "1848",
+    "text": "First settled in 1664; incorporated in 1848",
+    "value": "1664-1848",
     "review": false
    },
    {
@@ -12862,15 +11410,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1706",
-    "value": "1706",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1731",
-    "value": "1731",
+    "text": "First settled in 1706; incorporated in 1731",
+    "value": "1706-1731",
     "review": false
    },
    {
@@ -12906,15 +11448,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1634",
-    "value": "1634",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1819",
-    "value": "1819",
+    "text": "First settled in 1634; incorporated in 1819",
+    "value": "1634-1819",
     "review": false
    },
    {
@@ -12950,15 +11486,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1700",
-    "value": "1700",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1727",
-    "value": "1727",
+    "text": "First settled in 1700; incorporated in 1727",
+    "value": "1700-1727",
     "review": false
    },
    {
@@ -12988,15 +11518,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1713",
-    "value": "1713",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1714",
-    "value": "1714",
+    "text": "First settled in 1713; established in 1714",
+    "value": "1713-1714",
     "review": false
    },
    {
@@ -13070,15 +11594,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1669",
-    "value": "1669",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1892",
-    "value": "1892",
+    "text": "First settled in 1669; incorporated in 1892",
+    "value": "1669-1892",
     "review": false
    },
    {
@@ -13114,15 +11632,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1743",
-    "value": "1743",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1771",
-    "value": "1771",
+    "text": "First settled in 1743; established in 1771",
+    "value": "1743-1771",
     "review": false
    },
    {
@@ -13158,15 +11670,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1660",
-    "value": "1660",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1718",
-    "value": "1718",
+    "text": "First settled in 1660; incorporated in 1718",
+    "value": "1660-1718",
     "review": false
    },
    {
@@ -13202,15 +11708,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1656",
-    "value": "1656",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1673",
-    "value": "1673",
+    "text": "First settled in 1656; incorporated in 1673",
+    "value": "1656-1673",
     "review": false
    },
    {
@@ -13246,15 +11746,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1661",
-    "value": "1661",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1670",
-    "value": "1670",
+    "text": "First settled in 1661; incorporated in 1670",
+    "value": "1661-1670",
     "review": false
    },
    {
@@ -13296,15 +11790,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1630",
-    "value": "1630",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1853",
-    "value": "1853",
+    "text": "First settled in 1630; incorporated in 1853",
+    "value": "1630-1853",
     "review": false
    },
    {
@@ -13346,15 +11834,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1725",
-    "value": "1725",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1733",
-    "value": "1733",
+    "text": "First settled in 1725; incorporated in 1733",
+    "value": "1725-1733",
     "review": false
    },
    {
@@ -13396,15 +11878,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1766",
-    "value": "1766",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1793",
-    "value": "1793",
+    "text": "First settled in 1766; incorporated in 1793",
+    "value": "1766-1793",
     "review": false
    },
    {
@@ -13440,15 +11916,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1676",
-    "value": "1676",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1767",
-    "value": "1767",
+    "text": "First settled in 1676; incorporated in 1767",
+    "value": "1676-1767",
     "review": false
    },
    {
@@ -13484,15 +11954,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1662",
-    "value": "1662",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1916",
-    "value": "1916",
+    "text": "First settled in 1662; incorporated in 1916",
+    "value": "1662-1916",
     "review": false
    },
    {
@@ -13534,15 +11998,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1665",
-    "value": "1665",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1812",
-    "value": "1812",
+    "text": "First settled in 1665; incorporated in 1812",
+    "value": "1665-1812",
     "review": false
    },
    {
@@ -13578,15 +12036,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1753",
-    "value": "1753",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1765",
-    "value": "1765",
+    "text": "First settled in 1753; incorporated in 1765",
+    "value": "1753-1765",
     "review": false
    },
    {
@@ -13628,15 +12080,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1662",
-    "value": "1662",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1707",
-    "value": "1707",
+    "text": "First settled in 1662; incorporated in 1707",
+    "value": "1662-1707",
     "review": false
    },
    {
@@ -13672,15 +12118,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1673",
-    "value": "1673",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1723",
-    "value": "1723",
+    "text": "First settled in 1673; incorporated in 1723",
+    "value": "1673-1723",
     "review": false
    },
    {
@@ -13716,15 +12156,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1685",
-    "value": "1685",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1739",
-    "value": "1739",
+    "text": "First settled in 1685; incorporated in 1739",
+    "value": "1685-1739",
     "review": false
    },
    {
@@ -13760,15 +12194,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1725",
-    "value": "1725",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1835",
-    "value": "1835",
+    "text": "First settled in 1725; established in 1835",
+    "value": "1725-1835",
     "review": false
    },
    {
@@ -13804,15 +12232,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1735",
-    "value": "1735",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1775",
-    "value": "1775",
+    "text": "First settled in 1735; established in 1775",
+    "value": "1735-1775",
     "review": false
    },
    {
@@ -13854,15 +12276,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1700",
-    "value": "1700",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1709",
-    "value": "1709",
+    "text": "First settled in 1700; incorporated in 1709",
+    "value": "1700-1709",
     "review": false
    },
    {
@@ -13898,15 +12314,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1664",
-    "value": "1664",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1920",
-    "value": "1920",
+    "text": "First settled in 1664; incorporated in 1920",
+    "value": "1664-1920",
     "review": false
    },
    {
@@ -13942,15 +12352,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1738",
-    "value": "1738",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1762",
-    "value": "1762",
+    "text": "First settled in 1738; incorporated in 1762",
+    "value": "1738-1762",
     "review": false
    },
    {
@@ -13992,15 +12396,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1769",
-    "value": "1769",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1775",
-    "value": "1775",
+    "text": "First settled in 1769; incorporated in 1775",
+    "value": "1769-1775",
     "review": false
    },
    {
@@ -14036,15 +12434,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1734",
-    "value": "1734",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1739",
-    "value": "1739",
+    "text": "First settled in 1734; incorporated in 1739",
+    "value": "1734-1739",
     "review": false
    },
    {
@@ -14092,15 +12484,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1740",
-    "value": "1740",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1765",
-    "value": "1765",
+    "text": "First settled in 1740; incorporated in 1765",
+    "value": "1740-1765",
     "review": false
    },
    {
@@ -14136,15 +12522,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1763",
-    "value": "1763",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1804",
-    "value": "1804",
+    "text": "First settled in 1763; incorporated in 1804",
+    "value": "1763-1804",
     "review": false
    },
    {
@@ -14180,15 +12560,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1756",
-    "value": "1756",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1775",
-    "value": "1775",
+    "text": "First settled in 1756; established in 1775",
+    "value": "1756-1775",
     "review": false
    },
    {
@@ -14224,15 +12598,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1713",
-    "value": "1713",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1774",
-    "value": "1774",
+    "text": "First settled in 1713; incorporated in 1774",
+    "value": "1713-1774",
     "review": false
    },
    {
@@ -14268,15 +12636,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1749",
-    "value": "1749",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1775",
-    "value": "1775",
+    "text": "First settled in 1749; incorporated in 1775",
+    "value": "1749-1775",
     "review": false
    },
    {
@@ -14312,15 +12674,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1726",
-    "value": "1726",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1762",
-    "value": "1762",
+    "text": "First settled in 1726; established in 1762",
+    "value": "1726-1762",
     "review": false
    },
    {
@@ -14400,15 +12756,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1762",
-    "value": "1762",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1775",
-    "value": "1775",
+    "text": "First settled in 1762; established in 1775",
+    "value": "1762-1775",
     "review": false
    },
    {
@@ -14444,15 +12794,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1751",
-    "value": "1751",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1786",
-    "value": "1786",
+    "text": "First settled in 1751; incorporated in 1786",
+    "value": "1751-1786",
     "review": false
    },
    {
@@ -14488,15 +12832,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1735",
-    "value": "1735",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1761",
-    "value": "1761",
+    "text": "First settled in 1735; incorporated in 1761",
+    "value": "1735-1761",
     "review": false
    },
    {
@@ -14532,15 +12870,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1743",
-    "value": "1743",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1765",
-    "value": "1765",
+    "text": "First settled in 1743; incorporated in 1765",
+    "value": "1743-1765",
     "review": false
    },
    {
@@ -14576,15 +12908,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1801",
-    "value": "1801",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1838",
-    "value": "1838",
+    "text": "First settled in 1801; incorporated in 1838",
+    "value": "1801-1838",
     "review": false
    },
    {
@@ -14620,15 +12946,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1764",
-    "value": "1764",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1798",
-    "value": "1798",
+    "text": "First settled in 1764; incorporated in 1798",
+    "value": "1764-1798",
     "review": false
    },
    {
@@ -14664,15 +12984,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1782",
-    "value": "1782",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1792",
-    "value": "1792",
+    "text": "First settled in 1782; incorporated in 1792",
+    "value": "1782-1792",
     "review": false
    },
    {
@@ -14708,15 +13022,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1735",
-    "value": "1735",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1773",
-    "value": "1773",
+    "text": "First settled in 1735; established in 1773",
+    "value": "1735-1773",
     "review": false
    },
    {
@@ -14752,15 +13060,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1762",
-    "value": "1762",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1778",
-    "value": "1778",
+    "text": "First settled in 1762; incorporated in 1778",
+    "value": "1762-1778",
     "review": false
    },
    {
@@ -14796,15 +13098,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1672",
-    "value": "1672",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1771",
-    "value": "1771",
+    "text": "First settled in 1672; incorporated in 1771",
+    "value": "1672-1771",
     "review": false
    },
    {
@@ -14840,15 +13136,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1735",
-    "value": "1735",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1761",
-    "value": "1761",
+    "text": "First settled in 1735; incorporated in 1761",
+    "value": "1735-1761",
     "review": false
    },
    {
@@ -14884,15 +13174,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1776",
-    "value": "1776",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1793",
-    "value": "1793",
+    "text": "First settled in 1776; incorporated in 1793",
+    "value": "1776-1793",
     "review": false
    },
    {
@@ -14928,15 +13212,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1736",
-    "value": "1736",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1775",
-    "value": "1775",
+    "text": "First settled in 1736; established in 1775",
+    "value": "1736-1775",
     "review": false
    },
    {
@@ -14972,15 +13250,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1738",
-    "value": "1738",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1775",
-    "value": "1775",
+    "text": "First settled in 1738; established in 1775",
+    "value": "1738-1775",
     "review": false
    },
    {
@@ -15016,15 +13288,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1760",
-    "value": "1760",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1765",
-    "value": "1765",
+    "text": "First settled in 1760; incorporated in 1765",
+    "value": "1760-1765",
     "review": false
    },
    {
@@ -15060,15 +13326,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1722",
-    "value": "1722",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1775",
-    "value": "1775",
+    "text": "First settled in 1722; incorporated in 1775",
+    "value": "1722-1775",
     "review": false
    },
    {
@@ -15104,15 +13364,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1766",
-    "value": "1766",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1775",
-    "value": "1775",
+    "text": "First settled in 1766; incorporated in 1775",
+    "value": "1766-1775",
     "review": false
    },
    {
@@ -15148,15 +13402,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1738",
-    "value": "1738",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1743",
-    "value": "1743",
+    "text": "First settled in 1738; incorporated in 1743",
+    "value": "1738-1743",
     "review": false
    },
    {
@@ -15198,15 +13446,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1762",
-    "value": "1762",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1765",
-    "value": "1765",
+    "text": "First settled in 1762; incorporated in 1765",
+    "value": "1762-1765",
     "review": false
    },
    {
@@ -15248,15 +13490,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1760",
-    "value": "1760",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1765",
-    "value": "1765",
+    "text": "First settled in 1760; established in 1765",
+    "value": "1760-1765",
     "review": false
    },
    {
@@ -15292,15 +13528,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1735",
-    "value": "1735",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1741",
-    "value": "1741",
+    "text": "First settled in 1735; incorporated in 1741",
+    "value": "1735-1741",
     "review": false
    },
    {
@@ -15336,15 +13566,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1660",
-    "value": "1660",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1714",
-    "value": "1714",
+    "text": "First settled in 1660; established in 1714",
+    "value": "1660-1714",
     "review": false
    },
    {
@@ -15380,15 +13604,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1733",
-    "value": "1733",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1754",
-    "value": "1754",
+    "text": "First settled in 1733; incorporated in 1754",
+    "value": "1733-1754",
     "review": false
    },
    {
@@ -15424,15 +13642,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1764",
-    "value": "1764",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1768",
-    "value": "1768",
+    "text": "First settled in 1764; incorporated in 1768",
+    "value": "1764-1768",
     "review": false
    },
    {
@@ -15468,15 +13680,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1760",
-    "value": "1760",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1762",
-    "value": "1762",
+    "text": "First settled in 1760; incorporated in 1762",
+    "value": "1760-1762",
     "review": false
    },
    {
@@ -15512,15 +13718,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1742",
-    "value": "1742",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1765",
-    "value": "1765",
+    "text": "First settled in 1742; incorporated in 1765",
+    "value": "1742-1765",
     "review": false
    },
    {
@@ -15562,15 +13762,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1739",
-    "value": "1739",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1847",
-    "value": "1847",
+    "text": "First settled in 1739; incorporated in 1847",
+    "value": "1739-1847",
     "review": false
    },
    {
@@ -15606,15 +13800,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1709",
-    "value": "1709",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1775",
-    "value": "1775",
+    "text": "First settled in 1709; incorporated in 1775",
+    "value": "1709-1775",
     "review": false
    },
    {
@@ -15650,15 +13838,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1750",
-    "value": "1750",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1762",
-    "value": "1762",
+    "text": "First settled in 1750; incorporated in 1762",
+    "value": "1750-1762",
     "review": false
    },
    {
@@ -15694,15 +13876,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1737",
-    "value": "1737",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Established in 1775",
-    "value": "1775",
+    "text": "First settled in 1737; established in 1775",
+    "value": "1737-1775",
     "review": false
    },
    {
@@ -15738,15 +13914,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1761",
-    "value": "1761",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1781",
-    "value": "1781",
+    "text": "First settled in 1761; incorporated in 1781",
+    "value": "1761-1781",
     "review": false
    },
    {
@@ -15788,15 +13958,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1754",
-    "value": "1754",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1781",
-    "value": "1781",
+    "text": "First settled in 1754; incorporated in 1781",
+    "value": "1754-1781",
     "review": false
    },
    {
@@ -15832,15 +13996,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1767",
-    "value": "1767",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1771",
-    "value": "1771",
+    "text": "First settled in 1767; incorporated in 1771",
+    "value": "1767-1771",
     "review": false
    },
    {
@@ -15876,15 +14034,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1762",
-    "value": "1762",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1779",
-    "value": "1779",
+    "text": "First settled in 1762; incorporated in 1779",
+    "value": "1762-1779",
     "review": false
    },
    {
@@ -15920,15 +14072,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1767",
-    "value": "1767",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1780",
-    "value": "1780",
+    "text": "First settled in 1767; incorporated in 1780",
+    "value": "1767-1780",
     "review": false
    },
    {
@@ -15964,15 +14110,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1767",
-    "value": "1767",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1771",
-    "value": "1771",
+    "text": "First settled in 1767; incorporated in 1771",
+    "value": "1767-1771",
     "review": false
    },
    {
@@ -16014,15 +14154,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1739",
-    "value": "1739",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1763",
-    "value": "1763",
+    "text": "First settled in 1739; incorporated in 1763",
+    "value": "1739-1763",
     "review": false
    },
    {
@@ -16058,15 +14192,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1767",
-    "value": "1767",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1776",
-    "value": "1776",
+    "text": "First settled in 1767; incorporated in 1776",
+    "value": "1767-1776",
     "review": false
    },
    {
@@ -16102,15 +14230,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1738",
-    "value": "1738",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1809",
-    "value": "1809",
+    "text": "First settled in 1738; incorporated in 1809",
+    "value": "1738-1809",
     "review": false
    },
    {
@@ -16146,15 +14268,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1765",
-    "value": "1765",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1785",
-    "value": "1785",
+    "text": "First settled in 1765; incorporated in 1785",
+    "value": "1765-1785",
     "review": false
    },
    {
@@ -16190,15 +14306,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1783",
-    "value": "1783",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1805",
-    "value": "1805",
+    "text": "First settled in 1783; incorporated in 1805",
+    "value": "1783-1805",
     "review": false
    },
    {
@@ -16240,15 +14350,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1777",
-    "value": "1777",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1797",
-    "value": "1797",
+    "text": "First settled in 1777; incorporated in 1797",
+    "value": "1777-1797",
     "review": false
    },
    {
@@ -16284,15 +14388,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1770",
-    "value": "1770",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1807",
-    "value": "1807",
+    "text": "First settled in 1770; incorporated in 1807",
+    "value": "1770-1807",
     "review": false
    },
    {
@@ -16328,15 +14426,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1760",
-    "value": "1760",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1777",
-    "value": "1777",
+    "text": "First settled in 1760; incorporated in 1777",
+    "value": "1760-1777",
     "review": false
    },
    {
@@ -16372,15 +14464,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1740",
-    "value": "1740",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1773",
-    "value": "1773",
+    "text": "First settled in 1740; incorporated in 1773",
+    "value": "1740-1773",
     "review": false
    },
    {
@@ -16416,15 +14502,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1750",
-    "value": "1750",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1810",
-    "value": "1810",
+    "text": "First settled in 1750; incorporated in 1810",
+    "value": "1750-1810",
     "review": false
    },
    {
@@ -16460,15 +14540,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1669",
-    "value": "1669",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1870",
-    "value": "1870",
+    "text": "First settled in 1669; incorporated in 1870",
+    "value": "1669-1870",
     "review": false
    },
    {
@@ -16504,15 +14578,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1735",
-    "value": "1735",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1762",
-    "value": "1762",
+    "text": "First settled in 1735; incorporated in 1762",
+    "value": "1735-1762",
     "review": false
    },
    {
@@ -16548,15 +14616,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1762",
-    "value": "1762",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1785",
-    "value": "1785",
+    "text": "First settled in 1762; incorporated in 1785",
+    "value": "1762-1785",
     "review": false
    },
    {
@@ -16592,15 +14654,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1780",
-    "value": "1780",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1783",
-    "value": "1783",
+    "text": "First settled in 1780; incorporated in 1783",
+    "value": "1780-1783",
     "review": false
    },
    {
@@ -16636,15 +14692,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1760",
-    "value": "1760",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1792",
-    "value": "1792",
+    "text": "First settled in 1760; incorporated in 1792",
+    "value": "1760-1792",
     "review": false
    },
    {
@@ -16680,15 +14730,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1762",
-    "value": "1762",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1835",
-    "value": "1835",
+    "text": "First settled in 1762; incorporated in 1835",
+    "value": "1762-1835",
     "review": false
    },
    {
@@ -16724,15 +14768,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1692",
-    "value": "1692",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1779",
-    "value": "1779",
+    "text": "First settled in 1692; incorporated in 1779",
+    "value": "1692-1779",
     "review": false
    },
    {
@@ -16774,15 +14812,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1800",
-    "value": "1800",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1822",
-    "value": "1822",
+    "text": "First settled in 1800; incorporated in 1822",
+    "value": "1800-1822",
     "review": false
    },
    {
@@ -16818,15 +14850,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "settled",
-    "text": "First settled in 1641",
-    "value": "1641",
-    "review": false
-   },
-   {
     "type": "established",
-    "text": "Incorporated in 1864",
-    "value": "1864",
+    "text": "First settled in 1641; incorporated in 1864",
+    "value": "1641-1864",
     "review": false
    },
    {

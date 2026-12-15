@@ -50,9 +50,9 @@ const popTier = (pop) => {
 };
 
 // Reveal order: generic -> specific.
-const TYPE_ORDER = ["county", "settled", "established", "population", "elevation", "superlative", "countySeat", "demonym", "namedFor", "etymology", "firsts", "college", "nickname", "motto", "popCulture", "homeOf", "birthplace"];
+const TYPE_ORDER = ["county", "established", "population", "elevation", "superlative", "countySeat", "demonym", "namedFor", "etymology", "firsts", "college", "nickname", "motto", "popCulture", "homeOf", "birthplace"];
 // Clues that come from the article (vs. guaranteed list-page facts).
-const ARTICLE_TYPES = new Set(["settled", "elevation", "superlative", "countySeat", "demonym", "namedFor", "etymology", "firsts", "college", "nickname", "motto", "popCulture", "homeOf", "birthplace"]);
+const ARTICLE_TYPES = new Set(["established", "elevation", "superlative", "countySeat", "demonym", "namedFor", "etymology", "firsts", "college", "nickname", "motto", "popCulture", "homeOf", "birthplace"]);
 // Clues that need a human eyeball before shipping: lead-paragraph regexes
 // (homeOf, birthplace) and infobox values with known surface noise
 // (nickname/motto: quoted or stacked cells, language-tag leftovers).
@@ -180,7 +180,10 @@ const BIRTHPLACE_EXTRA = {
 // (Hopkinton, Provincetown, Wellfleet, …) from the pool. Towns with no
 // *distinguishing* clue are flagged `weak` instead, so the round sampler
 // can cap how many weak towns appear per game.
-const MIN_CLUES = 4;
+// Rev 4: the settled/incorporated merge removes one clue from every town
+// with distinct years; the floor towns (Hopkinton, Great Barrington,
+// Provincetown, …) drop to 3 clues and must stay playable.
+const MIN_CLUES = 3;
 const MIN_ARTICLE_CLUES = 1;
 // Clues that actually distinguish a town from its county/tier neighbors.
 const SPECIFIC_TYPES = new Set(["countySeat", "demonym", "namedFor", "etymology", "firsts", "college", "nickname", "motto", "popCulture", "homeOf", "birthplace", "superlative"]);
@@ -219,11 +222,15 @@ function buildClues(muni, rec) {
   // when they differ; skip "settled" when redundant.
   const settledYear = firstYear(infoboxValue(ib, /^settled/i));
   const estYear = Number(muni.established);
-  if (settledYear && settledYear !== estYear) add("settled", `First settled in ${settledYear}.`, settledYear);
+  // Rev 4 (playtest): settled + incorporated share ONE clue.
+  const mergedYear = settledYear && settledYear !== estYear ? `${settledYear}-${estYear}` : null;
   // The list's "Year established" is usually the town-incorporation year;
   // phrase it precisely when the infobox agrees.
   const incYear = firstYear(infoboxValue(ib, /^incorporated/i));
-  if (incYear === estYear) add("established", `Incorporated in ${estYear}.`, estYear);
+  if (mergedYear) {
+    const verb = incYear === estYear ? "incorporated" : "established";
+    add("established", `First settled in ${settledYear}; ${verb} in ${estYear}.`, mergedYear);
+  } else if (incYear === estYear) add("established", `Incorporated in ${estYear}.`, estYear);
   else add("established", `Established in ${estYear}.`, estYear);
   const tier = popTier(muni.pop2020);
   add("population", TIERS[tier][1], "tier" + tier);
