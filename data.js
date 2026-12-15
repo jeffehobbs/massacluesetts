@@ -62,6 +62,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "firsts",
+    "text": "Home to the Boston Latin School, the oldest public school in America",
+    "value": "boston latin school",
+    "review": true
+   },
+   {
     "type": "nickname",
     "text": "Locals know it as “Bean Town, Title Town”",
     "value": "bean town, title town",
@@ -130,6 +136,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "college",
+    "text": "Home to Clark University",
+    "value": "clark university",
+    "review": true
+   },
+   {
     "type": "homeOf",
     "text": "Is home to eight colleges and universities",
     "value": "eight colleges and universities",
@@ -190,6 +202,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Takes its name from Springfield, Essex",
     "value": "springfield, essex",
     "review": false
+   },
+   {
+    "type": "firsts",
+    "text": "Is the site of the Springfield Armory because of its central location",
+    "value": "the springfield armory because of its central location",
+    "review": true
    }
   ]
  },
@@ -252,6 +270,18 @@ window.TOWN_QUIZ_DATA = [
     "text": "Takes its name from University of Cambridge",
     "value": "university of cambridge",
     "review": false
+   },
+   {
+    "type": "firsts",
+    "text": "Was one of the first cities established in the Thirteen Colonies",
+    "value": "first cities",
+    "review": true
+   },
+   {
+    "type": "college",
+    "text": "Home to Harvard University",
+    "value": "harvard university",
+    "review": true
    },
    {
     "type": "motto",
@@ -322,6 +352,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "etymology",
+    "text": "The land’s Massachusett name means ‘at the falls’",
+    "value": "at the falls",
+    "review": false
+   },
+   {
     "type": "homeOf",
     "text": "Is home to two institutions of higher education",
     "value": "two institutions of higher education",
@@ -375,6 +411,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "countySeat",
     "text": "Serves as the county seat of Plymouth County",
     "value": "plymouth",
+    "review": false
+   },
+   {
+    "type": "etymology",
+    "text": "The ‘Brock’ in its name comes from an old word meaning ‘badger’",
+    "value": "badger",
     "review": false
    },
    {
@@ -432,6 +474,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Takes its name from John Quincy",
     "value": "john quincy",
     "review": false
+   },
+   {
+    "type": "firsts",
+    "text": "Is the site of the Granite Railway",
+    "value": "the granite railway",
+    "review": true
    },
    {
     "type": "nickname",
@@ -562,6 +610,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Its motto is “Lucem Diffundo”",
     "value": "lucem diffundo",
     "review": true
+   },
+   {
+    "type": "popCulture",
+    "text": "Was the setting for the 2002 film Passionada",
+    "value": "passionada",
+    "review": false
    }
   ]
  },
@@ -668,6 +722,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Its motto is “Industria”",
     "value": "industria",
     "review": true
+   },
+   {
+    "type": "birthplace",
+    "text": "Is the birthplace of Leonard Bernstein and Robert Goulet",
+    "value": "leonard bernstein",
+    "review": false
    }
   ]
  },
@@ -718,6 +778,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Locals know it as “The Garden City”",
     "value": "the garden city",
     "review": true
+   },
+   {
+    "type": "popCulture",
+    "text": "The Fig Newton cookie is named after this city",
+    "value": "fig newton",
+    "review": false
    }
   ]
  },
@@ -976,6 +1042,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "firsts",
+    "text": "Home to the first company to make watches on an assembly line",
+    "value": "company to make watches on an assembly line",
+    "review": true
+   },
+   {
+    "type": "college",
+    "text": "Home to Brandeis University",
+    "value": "brandeis university",
+    "review": true
+   },
+   {
     "type": "nickname",
     "text": "Locals know it as “The Watch City”",
     "value": "the watch city",
@@ -993,7 +1071,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 6,
   "gov": "Representative town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -1024,6 +1102,18 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 49 feet above sea level",
     "value": "49",
     "review": false
+   },
+   {
+    "type": "popCulture",
+    "text": "Scenes from American Hustle were filmed here",
+    "value": "american hustle",
+    "review": false
+   },
+   {
+    "type": "birthplace",
+    "text": "Is the birthplace of John F. Kennedy",
+    "value": "john f. kennedy",
+    "review": false
    }
   ]
  },
@@ -1037,7 +1127,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 6,
   "gov": "Mayor-Council",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -1067,6 +1157,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "elevation",
     "text": "Sits about 20 feet above sea level",
     "value": "20",
+    "review": false
+   },
+   {
+    "type": "firsts",
+    "text": "Is the site of the Battle of Chelsea Creek",
+    "value": "the battle of chelsea creek",
+    "review": true
+   },
+   {
+    "type": "popCulture",
+    "text": "The film Next Stop Wonderland takes its title from this city’s Wonderland station",
+    "value": "next stop wonderland",
     "review": false
    }
   ]
@@ -1118,6 +1220,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Takes its name from Plymouth, England",
     "value": "plymouth, england",
     "review": false
+   },
+   {
+    "type": "firsts",
+    "text": "Is the site of the colony founded in 1620 by the Mayflower Pilgrims",
+    "value": "the colony founded in 1620 by the mayflower pilgrims",
+    "review": true
    },
    {
     "type": "nickname",
@@ -1338,6 +1446,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "etymology",
+    "text": "Its Nipmuc-derived name likely means ‘chief fishing place’ or ‘big watery place’",
+    "value": "nipmuc",
+    "review": false
+   },
+   {
+    "type": "firsts",
+    "text": "Home to the first American producer of friction matches",
+    "value": "friction matches",
+    "review": true
+   },
+   {
     "type": "motto",
     "text": "Its motto is “Industriæ Variæ”",
     "value": "industriæ variæ",
@@ -1461,7 +1581,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 5,
   "gov": "Mayor-Council",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -1491,6 +1611,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "elevation",
     "text": "Sits about 8 feet above sea level",
     "value": "8",
+    "review": false
+   },
+   {
+    "type": "popCulture",
+    "text": "Was home to the set of the 2012 TV series Boston’s Finest",
+    "value": "boston’s finest",
     "review": false
    }
   ]
@@ -1704,6 +1830,18 @@ window.TOWN_QUIZ_DATA = [
     "text": "Serves as the county seat of Essex County",
     "value": "essex",
     "review": false
+   },
+   {
+    "type": "firsts",
+    "text": "Is the site of the executions during the Witch Trials",
+    "value": "the executions during the witch trials",
+    "review": true
+   },
+   {
+    "type": "college",
+    "text": "Home to Salem State University",
+    "value": "salem state university",
+    "review": true
    },
    {
     "type": "motto",
@@ -1980,10 +2118,22 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "college",
+    "text": "Home to Fitchburg State University",
+    "value": "fitchburg state university",
+    "review": true
+   },
+   {
     "type": "nickname",
     "text": "Locals know it as “City by the River, The Burg”",
     "value": "city by the river, the burg",
     "review": true
+   },
+   {
+    "type": "popCulture",
+    "text": "In the Harry Potter world, this city is home to the Fitchburg Finches Quidditch team",
+    "value": "fitchburg finches",
+    "review": false
    }
   ]
  },
@@ -2136,6 +2286,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "etymology",
+    "text": "Before settlers, the area was called Waranoke — ‘the winding land’",
+    "value": "waranoke",
+    "review": false
+   },
+   {
     "type": "nickname",
     "text": "Locals know it as “The Whip City”",
     "value": "the whip city",
@@ -2153,7 +2309,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 5,
   "gov": "Manager-Council",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -2183,6 +2339,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "elevation",
     "text": "Sits about 8 feet above sea level",
     "value": "8",
+    "review": false
+   },
+   {
+    "type": "etymology",
+    "text": "Its first name, Winnisimmet, meant ‘swamp hill’ in the Naumkeag language",
+    "value": "winnisimmet",
     "review": false
    }
   ]
@@ -2396,6 +2558,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Its motto is “Industria et Copia”",
     "value": "industria et copia",
     "review": true
+   },
+   {
+    "type": "birthplace",
+    "text": "Is the birthplace of Volleyball",
+    "value": "volleyball",
+    "review": true
    }
   ]
  },
@@ -2534,6 +2702,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Takes its name from Chelmsford, Essex",
     "value": "chelmsford, essex",
     "review": false
+   },
+   {
+    "type": "firsts",
+    "text": "Was one of the first large-scale factory towns in the United States",
+    "value": "factory towns",
+    "review": true
    }
   ]
  },
@@ -2686,6 +2860,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "firsts",
+    "text": "Is the site of the first shots of the American Revolutionary War",
+    "value": "the first shots of the american revolutionary war",
+    "review": true
+   },
+   {
     "type": "nickname",
     "text": "Locals know it as “Birthplace of American Liberty”",
     "value": "birthplace of american liberty",
@@ -2740,6 +2920,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 125 feet above sea level",
     "value": "125",
     "review": false
+   },
+   {
+    "type": "firsts",
+    "text": "Home to the first area of Southeastern Massachusetts to be settled by Europeans, in 1652",
+    "value": "first settled",
+    "review": true
    },
    {
     "type": "motto",
@@ -2946,6 +3132,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Takes its name from Needham Market",
     "value": "needham market",
     "review": false
+   },
+   {
+    "type": "college",
+    "text": "Home to Olin College",
+    "value": "olin college",
+    "review": true
    }
   ]
  },
@@ -3334,6 +3526,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Its motto is “Caritas, educatio, justitia”",
     "value": "caritas, educatio, justitia",
     "review": true
+   },
+   {
+    "type": "popCulture",
+    "text": "Who’s Afraid of Virginia Woolf? was filmed here",
+    "value": "virginia woolf",
+    "review": false
    }
   ]
  },
@@ -3347,7 +3545,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 5,
   "gov": "Representative town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -3378,6 +3576,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 141 feet above sea level",
     "value": "141",
     "review": false
+   },
+   {
+    "type": "college",
+    "text": "Home to Wellesley College",
+    "value": "wellesley college",
+    "review": true
    }
   ]
  },
@@ -3650,6 +3854,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "firsts",
+    "text": "Is the site of the first integrated iron works in North America",
+    "value": "the first integrated iron works in north america",
+    "review": true
+   },
+   {
     "type": "motto",
     "text": "Its motto is “Sachems”",
     "value": "sachems",
@@ -3704,6 +3914,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Takes its name from Danvers Osborn",
     "value": "danvers osborn",
     "review": false
+   },
+   {
+    "type": "firsts",
+    "text": "Is the site of Danvers State Hospital",
+    "value": "danvers state hospital",
+    "review": true
    },
    {
     "type": "nickname",
@@ -4585,7 +4801,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 5,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -4616,6 +4832,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 154 feet above sea level",
     "value": "154",
     "review": false
+   },
+   {
+    "type": "birthplace",
+    "text": "Is the birthplace of Olympic figure-skating medalist Nancy Kerrigan",
+    "value": "nancy kerrigan",
+    "review": true
    }
   ]
  },
@@ -5161,7 +5383,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -5192,6 +5414,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 105 feet above sea level",
     "value": "105",
     "review": false
+   },
+   {
+    "type": "college",
+    "text": "Home to Wheaton College",
+    "value": "wheaton college",
+    "review": true
    }
   ]
  },
@@ -5508,10 +5736,22 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "firsts",
+    "text": "Home to the first inland colonial settlement in New England",
+    "value": "inland colonial settlement in new england",
+    "review": true
+   },
+   {
     "type": "motto",
     "text": "Its motto is “Quam Firma Res Concordia”",
     "value": "quam firma res concordia",
     "review": true
+   },
+   {
+    "type": "popCulture",
+    "text": "Assassin’s Creed III and Assassin’s Creed Valhalla both feature this town",
+    "value": "assassin’s creed",
+    "review": false
    }
   ]
  },
@@ -5619,7 +5859,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Mayor-Council",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -5649,6 +5889,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "elevation",
     "text": "Sits about 36 feet above sea level",
     "value": "36",
+    "review": false
+   },
+   {
+    "type": "popCulture",
+    "text": "It inspired H. P. Lovecraft’s fictional town of Innsmouth",
+    "value": "innsmouth",
     "review": false
    }
   ]
@@ -7230,6 +7476,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Serves as the county seat of Nantucket County",
     "value": "nantucket",
     "review": false
+   },
+   {
+    "type": "firsts",
+    "text": "Home to the first quarter of 2018",
+    "value": "quarter of 2018",
+    "review": true
    }
   ]
  },
@@ -7513,7 +7765,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -7543,6 +7795,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "elevation",
     "text": "Sits about 509 feet above sea level",
     "value": "509",
+    "review": false
+   },
+   {
+    "type": "birthplace",
+    "text": "Is the birthplace of Clara Barton, founder of the American Red Cross",
+    "value": "clara barton",
     "review": false
    }
   ]
@@ -10537,7 +10795,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -10567,6 +10825,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "elevation",
     "text": "Sits about 259 feet above sea level",
     "value": "259",
+    "review": false
+   },
+   {
+    "type": "popCulture",
+    "text": "They Might Be Giants named their 1988 album after this town",
+    "value": "they might be giants",
     "review": false
    }
   ]
@@ -11347,7 +11611,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -11377,6 +11641,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "elevation",
     "text": "Sits about 151 feet above sea level",
     "value": "151",
+    "review": false
+   },
+   {
+    "type": "popCulture",
+    "text": "It’s the home of the Dover Demon, a creature supposedly sighted here",
+    "value": "dover demon",
     "review": false
    }
   ]
@@ -11958,6 +12228,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "firsts",
+    "text": "Is the site of Shakespeare & Company and Tanglewood",
+    "value": "shakespeare & company and tanglewood",
+    "review": true
+   },
+   {
     "type": "motto",
     "text": "Its motto is “En La Rose, Je Fleurie”",
     "value": "en la rose, je fleurie",
@@ -11975,7 +12251,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -12006,6 +12282,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 151 feet above sea level",
     "value": "151",
     "review": false
+   },
+   {
+    "type": "college",
+    "text": "Home to Deerfield Academy",
+    "value": "deerfield academy",
+    "review": true
    }
   ]
  },
@@ -12521,7 +12803,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 2,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -12552,6 +12834,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 633 feet above sea level",
     "value": "633",
     "review": false
+   },
+   {
+    "type": "birthplace",
+    "text": "Is the birthplace of Lucy Stone",
+    "value": "lucy stone",
+    "review": true
    }
   ]
  },
@@ -12999,7 +13287,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 2,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -13029,6 +13317,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "elevation",
     "text": "Sits about 49 feet above sea level",
     "value": "49",
+    "review": false
+   },
+   {
+    "type": "popCulture",
+    "text": "This town appears in the video game Fallout 4",
+    "value": "fallout 4",
     "review": false
    }
   ]
@@ -13763,6 +14057,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "elevation",
     "text": "Sits about 843 feet above sea level",
     "value": "843",
+    "review": false
+   },
+   {
+    "type": "popCulture",
+    "text": "Arlo Guthrie’s ‘Alice’s Restaurant’ describes a real spot here",
+    "value": "alice’s restaurant",
     "review": false
    },
    {
@@ -15655,7 +15955,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 0,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -15685,6 +15985,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "elevation",
     "text": "Sits about 2,064 feet above sea level",
     "value": "2064",
+    "review": false
+   },
+   {
+    "type": "superlative",
+    "text": "Sits at the highest elevation of any municipality in Massachusetts",
+    "value": "highest",
     "review": false
    }
   ]

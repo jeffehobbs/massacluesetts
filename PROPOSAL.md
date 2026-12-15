@@ -19,6 +19,28 @@ same city/town class, now invisibly via the town record's `type` field
 instead of clue 1. §3.1 rows 1 and 3 are struck through; §7's showcase
 rounds predate the change.
 
+**Revision 3 (Dec 2026, the "dry clues" pass):** added five clue types
+mined from article prose and one computed from the corpus: `etymology`
+(5 towns, hand-curated — Lowell's Massachusett name means "at the
+falls", Chelsea's first name Winnisimmet meant "swamp hill"); `firsts`
+(17 towns, one per town, site-of preferred — Lexington "Is the site of
+the first shots of the American Revolutionary War", Springfield "Is the
+site of the Springfield Armory"); `college` (9 towns — "Home to Harvard
+University." for Cambridge, Clark University for Worcester);
+`popCulture` (13 towns, hand-curated — the Fig Newton cookie is named
+after Newton; Newburyport inspired Lovecraft's Innsmouth; Nahant appears
+in Fallout 4); and a computed `superlative` (Peru: "Sits at the highest
+elevation of any municipality in Massachusetts"). `birthplace` expanded
+2 → 7 towns via "known as the birthplace of X" and reverse "X was born
+in {town}" patterns plus three hand-verified extras (Leonard Bernstein &
+Robert Goulet in Lawrence, John F. Kennedy in Brookline, Clara Barton in
+Oxford). A "famous resident" clue was investigated and rejected:
+Notable-people sections are unusable as a structured source (citation
+banners inline, stub heads), and "currently lives in" facts don't exist
+cleanly in the prose. Effects: distribution now 4–11 per town (mode 5);
+towns with at least one distinguishing clue rose 134 → 149 (weak 217 →
+202). §3.1 rows 15–19 are the additions.
+
 ---
 
 ## 1. Concept
@@ -63,8 +85,8 @@ Identical pacing to Personal Life (proven on iOS, PWA-installable):
   in `localStorage`, end screen as a fake Wikipedia article with an
   `.infobox` result table. All of this lifts directly.
 
-A round uses **all** of a town's clues (measured, rev 2: 4–10 per town;
-215 of 351 towns have exactly 5), revealed generic → specific. The player
+A round uses **all** of a town's clues (measured, rev 3: 4–11 per town;
+198 of 351 towns have exactly 5), revealed generic → specific. The player
 never sees a "clue budget" — the tension is how long they can resist
 guessing.
 
@@ -88,12 +110,17 @@ own article — richer, but variable).
 | 6 | `population` — 2020 census tier | list | 100% | "Between 20,000 and 50,000 people call this place home." |
 | 7 | `elevation` | article | 99% | "Sits about 180 feet above sea level." |
 | 8 | `countySeat` | list | 5% (17 towns) | "Serves as the county seat of Essex County." |
-| 9 | `demonym` | article | 7% (25 towns) | "People from here are called Dracuteer." |
+| 9 | `demonym` | article | 7% (23 towns) | "People from here are called Dracuteer." |
 | 10 | `namedFor` — namesake | article | 14% (48 towns) | "Takes its name from Boston, Lincolnshire." |
-| 11 | `nickname` | article | 17% (59 towns) | "Locals know it as 'The Meadow City'." (Northampton) |
+| 11 | `nickname` | article | 14% (50 towns) | "Locals know it as 'The Meadow City'." (Northampton) |
 | 12 | `motto` | article | 12% (41 towns) | "Its motto is 'En La Rose, Je Fleurie'." (Lenox) |
-| 13 | `homeOf` — lead-paragraph | article | 10% (35 towns) | "Is home to the House of Seven Gables." (Salem) |
-| 14 | `birthplace` — lead-paragraph | article | 0.6% (2 towns) | "Is the birthplace of two U.S. presidents—John Adams and his son John Quincy Adams." (Quincy) |
+| 13 | `homeOf` — lead-paragraph | article | 7% (26 towns) | "Is home to the House of Seven Gables." (Salem) |
+| 14 | `birthplace` — lead-paragraph + curated | article | 2% (7 towns) | "Is the birthplace of two U.S. presidents—John Adams and his son John Quincy Adams." (Quincy) |
+| 15 | `superlative` — computed statewide extreme | corpus | 0.3% (1 town) | "Sits at the highest elevation of any municipality in Massachusetts." (Peru) |
+| 16 | `etymology` — hand-curated name meaning | article | 1.4% (5 towns) | "The land's Massachusett name means 'at the falls'." (Lowell) |
+| 17 | `firsts` — "first"/"site of" lead claims | article | 5% (17 towns) | "Is the site of the first shots of the American Revolutionary War." (Lexington) |
+| 18 | `college` — institution in the lead | article | 2.6% (9 towns) | "Home to Harvard University." (Cambridge) |
+| 19 | `popCulture` — hand-curated pop-culture tie | article | 3.7% (13 towns) | "The Fig Newton cookie is named after this city." (Newton) |
 
 \* 343 towns carry a "Settled" row; 14 of them settle and incorporate in the
 same year, where the clue would duplicate `established`, so it's suppressed.

@@ -50,13 +50,13 @@ const popTier = (pop) => {
 };
 
 // Reveal order: generic -> specific.
-const TYPE_ORDER = ["county", "settled", "established", "population", "elevation", "countySeat", "demonym", "namedFor", "nickname", "motto", "homeOf", "birthplace"];
+const TYPE_ORDER = ["county", "settled", "established", "population", "elevation", "superlative", "countySeat", "demonym", "namedFor", "etymology", "firsts", "college", "nickname", "motto", "popCulture", "homeOf", "birthplace"];
 // Clues that come from the article (vs. guaranteed list-page facts).
-const ARTICLE_TYPES = new Set(["settled", "elevation", "countySeat", "demonym", "namedFor", "nickname", "motto", "homeOf", "birthplace"]);
+const ARTICLE_TYPES = new Set(["settled", "elevation", "superlative", "countySeat", "demonym", "namedFor", "etymology", "firsts", "college", "nickname", "motto", "popCulture", "homeOf", "birthplace"]);
 // Clues that need a human eyeball before shipping: lead-paragraph regexes
 // (homeOf, birthplace) and infobox values with known surface noise
 // (nickname/motto: quoted or stacked cells, language-tag leftovers).
-const REVIEW_TYPES = new Set(["homeOf", "birthplace", "nickname", "motto"]);
+const REVIEW_TYPES = new Set(["homeOf", "birthplace", "nickname", "motto", "firsts", "college"]);
 
 // --- human review pass (Dec 2026, full dump read line-by-line) ---
 // Clues to drop outright: Wikipedia-side errors, truncated captures,
@@ -87,8 +87,27 @@ const REVIEW_DROP = new Set([
   "Hopedale,_Massachusetts|homeOf",       // "highly ranked schools" — not a place
   "Deerfield,_Massachusetts|homeOf",      // truncated capture
   "Petersham,_Massachusetts|homeOf",      // conservation land — not quiz-worthy
-  // birthplace: truncated capture
-  "Stoneham,_Massachusetts|birthplace",   // ends mid-phrase "and is th"
+  // (Stoneham's truncated birthplace capture moved to REVIEW_FIX — the
+  // rev-3 reverse "was born in" pattern doesn't cover this phrasing.)
+  // firsts (rev-3 candidate-dump review): junk, truncated, or dubious claims
+  "New_Bedford,_Massachusetts|firsts",   // "first half of the 19th century" — junk
+  "Nantucket,_Massachusetts|firsts",     // "first quarter of 2018" — junk
+  "Tisbury,_Massachusetts|firsts",       // "first names of the port" — junk
+  "Watertown,_Massachusetts|firsts",     // truncated capture
+  "Uxbridge,_Massachusetts|firsts",      // "first US Air Force Dress Uniform" — odd
+  "Carver,_Massachusetts|firsts",        // "first governor of the Plymouth Colony" — dubious
+  "Holyoke,_Massachusetts|firsts",       // "first accurate means of measuring large-scale flows" — vague
+  "Dedham,_Massachusetts|firsts",        // "first public school in America in 1643" — conflicts with Boston Latin
+  "Oxford,_Massachusetts|firsts",        // Clara Barton claim → moved to birthplace (BIRTHPLACE_EXTRA)
+  // college: wrong town or too obscure to quiz
+  "Lowell,_Massachusetts|college",       // Middlesex Community College
+  "New_Bedford,_Massachusetts|college",  // "States Coast Guard Academy" — it's in Connecticut
+  "Chelmsford,_Massachusetts|college",   // Innovation Academy — obscure
+  "Gardner,_Massachusetts|college",      // Mount Wachusett CC
+  "Grafton,_Massachusetts|college",      // Tufts — campus is not in Grafton
+  "Harvard,_Massachusetts|college",      // Harvard University is not in the town of Harvard
+  // birthplace: disputed title
+  "Marblehead,_Massachusetts|birthplace", // "birthplace of the American Navy" — disputed
 ]);
 // Clues to keep but with a corrected value (re-rendered from the template).
 const REVIEW_FIX = new Map([
@@ -96,7 +115,60 @@ const REVIEW_FIX = new Map([
   ["Ashland,_Massachusetts|nickname", "Clock Town"],           // concatenated cell
   ["Springfield,_Massachusetts|demonym", "Springfieldian"],    // run-together w/ footnote marker
   ["Somerville,_Massachusetts|demonym", "Somervillian"],       // stray ", Villen" tail
+  ["Stoneham,_Massachusetts|birthplace", { text: "Is the birthplace of Olympic figure-skating medalist Nancy Kerrigan.", value: "Nancy Kerrigan" }],
+  // rev-3 firsts/college captures needing hand-written phrasing (Boston's
+  // page key is plain "Boston" — no ",_Massachusetts" suffix).
+  ["Boston|firsts", { text: "Home to the Boston Latin School, the oldest public school in America.", value: "Boston Latin School" }],
+  ["Cambridge,_Massachusetts|firsts", { text: "Was one of the first cities established in the Thirteen Colonies.", value: "first cities" }],
+  ["Chelmsford,_Massachusetts|firsts", { text: "Was one of the first large-scale factory towns in the United States.", value: "factory towns" }],
+  ["Dartmouth,_Massachusetts|firsts", { text: "Home to the first area of Southeastern Massachusetts to be settled by Europeans, in 1652.", value: "first settled" }],
+  ["Chicopee,_Massachusetts|firsts", { text: "Home to the first American producer of friction matches.", value: "friction matches" }],
+  ["Cambridge,_Massachusetts|college", { text: "Home to Harvard University.", value: "Harvard University" }],
 ]);
+// FIX values may also be objects { text, value } for types without a
+// re-render template (firsts, college): text replaces the clue wholesale.
+
+// --- rev-3 curated maps (hand-reviewed Dec 2026) ---
+// Etymology and popular-culture prose is too varied for a fair auto-
+// template, so the good ones are transcribed here by hand after reading
+// every candidate (scan-ideas.mjs lists sources; re-crawls should extend
+// these maps when new towns gain etymology / popular-culture sentences).
+const ETYMOLOGY = {
+  // Only clean NON-English-name etymologies: English namesakes are already
+  // covered by the `namedFor` type. Hand-picked from the 31 scan hits; the
+  // rest were junk-context, misconceptions, or meaning-less in the corpus.
+  "Lowell,_Massachusetts": { text: "The land’s Massachusett name means ‘at the falls’.", value: "at the falls" },
+  "Brockton,_Massachusetts": { text: "The ‘Brock’ in its name comes from an old word meaning ‘badger’.", value: "badger" },
+  "Westfield,_Massachusetts": { text: "Before settlers, the area was called Waranoke — ‘the winding land’.", value: "Waranoke" },
+  "Chelsea,_Massachusetts": { text: "Its first name, Winnisimmet, meant ‘swamp hill’ in the Naumkeag language.", value: "Winnisimmet" },
+  "Chicopee,_Massachusetts": { text: "Its Nipmuc-derived name likely means ‘chief fishing place’ or ‘big watery place’.", value: "Nipmuc" },
+};
+const POP_CULTURE = {
+  // Hand-curated from the 27 "In popular culture" sections; the other 14
+  // were too obscure to quiz (Arlington, Salem, Natick, Dartmouth,
+  // Falmouth, North Attleborough, Milford, Georgetown, Cohasset, Boxford,
+  // Chatham, Rowley, Worthington, Chilmark).
+  "Newton,_Massachusetts": { text: "The Fig Newton cookie is named after this city.", value: "Fig Newton" },
+  "New_Bedford,_Massachusetts": { text: "Was the setting for the 2002 film Passionada.", value: "Passionada" },
+  "Brookline,_Massachusetts": { text: "Scenes from American Hustle were filmed here.", value: "American Hustle" },
+  "Revere,_Massachusetts": { text: "The film Next Stop Wonderland takes its title from this city’s Wonderland station.", value: "Next Stop Wonderland" },
+  "Everett,_Massachusetts": { text: "Was home to the set of the 2012 TV series Boston’s Finest.", value: "Boston’s Finest" },
+  "Fitchburg,_Massachusetts": { text: "In the Harry Potter world, this city is home to the Fitchburg Finches Quidditch team.", value: "Fitchburg Finches" },
+  "Northampton,_Massachusetts": { text: "Who’s Afraid of Virginia Woolf? was filmed here.", value: "Virginia Woolf" },
+  "Concord,_Massachusetts": { text: "Assassin’s Creed III and Assassin’s Creed Valhalla both feature this town.", value: "Assassin’s Creed" },
+  "Newburyport,_Massachusetts": { text: "It inspired H. P. Lovecraft’s fictional town of Innsmouth.", value: "Innsmouth" },
+  "Lincoln,_Massachusetts": { text: "They Might Be Giants named their 1988 album after this town.", value: "They Might Be Giants" },
+  "Dover,_Massachusetts": { text: "It’s the home of the Dover Demon, a creature supposedly sighted here.", value: "Dover Demon" },
+  "Nahant,_Massachusetts": { text: "This town appears in the video game Fallout 4.", value: "Fallout 4" },
+  "Stockbridge,_Massachusetts": { text: "Arlo Guthrie’s ‘Alice’s Restaurant’ describes a real spot here.", value: "Alice’s Restaurant" },
+};
+// Hand-verified birthplaces the lead regexes don't capture (probe Dec 2026;
+// historically documented). Added only when no birthplace clue fired.
+const BIRTHPLACE_EXTRA = {
+  "Lawrence,_Massachusetts": { text: "Is the birthplace of Leonard Bernstein and Robert Goulet.", value: "Leonard Bernstein" },
+  "Brookline,_Massachusetts": { text: "Is the birthplace of John F. Kennedy.", value: "John F. Kennedy" },
+  "Oxford,_Massachusetts": { text: "Is the birthplace of Clara Barton, founder of the American Red Cross.", value: "Clara Barton" },
+};
 
 // Rev 2 (playtest): the `official` (city/town) and `gov` clue types were
 // removed — both read as arbitrary trivia. Every town lost exactly those
@@ -111,7 +183,7 @@ const REVIEW_FIX = new Map([
 const MIN_CLUES = 4;
 const MIN_ARTICLE_CLUES = 1;
 // Clues that actually distinguish a town from its county/tier neighbors.
-const SPECIFIC_TYPES = new Set(["countySeat", "demonym", "namedFor", "nickname", "motto", "homeOf", "birthplace"]);
+const SPECIFIC_TYPES = new Set(["countySeat", "demonym", "namedFor", "etymology", "firsts", "college", "nickname", "motto", "popCulture", "homeOf", "birthplace", "superlative"]);
 const MAX_CLUE_LEN = 120; // skip over-long values (messy infobox cells)
 
 // Strip alphabetic footnote markers too ("Springfieldian[a]Springfielder").
@@ -212,8 +284,60 @@ function buildClues(muni, rec) {
   }
   const home = grabLead(/\bis home to ([^.!,;]{3,60})/, /\bis home to ([^!,;]{3,60})/);
   if (home) add("homeOf", `Is home to ${home}.`, home);
-  const birth = grabLead(/\bis (?:the |also )?birthplace of ([^.!,;]{3,60})/, /\bis (?:the |also )?birthplace of ([^!,;]{3,60})/);
+  // Birthplace: three capture strategies, first match wins (all flagged).
+  let birth = grabLead(/\bis (?:the |also )?birthplace of ([^.!,;]{3,60})/, /\bis (?:the |also )?birthplace of ([^!,;]{3,60})/);
+  if (!birth) {
+    // known-as: 'known as the "Birthplace of Volleyball"' (Holyoke)
+    const ka = lead.match(/(?:known as|referred to as|billed as)\s+(?:the\s+)?["']?Birthplace of ([^"'.,;]{3,50})/i);
+    if (ka) birth = clean(ka[1]);
+  }
+  if (!birth) {
+    // reverse: 'Lucy Stone was born in West Brookfield' — anchored to this
+    // town's name so "born in France"-style sentences can't fire.
+    const esc = muni.name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/\s+/g, "\\s+");
+    const rev = lead.match(new RegExp("([A-Z][A-Za-z'.-]+(?:\\s+[A-Z][A-Za-z'.-]+){0,3})[\\s,]+(?:was\\s+|were\\s+)?born in\\s+" + esc + "\\b"));
+    if (rev) birth = clean(rev[1]);
+  }
   if (birth) add("birthplace", `Is the birthplace of ${birth}.`, birth);
+  else {
+    // Hand-verified extras the lead regexes don't catch. Pushed directly
+    // with review:false — hand-curated, not a regex capture.
+    const bx = BIRTHPLACE_EXTRA[rec.page];
+    if (bx && bx.text.length <= MAX_CLUE_LEN) {
+      clues.push({ type: "birthplace", text: clean(bx.text), value: String(bx.value).toLowerCase(), review: false });
+    }
+  }
+
+  // --- rev-3: "firsts" and "site of" claims in the lead (review-flagged).
+  // One clue per town, site-of preferred: when both shapes fire, the site
+  // claim is the more specific one (and the pair would read redundant).
+  const oneOfCap = grabLead(/\bone of the first ([^.!,;]{3,70})/, /\bone of the first ([^!,;]{3,70})/);
+  const firstCap = oneOfCap ? null : grabLead(/\bthe first ([^.!,;]{3,70})/, /\bthe first ([^!,;]{3,70})/);
+  let firstsText = null;
+  let firstsVal = null;
+  if (oneOfCap) { firstsText = `Was one of the first ${oneOfCap}.`; firstsVal = oneOfCap; }
+  else if (firstCap) { firstsText = `Home to the first ${firstCap}.`; firstsVal = firstCap; }
+  const siteCap = grabLead(/\bthe site of ([^.!,;]{3,70})/, /\bthe site of ([^!,;]{3,70})/);
+  if (siteCap) add("firsts", `Is the site of ${siteCap}.`, siteCap);
+  else if (firstsText) add("firsts", firstsText, firstsVal);
+
+  // --- rev-3: college/university named in the lead (review-flagged) ---
+  const colM = lead.match(/\b([A-Z][A-Za-z'.&]*(?:\s+[A-Z][A-Za-z'.&]*){0,2}\s+(?:College|University|Academy))\b/);
+  if (colM) {
+    const col = clean(colM[1]);
+    const homeLc = (home || "").toLowerCase();
+    const colLc = col.toLowerCase();
+    // Skip when the homeOf capture already covers the same institution
+    // (e.g. Williamstown / Williams College).
+    const dupOfHome = homeLc && (homeLc.includes(colLc) || colLc.includes(homeLc));
+    if (!dupOfHome && col.length <= 50) add("college", `Home to ${col}.`, col);
+  }
+
+  // --- rev-3: curated maps (hand-reviewed; see map comments above) ---
+  const etym = ETYMOLOGY[rec.page];
+  if (etym) add("etymology", etym.text, etym.value);
+  const pc = POP_CULTURE[rec.page];
+  if (pc) add("popCulture", pc.text, pc.value);
 
   clues.sort((a, b) => TYPE_ORDER.indexOf(a.type) - TYPE_ORDER.indexOf(b.type));
   return clues;
@@ -230,15 +354,36 @@ function applyReview(clues, page) {
     if (REVIEW_DROP.has(key)) continue;
     const fix = REVIEW_FIX.get(key);
     if (fix) {
-      c.value = fix.toLowerCase();
-      if (c.type === "demonym") c.text = clean(`People from here are called ${fix}.`);
-      else if (c.type === "nickname") c.text = clean(`Locals know it as “${fix}”.`);
-      else if (c.type === "motto") c.text = clean(`Its motto is “${fix}”.`);
+      if (typeof fix === "object") {
+        c.text = clean(fix.text);
+        c.value = String(fix.value != null ? fix.value : fix.text).toLowerCase();
+      } else {
+        c.value = fix.toLowerCase();
+        if (c.type === "demonym") c.text = clean(`People from here are called ${fix}.`);
+        else if (c.type === "nickname") c.text = clean(`Locals know it as “${fix}”.`);
+        else if (c.type === "motto") c.text = clean(`Its motto is “${fix}”.`);
+      }
     }
     out.push(c);
   }
   return out;
 }
+
+// --- rev-3: elevation superlatives, computed across the whole corpus ---
+// (The infobox "Highest elevation" row exists for only 4 towns, so the
+// superlative is derived from the plain Elevation rows instead.)
+const elevOf = new Map();
+for (const muni of MUNIS) {
+  const rec = raw.find((r) => r.page === muni.page);
+  if (!rec) continue;
+  const m = (infoboxValue(rec.infobox, /^elevation/i) || "").match(/([\d,]+)\s*(?:ft|feet)\b/i);
+  if (m) elevOf.set(muni.page, parseInt(m[1].replace(/,/g, ""), 10));
+}
+const elevVals = [...elevOf.values()];
+const maxElev = Math.max(...elevVals);
+const minElev = Math.min(...elevVals);
+const maxTies = elevVals.filter((v) => v === maxElev).length;
+const minTies = elevVals.filter((v) => v === minElev).length;
 
 // ------------------------------------------------------------------ run
 const included = [];
@@ -250,6 +395,17 @@ for (const muni of MUNIS) {
   const rec = raw.find((r) => r.page === muni.page);
   if (!rec) { excluded.push({ name: muni.name, why: "no article fetched" }); continue; }
   const clues = applyReview(buildClues(muni, rec), muni.page);
+  // rev-3 superlatives (computed corpus-wide; not review-flagged).
+  const elev = elevOf.get(muni.page);
+  let superAdded = false;
+  if (maxTies === 1 && elev === maxElev) {
+    clues.push({ type: "superlative", text: clean("Sits at the highest elevation of any municipality in Massachusetts."), value: "highest", review: false });
+    superAdded = true;
+  } else if (minTies === 1 && elev === minElev) {
+    clues.push({ type: "superlative", text: clean("Sits at the lowest elevation of any municipality in Massachusetts."), value: "lowest", review: false });
+    superAdded = true;
+  }
+  if (superAdded) clues.sort((a, b) => TYPE_ORDER.indexOf(a.type) - TYPE_ORDER.indexOf(b.type));
   const articleClues = clues.filter((c) => ARTICLE_TYPES.has(c.type));
   if (clues.length < MIN_CLUES) { excluded.push({ name: muni.name, why: `only ${clues.length} clues` }); continue; }
   if (articleClues.length < MIN_ARTICLE_CLUES) { excluded.push({ name: muni.name, why: `only ${articleClues.length} article-derived clues` }); continue; }
