@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Massacluesetts — the Massachusetts town quiz</title>
+<meta name="description" content="Which Massachusetts town is it? Guess from a stream of Wikipedia clues — three towns, one at a time. Answer early for more points!">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="theme-color" content="#123B27">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Massacluesetts — the Massachusetts town quiz">
+<meta property="og:description" content="Which Massachusetts town is it? Guess from a stream of Wikipedia clues — three towns, one at a time. Answer early for more points!">
+<meta property="og:url" content="https://jeffehobbs.github.io/massacluesetts/">
+<meta property="og:image" content="https://jeffehobbs.github.io/massacluesetts/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Massacluesetts — the Massachusetts town quiz">
+<meta name="twitter:description" content="Which Massachusetts town is it? Guess from a stream of Wikipedia clues — three towns, one at a time. Answer early for more points!">
+<meta name="twitter:image" content="https://jeffehobbs.github.io/massacluesetts/img/og-image.jpg">
+<style>
+  :root {
+    --wiki-bg: #f8f9fa; --wiki-paper: #ffffff; --wiki-border: #a2a9b1;
+    --wiki-link: #3366cc; --wiki-text: #202122; --wiki-muted: #54595d;
+    --accent: #3366cc; --good: #14866d; --bad: #d73333;
+    --accent-solid: #123B27; --accent-hover: #1d5a3c;
+    --hover-bg: #eaf3ff; --good-bg: #d5fdf4; --bad-bg: #ffe3e3;
+    --soft-border: #eaecf0;
+  }
+  /* Dark mode: follows the OS/browser preference (Wikipedia-dark-ish palette) */
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --wiki-bg: #0e1116; --wiki-paper: #171b21; --wiki-border: #4a5157;
+      --wiki-link: #7da7f4; --wiki-text: #e8eaed; --wiki-muted: #9aa0a6;
+      --accent: #7da7f4; --good: #57c9a5; --bad: #f28b82;
+      --accent-solid: #1d5a3c; --accent-hover: #2a7a52;
+      --hover-bg: rgba(125, 167, 244, .12); --good-bg: rgba(87, 201, 165, .14);
+      --bad-bg: rgba(242, 139, 130, .14); --soft-border: #2c3238;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--wiki-bg); color: var(--wiki-text);
+    min-height: 100vh; display: flex; flex-direction: column; align-items: center;
+  }
+  .page { width: 100%; max-width: 760px; padding: 16px; flex: 1; }
+
+  /* Wikipedia-ish article chrome */
+  .article {
+    background: var(--wiki-paper); border: 1px solid var(--wiki-border);
+    border-radius: 2px; padding: 20px 24px 28px;
+  }
+  h1.title {
+    font-family: "Linux Libertine", "Georgia", "Times New Roman", serif;
+    font-weight: normal; font-size: 1.9em; line-height: 1.3;
+    border-bottom: 1px solid var(--wiki-border); padding-bottom: 4px; margin-bottom: 12px;
+  }
+  .article h2.sechead {
+    font-family: "Linux Libertine", "Georgia", "Times New Roman", serif;
+    font-weight: normal; font-size: 1.45em; margin: 18px 0 6px;
+    border-bottom: 1px solid var(--wiki-border); padding-bottom: 2px;
+  }
+  .article h3.clue {
+    font-family: "Linux Libertine", "Georgia", "Times New Roman", serif;
+    font-weight: normal; font-size: 1.15em; margin: 14px 0 4px;
+  }
+  .article p.blurb { color: var(--wiki-muted); font-size: .92em; margin-bottom: 10px; }
+  .fadein { animation: fadein .5s ease; }
+  @keyframes fadein { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+
+  /* HUD */
+  .hud {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-bottom: 10px; font-size: .95em; color: var(--wiki-muted);
+  }
+  .hud .points { font-weight: 700; color: var(--accent); font-size: 1.15em; }
+  .hud .points.bump { animation: bump .4s ease; }
+  @keyframes bump { 30% { transform: scale(1.35); } }
+
+  /* Answer buttons */
+  .roundmeta { color: var(--wiki-muted); font-size: .9em; margin-bottom: 10px; }
+  .answers { display: grid; gap: 10px; margin: 0 0 20px; }
+  .answers button {
+    font: inherit; text-align: left; padding: 12px 14px; cursor: pointer;
+    color: var(--wiki-text);
+    background: var(--wiki-paper); border: 1px solid var(--wiki-border); border-radius: 2px;
+    transition: background .12s, border-color .12s; position: relative;
+  }
+  .answers button:hover:not(:disabled) { background: var(--hover-bg); border-color: var(--accent); }
+  .answers button:disabled { opacity: .55; cursor: default; }
+  .answers button .key {
+    display: inline-block; min-width: 1.5em; text-align: center; margin-right: 10px;
+    border: 1px solid var(--wiki-border); border-radius: 3px; font-size: .8em;
+    color: var(--wiki-muted); padding: 1px 4px; background: var(--wiki-bg);
+  }
+  .answers button.correct { background: var(--good-bg); border-color: var(--good); }
+  .answers button.wrong { background: var(--bad-bg); border-color: var(--bad); }
+  .answers button.reveal { border-color: var(--good); box-shadow: 0 0 0 1px var(--good); }
+
+  .feedback { margin-top: 14px; font-size: .98em; min-height: 1.4em; }
+  .feedback a { color: var(--wiki-link); }
+  .feedback .verdict { font-weight: 700; }
+  .feedback .verdict.good { color: var(--good); }
+  .feedback .verdict.bad { color: var(--bad); }
+
+  .nextbtn {
+    margin-top: 12px; font: inherit; padding: 8px 18px; cursor: pointer;
+    background: var(--accent-solid); color: #fff; border: none; border-radius: 2px;
+  }
+  .nextbtn:hover { background: var(--accent-hover); }
+
+  /* Start / end screens (Wikipedia-article style) */
+  .wiki-body p { line-height: 1.6; margin-bottom: 10px; }
+  .wiki-body ul { margin: 0 0 10px 26px; line-height: 1.6; }
+  .wiki-body li { margin-bottom: 4px; }
+  #start-highscore { min-height: 1.6em; } /* reserve the line so the button never jumps when a high score loads */
+  .infobox {
+    float: right; clear: right; margin: 0 0 12px 18px; width: 240px;
+    border: 1px solid var(--wiki-border); border-radius: 2px;
+    background: var(--wiki-bg); font-size: .9em;
+  }
+  .infobox .ib-title {
+    text-align: center; font-weight: 700; padding: 6px 8px; font-size: 1.1em;
+    border-bottom: 1px solid var(--wiki-border);
+    font-family: "Linux Libertine", Georgia, serif;
+  }
+  .infobox table { width: 100%; border-collapse: collapse; }
+  .infobox th, .infobox td {
+    padding: 5px 8px; border-top: 1px solid var(--soft-border); text-align: left; vertical-align: top;
+  }
+  .infobox th { font-weight: 600; color: var(--wiki-muted); width: 42%; }
+  .clear { clear: both; }
+  .startbtn {
+    font: inherit; font-size: 1.05em; padding: 9px 24px; margin-top: 6px; cursor: pointer;
+    background: var(--accent-solid); color: #fff; border: none; border-radius: 2px;
+  }
+  .startbtn:hover { background: var(--accent-hover); }
+  .startbtns { display: flex; gap: 10px; flex-wrap: wrap; }
+  .startbtn.secondary {
+    background: transparent; color: var(--accent); border: 1px solid var(--accent);
+  }
+  .startbtn.secondary:hover { background: var(--hover-bg); }
+  @media (max-width: 520px) {
+    .infobox { float: none; width: 100%; margin: 0 0 12px; }
+  }
+  .hidden { display: none; }
+  .countdown { font-size: .85em; color: var(--wiki-muted); margin-top: 8px; }
+  footer { color: var(--wiki-muted); font-size: .8em; padding: 14px; text-align: center; }
+  .mutebtn {
+    position: fixed; bottom: 12px; right: 12px; z-index: 10;
+    font-size: 1.05em; line-height: 1; padding: 7px 9px; cursor: pointer;
+    background: var(--wiki-paper); border: 1px solid var(--wiki-border);
+    border-radius: 3px; opacity: .85;
+  }
+  .mutebtn:hover { opacity: 1; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- START SCREEN -->
+  <div id="screen-start" class="article wiki-body">
+    <h1 class="title">Massacluesetts</h1>
+    <p><strong>Which Massachusetts town is it?</strong> Each round streams facts
+       about one of the state's 351 municipalities — pulled from Wikipedia, one
+       clue at a time. Three towns are offered; the real one stays redacted
+       until you answer.</p>
+    <h2 class="sechead">How to play</h2>
+    <ul>
+      <li>Ten rounds per game. Each round gives you three possible towns.</li>
+      <li>Clues appear one at a time — generic first, specific last. Press
+          <strong>1</strong>, <strong>2</strong> or <strong>3</strong> (or click an
+          answer) at any point to lock it in.</li>
+      <li>Let every clue appear without answering and the round scores
+          <strong>0</strong>.</li>
+    </ul>
+    <h2 class="sechead">Scoring</h2>
+    <p>Answering after the first clue is worth <strong>5 points</strong>; the value
+       drops by one for every clue shown, bottoming out at <strong>1 point</strong>
+       once five clues are on the screen. The sooner you guess, the more you earn.</p>
+    <p>Prefer to skip the clock? <strong>Timerless mode</strong> shows all of a
+       town's clues at once, scrambled — no timers, and every correct answer is
+       worth <strong>5 points</strong>.</p>
+    <p id="start-highscore"></p>
+    <div class="startbtns">
+      <button class="startbtn" id="btn-start">Start the quiz</button>
+      <button class="startbtn secondary" id="btn-start-timerless">Timerless mode</button>
+    </div>
+  </div>
+
+  <!-- GAME SCREEN -->
+  <div id="screen-game" class="hidden">
+    <div class="hud">
+      <span>Round <span id="hud-round">1</span>/10</span>
+      <span class="points" id="hud-points">0 pts</span>
+    </div>
+    <div class="article">
+      <div class="roundmeta" id="roundmeta"></div>
+      <div class="answers" id="answers"></div>
+      <h1 class="title" id="article-title">???</h1>
+      <h2 class="sechead">Town clues</h2>
+      <div id="clues"></div>
+      <div class="feedback" id="feedback"></div>
+      <div class="countdown hidden" id="countdown"></div>
+    </div>
+  </div>
+
+  <!-- END SCREEN -->
+  <div id="screen-end" class="article wiki-body hidden">
+    <h1 class="title">Final score</h1>
+    <div class="infobox">
+      <div class="ib-title">Result</div>
+      <table>
+        <tr><th>Score</th><td id="end-score">0 / 50</td></tr>
+        <tr><th>Rank</th><td id="end-rank">—</td></tr>
+        <tr><th>High score</th><td id="end-best">—</td></tr>
+      </table>
+    </div>
+    <p id="end-lead"></p>
+    <p id="end-highscore"></p>
+    <div class="clear"></div>
+    <button class="startbtn" id="btn-again">Play again</button>
+  </div>
+
+</div>
+<footer>Facts sourced from Wikipedia (en.wikipedia.org), © Wikipedia contributors, licensed CC BY-SA 4.0. Not affiliated with the Wikimedia Foundation.</footer>
+<button id="btn-mute" class="mutebtn" title="Toggle sound" aria-label="Toggle sound">🔊</button>
+
+<script src="data.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
