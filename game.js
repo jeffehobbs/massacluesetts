@@ -13,7 +13,7 @@
     round: $("hud-round"), points: $("hud-points"), title: $("article-title"),
     meta: $("roundmeta"),
     clues: $("clues"), answers: $("answers"), feedback: $("feedback"),
-    countdown: $("countdown"), startHigh: $("start-highscore"),
+    countdown: $("countdown"), startHigh: $("start-highscore"), mapbox: $("mapbox"),
     endLead: $("end-lead"), endScore: $("end-score"), endRank: $("end-rank"),
     endBest: $("end-best"), endHigh: $("end-highscore"),
   };
@@ -169,6 +169,8 @@
     updateHud(false);
     el.title.textContent = "???";
     el.clues.innerHTML = "";
+    el.mapbox.innerHTML = "";
+    el.mapbox.classList.add("hidden");
     el.feedback.innerHTML = "";
     el.countdown.classList.add("hidden");
     if (mode === "timerless") {
@@ -248,6 +250,26 @@
     reveal(options[i].page === current.page, i);
   }
 
+  function renderMap() {
+    const md = window.MAP_DATA;
+    const pt = md && md.coords && md.coords[current.page];
+    if (!pt) { el.mapbox.classList.add("hidden"); el.mapbox.innerHTML = ""; return; }
+    const dots = options
+      .filter((o) => o.page !== current.page)
+      .map((o) => {
+        const p = md.coords[o.page];
+        return p ? `<circle class="map-decoy" cx="${p[0]}" cy="${p[1]}" r="7"/>` : "";
+      })
+      .join("");
+    el.mapbox.innerHTML =
+      `<svg viewBox="0 0 ${md.w} ${md.h}" role="img" aria-label="Map of Massachusetts showing ${current.name}">` +
+      `<path class="map-outline" d="${md.outline}"/>${dots}` +
+      `<circle class="map-dot" cx="${pt[0]}" cy="${pt[1]}" r="11"/>` +
+      `<text class="map-label" x="${pt[0]}" y="${pt[1] - 18}">${current.name}</text>` +
+      `</svg>`;
+    el.mapbox.classList.remove("hidden");
+  }
+
   function reveal(correct, picked) {
     if (answered) return;
     answered = true;
@@ -280,6 +302,7 @@
         `It was <strong>${place}</strong> — ${link}.`;
     }
     el.feedback.innerHTML = html;
+    renderMap();
 
     const next = document.createElement("button");
     next.className = "nextbtn";

@@ -1,12 +1,13 @@
 /* Massacluesetts service worker: precache the app shell + data on install,
    network-first with cache fallback afterwards (so updated content wins
    online, and the game still works fully offline). */
-const CACHE = "massacluesetts-v4";
+const CACHE = "massacluesetts-v5";
 const CORE = [
   "./",
   "./index.html",
   "./game.js",
   "./data.js",
+  "./map-data.js",
   "./site.webmanifest",
   "./img/favicon.png",
   "./img/apple-touch-icon.png",

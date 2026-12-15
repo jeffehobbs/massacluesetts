@@ -52,6 +52,15 @@ the two floor towns with distinct years and no plain Elevation row (Great
 Barrington, Provincetown) sit at 3 clues and still clear the gate
 (MIN_CLUES 4 → 3). Weak count unchanged (202).
 
+**Revision 5 (Dec 2026, playtest feedback):** after a round is revealed, a
+small map of Massachusetts shows where the town actually is — the state
+outline plus a dot at the town's coordinates, with grey dots marking the two
+decoys. Build-time dataset (`map-data.js`, ~16KB): centroids parsed from each
+article's infobox Coordinates row (Wikipedia, CC BY-SA 4.0 — all 351 towns
+have one); outline from Census-derived 1:10m state boundaries (public domain,
+Douglas-Peucker simplified, islands included). Both files are committed and
+service-worker precached, so the map works fully offline.
+
 ---
 
 ## 1. Concept
