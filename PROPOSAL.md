@@ -76,6 +76,18 @@ weak 228; distribution 3–9 (mode 4). (3) Boston's type normalizes from
 "City (capital)" to "City" — it was the only town of its class, and the
 decoy picker's same-class filter silently excluded it from every game.
 
+**Revision 7 (Dec 2026, playtest feedback):** two changes, both aimed at
+the "first four clues are dull" problem. (1) New `politics` clue in slot 2:
+every town's 2024 presidential vote share — "In the 2024 presidential
+election, this city voted roughly 77% Democratic and 20% Republican." —
+from MIT Election Lab precinct returns aggregated to municipality level
+(351/351 coverage, open data, attribution in the footer). Universal but
+inherently interesting, and sharp: the clue value is the exact rounded
+D/R split. (2) Front-loading: each town's most evocative specific clue
+(pop culture, firsts, nickname, …) moves up to slot 3 when it isn't
+already there — 113 of 351 towns. The reveal ladder is now county →
+politics → best flavor → years → population → elevation → the rest.
+
 ---
 
 ## 1. Concept
@@ -156,6 +168,7 @@ own article — richer, but variable).
 | 17 | `firsts` — "first"/"site of" lead claims | article | 5% (17 towns) | "Is the site of the first shots of the American Revolutionary War." (Lexington) |
 | 18 | `college` — institution in the lead | article | 2.6% (9 towns) | "Home to Harvard University." (Cambridge) |
 | 19 | `popCulture` — hand-curated pop-culture tie | article | 3.7% (13 towns) | "The Fig Newton cookie is named after this city." (Newton) |
+| 20 | `politics` — 2024 presidential vote share | external (MEDSL) | 100% | "In the 2024 presidential election, this city voted roughly 77% Democratic and 20% Republican." (Boston) |
 
 † The first crawl found 0 nickname/motto rows — an extractor bug: these live
 in `<td>` full-data rows (Lenox's motto is exactly one), not the `<th>` label
@@ -191,7 +204,10 @@ hand-verified and unflagged.
   and elevations give 189 distinct values. Rev 6 sharpened population: the
   old tier bands put 86 towns in one rung; the 2-significant-figure
   approximations top out at 12 towns sharing a value (150 distinct values
-  across 351). `namedFor`/`demonym`/`nickname`/`motto`/`homeOf` are
+  across 351). Rev 7 put politics in slot 2: every town now carries its
+  2024 presidential vote share — interesting at any position, and sharp
+  (the clue value is the exact rounded D/R split, so only identical
+  splits share it). `namedFor`/`demonym`/`nickname`/`motto`/`homeOf` are
   usually true of exactly one town. Guessing on clue 1 is a 1-in-3 coin
   flip with extra steps; waiting for clue 8 is nearly knowing the answer.
   That gradient is exactly what makes the 5→1 scoring honest.
@@ -199,7 +215,7 @@ hand-verified and unflagged.
   of 351 towns (35%) carry at least one *distinguishing* clue (county seat,
   namesake, demonym, nickname, motto, "home to", birthplace, plus the rev-3
   firsts / college / pop-culture / etymology facts). The other 228 rounds
-  resolve on county → years → population → elevation — still diagnostic, just
+  resolve on county → politics → years → population → elevation — still diagnostic, just
   less flavorful. The curator flags those towns `weak` and the round sampler
   caps weak rounds at ≤4 per game. The second crawl lifted this rate from
   26% to 42% via nickname/motto recapture, and rev 3's five new clue types
@@ -324,7 +340,11 @@ game (static site, no server — same as personal-life)
 ```
 
 Build-time facts (not runtime): the game ships a static data file exactly
-like Personal Life's `data.js`; no Wikipedia calls from the client.
+like Personal Life's `data.js`; no Wikipedia calls from the client. The
+politics clue builds the same way: `build-politics-data.mjs` aggregates the
+MIT Election Lab's 2024 precinct returns (a pinned Harvard Dataverse file)
+into `politics-data.js`, which the curator folds into `data.js` at build
+time — the browser never sees the 18MB raw file.
 
 **Curation workflow** (mirrors Personal Life's `curate.mjs`):
 

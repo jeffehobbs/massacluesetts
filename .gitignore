@@ -1,4 +1,6 @@
 *.log
 .DS_Store
 node_modules/
+curate-report.txtma2024.tab
+ma2024.tab
 curate-report.txt

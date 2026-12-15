@@ -14,6 +14,10 @@ const RAW = new URL(process.argv[2] ? "./" + process.argv[2] : "./raw-towns.json
 const MUNIS = JSON.parse(readFileSync(new URL("./municipalities.json", import.meta.url), "utf8"));
 const raw = JSON.parse(readFileSync(RAW, "utf8"));
 const muniByPage = Object.fromEntries(MUNIS.map((m) => [m.page, m]));
+// Rev 7: 2024 presidential vote shares (built by build-politics-data.mjs).
+const polWin = {};
+new Function("window", readFileSync(new URL("./politics-data.js", import.meta.url), "utf8"))(polWin);
+const POLITICS = polWin.POLITICS_DATA.towns;
 
 // ---------------------------------------------------------------- regions
 const REGION = {
@@ -60,7 +64,9 @@ const approxPop = (pop) => {
 };
 
 // Reveal order: generic -> specific.
-const TYPE_ORDER = ["county", "established", "population", "elevation", "superlative", "countySeat", "demonym", "namedFor", "etymology", "firsts", "college", "nickname", "motto", "popCulture", "homeOf", "birthplace"];
+const TYPE_ORDER = ["county", "politics", "established", "population", "elevation", "superlative", "countySeat", "demonym", "namedFor", "etymology", "firsts", "college", "nickname", "motto", "popCulture", "homeOf", "birthplace"];
+// Rev 7: which specific clues are worth pulling up to slot 3 (most evocative first).
+const FRONTLOAD_PRIORITY = ["popCulture", "firsts", "nickname", "homeOf", "birthplace", "etymology", "college", "namedFor", "motto", "superlative"];
 // Clues that come from the article (vs. guaranteed list-page facts).
 const ARTICLE_TYPES = new Set(["established", "elevation", "superlative", "countySeat", "demonym", "namedFor", "etymology", "firsts", "college", "nickname", "motto", "popCulture", "homeOf", "birthplace"]);
 // Clues that need a human eyeball before shipping: lead-paragraph regexes
@@ -408,6 +414,7 @@ const excluded = [];
 const typeCounts = {};
 const reviewCounts = {};
 const nameDrops = [];
+let frontLoads = 0;
 
 for (const muni of MUNIS) {
   const rec = raw.find((r) => r.page === muni.page);
@@ -427,6 +434,23 @@ for (const muni of MUNIS) {
     else keptClues.push(c);
   }
   clues = keptClues;
+  // Rev 7: 2024 presidential vote share — universal, interesting, and
+  // never contains the town's name ("this town"/"this city" phrasing).
+  const pol = POLITICS[muni.page];
+  if (pol) {
+    const place = /city/i.test(muni.type) ? "city" : "town";
+    const tie = Math.abs(pol.d - pol.r) <= 2;
+    clues.push({
+      type: "politics",
+      text: clean(
+        tie
+          ? `In the 2024 presidential election, this ${place} was essentially tied — roughly ${pol.d}% Democratic and ${pol.r}% Republican.`
+          : `In the 2024 presidential election, this ${place} voted roughly ${pol.d}% Democratic and ${pol.r}% Republican.`
+      ),
+      value: `${pol.d}-${pol.r}`,
+      review: false,
+    });
+  }
   // rev-3 superlatives (computed corpus-wide; not review-flagged).
   const elev = elevOf.get(muni.page);
   let superAdded = false;
@@ -437,7 +461,18 @@ for (const muni of MUNIS) {
     clues.push({ type: "superlative", text: clean("Sits at the lowest elevation of any municipality in Massachusetts."), value: "lowest", review: false });
     superAdded = true;
   }
-  if (superAdded) clues.sort((a, b) => TYPE_ORDER.indexOf(a.type) - TYPE_ORDER.indexOf(b.type));
+  clues.sort((a, b) => TYPE_ORDER.indexOf(a.type) - TYPE_ORDER.indexOf(b.type)); // rev 7: always re-sort — the politics clue is appended after buildClues' internal sort
+  // Rev 7: pull the most evocative specific clue up to slot 3 — right after
+  // county + politics — so the interesting clue arrives before the dry rungs.
+  for (const t of FRONTLOAD_PRIORITY) {
+    const i = clues.findIndex((c) => c.type === t);
+    if (i > 2) {
+      const [c] = clues.splice(i, 1);
+      clues.splice(2, 0, c);
+      frontLoads++;
+      break;
+    }
+  }
   const articleClues = clues.filter((c) => ARTICLE_TYPES.has(c.type));
   if (clues.length < MIN_CLUES) { excluded.push({ name: muni.name, why: `only ${clues.length} clues` }); continue; }
   if (articleClues.length < MIN_ARTICLE_CLUES) { excluded.push({ name: muni.name, why: `only ${articleClues.length} article-derived clues` }); continue; }
@@ -515,6 +550,8 @@ report.push(`\nWeak towns (no distinguishing clue — settle on years/elevation)
 report.push("  " + weakTowns.map((t) => t.name).join(", "));
 report.push(`\nName-in-clue drops (rev 6): ${nameDrops.length}`);
 for (const d of nameDrops) report.push("  " + d);
+report.push(`\nPolitics clue (rev 7): ${included.filter((t) => t.clues.some((c) => c.type === "politics")).length} / ${included.length} towns`);
+report.push(`Front-loaded best specific clue to slot 3 (rev 7): ${frontLoads} towns`);
 
 report.push("\nSample towns:");
 const samples = ["Boston", "Worcester", "Lenox", "Nantucket", "Northampton", "Everett"].map((n) => included.find((t) => t.name === n)).filter(Boolean);
