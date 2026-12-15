@@ -33,16 +33,6 @@ const REGION = {
   Nantucket: "the Islands",
 };
 
-// ------------------------------------------------------- government forms
-const GOV_TEXT = {
-  "Open town meeting": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year.",
-  "Representative town meeting": "Governed by a representative town meeting: voters elect delegates who decide town business.",
-  "Mayor-Council": "Runs a mayor-council government.",
-  "Manager-Council": "Runs a council-manager government: a professional manager handles day-to-day operations.",
-  "Mayor-Manager-Council": "Runs a hybrid government: a mayor, a council, and a professional manager.",
-  "Administrator-Council": "Runs an administrator-council government.",
-};
-
 // ------------------------------------------------------- population tiers
 const TIERS = [
   [1000, "Fewer than 1,000 people call this place home."],
@@ -60,7 +50,7 @@ const popTier = (pop) => {
 };
 
 // Reveal order: generic -> specific.
-const TYPE_ORDER = ["official", "county", "gov", "settled", "established", "population", "elevation", "countySeat", "demonym", "namedFor", "nickname", "motto", "homeOf", "birthplace"];
+const TYPE_ORDER = ["county", "settled", "established", "population", "elevation", "countySeat", "demonym", "namedFor", "nickname", "motto", "homeOf", "birthplace"];
 // Clues that come from the article (vs. guaranteed list-page facts).
 const ARTICLE_TYPES = new Set(["settled", "elevation", "countySeat", "demonym", "namedFor", "nickname", "motto", "homeOf", "birthplace"]);
 // Clues that need a human eyeball before shipping: lead-paragraph regexes
@@ -108,14 +98,17 @@ const REVIEW_FIX = new Map([
   ["Somerville,_Massachusetts|demonym", "Somervillian"],       // stray ", Villen" tail
 ]);
 
-const MIN_CLUES = 6;
-// Gate lowered from 2 to 1 after full-corpus run: a handful of towns
-// (Concord, Hopkinton, Provincetown, …) settle and incorporate in the same
-// year (settled clue deduped) or lack a plain Elevation row, leaving one
-// article-derived clue. They still clear MIN_CLUES via the five guaranteed
-// list facts; excluding them would drop expected names from the pool.
-// Towns with no *distinguishing* clue are flagged `weak` instead, so the
-// round sampler can cap how many weak towns appear per game.
+// Rev 2 (playtest): the `official` (city/town) and `gov` clue types were
+// removed — both read as arbitrary trivia. Every town lost exactly those
+// two clues, so the floor drops 6 → 4: the three remaining guaranteed list
+// facts (county, established, population) plus ≥1 article-derived clue.
+// Gate history: article-clue gate lowered 2 → 1 after the full-corpus run
+// (settle=incorporate dedupes or a missing Elevation row leave some towns
+// with one article clue); excluding them would drop expected names
+// (Hopkinton, Provincetown, Wellfleet, …) from the pool. Towns with no
+// *distinguishing* clue are flagged `weak` instead, so the round sampler
+// can cap how many weak towns appear per game.
+const MIN_CLUES = 4;
 const MIN_ARTICLE_CLUES = 1;
 // Clues that actually distinguish a town from its county/tier neighbors.
 const SPECIFIC_TYPES = new Set(["countySeat", "demonym", "namedFor", "nickname", "motto", "homeOf", "birthplace"]);
@@ -143,14 +136,10 @@ function buildClues(muni, rec) {
   };
 
   // --- guaranteed facts from the municipality list page ---
-  if (muni.type.startsWith("City")) {
-    add("official", "This place is officially a city — one of just 59 in Massachusetts.", "city");
-  } else {
-    add("official", "This place is officially a town — one of 292 in Massachusetts.", "town");
-  }
+  // (Rev 2: the city/town `official` and `gov` clues were removed after
+  // playtest — arbitrary trivia. The city/town class still shapes decoys
+  // via the town record's `type` field, invisibly.)
   add("county", `Sits in ${muni.county} County, in ${REGION[muni.county] || muni.county}.`, muni.county);
-  const govText = GOV_TEXT[muni.gov];
-  if (govText) add("gov", govText, muni.gov.toLowerCase());
 
   // --- article-derived facts ---
   const ib = rec.infobox;

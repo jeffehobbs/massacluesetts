@@ -15,7 +15,7 @@ const js = readFileSync(new URL("./data.js", import.meta.url), "utf8")
 const towns = JSON.parse(js.replace("window.TOWN_QUIZ_DATA = ", "").replace(/;\s*$/, ""));
 
 const SPECIFIC = new Set(["namedFor", "demonym", "nickname", "motto", "homeOf", "birthplace", "countySeat"]);
-const EARLY = new Set(["official", "county", "gov", "settled", "established", "population", "elevation"]);
+const EARLY = new Set(["county", "settled", "established", "population", "elevation"]);
 
 // How many of the answer's clue values does the decoy also carry?
 const sharedCount = (a, b) => {
@@ -29,14 +29,11 @@ const differsOn = (a, b) => a.clues.length - sharedCount(a, b);
 // and diverges on the late specific clues (so the round resolves on them).
 function pickDecoys(answer, pool, used) {
   const av = new Map(answer.clues.map((c) => [c.type, c.value]));
-  const answerOfficial = av.get("official");
   const candidates = pool
     .filter((t) => t.page !== answer.page && !used.has(t.page))
-    // Clue 1 must never eliminate a decoy: same city/town class, always.
-    .filter((t) => {
-      const o = t.clues.find((c) => c.type === "official");
-      return o && o.value === answerOfficial;
-    })
+    // Same city/town class keeps the option set coherent (invisible
+    // plausibility pairing — the city/town clue was removed after playtest).
+    .filter((t) => t.type === answer.type)
     .filter((t) => differsOn(answer, t) >= 2) // weak anti-near-twin
     .map((t) => {
       const tv = new Map(t.clues.map((c) => [c.type, c.value]));

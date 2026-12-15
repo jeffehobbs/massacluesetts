@@ -14,21 +14,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Suffolk County, in northeastern Massachusetts",
     "value": "suffolk",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -100,21 +88,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a hybrid government: a mayor, a council, and a professional manager",
-    "value": "mayor-manager-council",
     "review": false
    },
    {
@@ -174,21 +150,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Hampden County, in western Massachusetts",
     "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -242,21 +206,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a hybrid government: a mayor, a council, and a professional manager",
-    "value": "mayor-manager-council",
     "review": false
    },
    {
@@ -322,21 +274,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a hybrid government: a mayor, a council, and a professional manager",
-    "value": "mayor-manager-council",
     "review": false
    },
    {
@@ -402,21 +342,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Plymouth County, in southeastern Massachusetts",
     "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -470,21 +398,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Norfolk County, in southeastern Massachusetts",
     "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -544,21 +460,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Essex County, in northeastern Massachusetts",
     "value": "essex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -618,21 +522,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Bristol County, in southeastern Massachusetts",
     "value": "bristol",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -686,21 +578,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Bristol County, in southeastern Massachusetts",
     "value": "bristol",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -742,21 +622,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Essex County, in northeastern Massachusetts",
     "value": "essex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -816,21 +684,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -878,21 +734,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -946,21 +790,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -1002,21 +834,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Essex County, in northeastern Massachusetts",
     "value": "essex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -1070,21 +890,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -1132,21 +940,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -1200,21 +996,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Norfolk County, in southeastern Massachusetts",
     "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by a representative town meeting: voters elect delegates who decide town business",
-    "value": "representative town meeting",
     "review": false
    },
    {
@@ -1256,21 +1040,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Suffolk County, in northeastern Massachusetts",
     "value": "suffolk",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -1312,21 +1084,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Plymouth County, in southeastern Massachusetts",
     "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by a representative town meeting: voters elect delegates who decide town business",
-    "value": "representative town meeting",
     "review": false
    },
    {
@@ -1380,21 +1140,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -1436,21 +1184,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Bristol County, in southeastern Massachusetts",
     "value": "bristol",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -1516,21 +1252,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Norfolk County, in southeastern Massachusetts",
     "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -1584,21 +1308,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Hampden County, in western Massachusetts",
     "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -1646,21 +1358,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Essex County, in northeastern Massachusetts",
     "value": "essex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -1714,21 +1414,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Essex County, in northeastern Massachusetts",
     "value": "essex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -1776,21 +1464,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -1832,21 +1508,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Barnstable County, in Cape Cod",
     "value": "barnstable",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a council-manager government: a professional manager handles day-to-day operations",
-    "value": "manager-council",
     "review": false
    },
    {
@@ -1900,21 +1564,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Bristol County, in southeastern Massachusetts",
     "value": "bristol",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -1974,21 +1626,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by a representative town meeting: voters elect delegates who decide town business",
-    "value": "representative town meeting",
     "review": false
    },
    {
@@ -2036,21 +1676,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Essex County, in northeastern Massachusetts",
     "value": "essex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -2104,21 +1732,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Berkshire County, in western Massachusetts",
     "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -2172,21 +1788,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -2234,21 +1838,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Essex County, in northeastern Massachusetts",
     "value": "essex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -2302,21 +1894,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by a representative town meeting: voters elect delegates who decide town business",
-    "value": "representative town meeting",
     "review": false
    },
    {
@@ -2370,21 +1950,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -2432,21 +2000,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -2494,21 +2050,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -2562,21 +2106,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Hampden County, in western Massachusetts",
     "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -2624,21 +2156,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Suffolk County, in northeastern Massachusetts",
     "value": "suffolk",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a council-manager government: a professional manager handles day-to-day operations",
-    "value": "manager-council",
     "review": false
    },
    {
@@ -2680,21 +2200,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Hampshire County, in western Massachusetts",
     "value": "hampshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a council-manager government: a professional manager handles day-to-day operations",
-    "value": "manager-council",
     "review": false
    },
    {
@@ -2754,21 +2262,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Norfolk County, in southeastern Massachusetts",
     "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -2810,21 +2306,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by a representative town meeting: voters elect delegates who decide town business",
-    "value": "representative town meeting",
     "review": false
    },
    {
@@ -2872,21 +2356,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Hampden County, in western Massachusetts",
     "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -2940,21 +2412,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by a representative town meeting: voters elect delegates who decide town business",
-    "value": "representative town meeting",
     "review": false
    },
    {
@@ -3002,21 +2462,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Essex County, in northeastern Massachusetts",
     "value": "essex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -3058,21 +2506,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by a representative town meeting: voters elect delegates who decide town business",
-    "value": "representative town meeting",
     "review": false
    },
    {
@@ -3114,21 +2550,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a council-manager government: a professional manager handles day-to-day operations",
-    "value": "manager-council",
     "review": false
    },
    {
@@ -3176,21 +2600,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Norfolk County, in southeastern Massachusetts",
     "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a council-manager government: a professional manager handles day-to-day operations",
-    "value": "manager-council",
     "review": false
    },
    {
@@ -3238,21 +2650,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by a representative town meeting: voters elect delegates who decide town business",
-    "value": "representative town meeting",
     "review": false
    },
    {
@@ -3312,21 +2712,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Bristol County, in southeastern Massachusetts",
     "value": "bristol",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by a representative town meeting: voters elect delegates who decide town business",
-    "value": "representative town meeting",
     "review": false
    },
    {
@@ -3374,21 +2762,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Norfolk County, in southeastern Massachusetts",
     "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs an administrator-council government",
-    "value": "administrator-council",
     "review": false
    },
    {
@@ -3442,21 +2818,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -3504,21 +2868,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Barnstable County, in Cape Cod",
     "value": "barnstable",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by a representative town meeting: voters elect delegates who decide town business",
-    "value": "representative town meeting",
     "review": false
    },
    {
@@ -3560,21 +2912,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Norfolk County, in southeastern Massachusetts",
     "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by a representative town meeting: voters elect delegates who decide town business",
-    "value": "representative town meeting",
     "review": false
    },
    {
@@ -3622,21 +2962,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Norfolk County, in southeastern Massachusetts",
     "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by a representative town meeting: voters elect delegates who decide town business",
-    "value": "representative town meeting",
     "review": false
    },
    {
@@ -3678,21 +3006,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -3734,21 +3050,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Essex County, in northeastern Massachusetts",
     "value": "essex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -3796,21 +3100,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Bristol County, in southeastern Massachusetts",
     "value": "bristol",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a council-manager government: a professional manager handles day-to-day operations",
-    "value": "manager-council",
     "review": false
    },
    {
@@ -3852,21 +3144,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by a representative town meeting: voters elect delegates who decide town business",
-    "value": "representative town meeting",
     "review": false
    },
    {
@@ -3914,21 +3194,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -3976,21 +3244,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Essex County, in northeastern Massachusetts",
     "value": "essex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -4038,21 +3294,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Hampshire County, in western Massachusetts",
     "value": "hampshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -4106,21 +3350,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Norfolk County, in southeastern Massachusetts",
     "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by a representative town meeting: voters elect delegates who decide town business",
-    "value": "representative town meeting",
     "review": false
    },
    {
@@ -4162,21 +3394,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Norfolk County, in southeastern Massachusetts",
     "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by a representative town meeting: voters elect delegates who decide town business",
-    "value": "representative town meeting",
     "review": false
    },
    {
@@ -4218,21 +3438,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Hampden County, in western Massachusetts",
     "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -4280,21 +3488,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Hampden County, in western Massachusetts",
     "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -4336,21 +3532,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Plymouth County, in southeastern Massachusetts",
     "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a council-manager government: a professional manager handles day-to-day operations",
-    "value": "manager-council",
     "review": false
    },
    {
@@ -4392,21 +3576,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Norfolk County, in southeastern Massachusetts",
     "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by a representative town meeting: voters elect delegates who decide town business",
-    "value": "representative town meeting",
     "review": false
    },
    {
@@ -4448,21 +3620,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Essex County, in northeastern Massachusetts",
     "value": "essex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by a representative town meeting: voters elect delegates who decide town business",
-    "value": "representative town meeting",
     "review": false
    },
    {
@@ -4510,21 +3670,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Essex County, in northeastern Massachusetts",
     "value": "essex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by a representative town meeting: voters elect delegates who decide town business",
-    "value": "representative town meeting",
     "review": false
    },
    {
@@ -4584,21 +3732,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by a representative town meeting: voters elect delegates who decide town business",
-    "value": "representative town meeting",
     "review": false
    },
    {
@@ -4640,21 +3776,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -4714,21 +3838,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Norfolk County, in southeastern Massachusetts",
     "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by a representative town meeting: voters elect delegates who decide town business",
-    "value": "representative town meeting",
     "review": false
    },
    {
@@ -4776,21 +3888,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by a representative town meeting: voters elect delegates who decide town business",
-    "value": "representative town meeting",
     "review": false
    },
    {
@@ -4844,21 +3944,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Plymouth County, in southeastern Massachusetts",
     "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -4900,21 +3988,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by a representative town meeting: voters elect delegates who decide town business",
-    "value": "representative town meeting",
     "review": false
    },
    {
@@ -4956,21 +4032,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Norfolk County, in southeastern Massachusetts",
     "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by a representative town meeting: voters elect delegates who decide town business",
-    "value": "representative town meeting",
     "review": false
    },
    {
@@ -5036,21 +4100,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Bristol County, in southeastern Massachusetts",
     "value": "bristol",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -5098,21 +4150,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Barnstable County, in Cape Cod",
     "value": "barnstable",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -5154,21 +4194,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -5210,21 +4238,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Norfolk County, in southeastern Massachusetts",
     "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -5272,21 +4288,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Plymouth County, in southeastern Massachusetts",
     "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -5340,21 +4344,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Plymouth County, in southeastern Massachusetts",
     "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -5402,21 +4394,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -5464,21 +4444,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Bristol County, in southeastern Massachusetts",
     "value": "bristol",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -5520,21 +4488,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -5588,21 +4544,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Plymouth County, in southeastern Massachusetts",
     "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -5644,21 +4588,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -5700,21 +4632,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by a representative town meeting: voters elect delegates who decide town business",
-    "value": "representative town meeting",
     "review": false
    },
    {
@@ -5762,21 +4682,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -5824,21 +4732,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -5886,21 +4782,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Hampden County, in western Massachusetts",
     "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by a representative town meeting: voters elect delegates who decide town business",
-    "value": "representative town meeting",
     "review": false
    },
    {
@@ -5942,21 +4826,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Barnstable County, in Cape Cod",
     "value": "barnstable",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -5998,21 +4870,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Essex County, in northeastern Massachusetts",
     "value": "essex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -6054,21 +4914,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Barnstable County, in Cape Cod",
     "value": "barnstable",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -6116,21 +4964,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -6172,21 +5008,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -6228,21 +5052,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -6296,21 +5108,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Suffolk County, in northeastern Massachusetts",
     "value": "suffolk",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a council-manager government: a professional manager handles day-to-day operations",
-    "value": "manager-council",
     "review": false
    },
    {
@@ -6364,21 +5164,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Bristol County, in southeastern Massachusetts",
     "value": "bristol",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -6420,21 +5208,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Plymouth County, in southeastern Massachusetts",
     "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -6476,21 +5252,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -6532,21 +5296,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -6594,21 +5346,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -6644,21 +5384,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Norfolk County, in southeastern Massachusetts",
     "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -6712,21 +5440,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Norfolk County, in southeastern Massachusetts",
     "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -6768,21 +5484,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -6824,21 +5528,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Plymouth County, in southeastern Massachusetts",
     "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -6886,21 +5578,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Bristol County, in southeastern Massachusetts",
     "value": "bristol",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -6942,21 +5622,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Essex County, in northeastern Massachusetts",
     "value": "essex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -6998,21 +5666,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Hampshire County, in western Massachusetts",
     "value": "hampshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by a representative town meeting: voters elect delegates who decide town business",
-    "value": "representative town meeting",
     "review": false
    },
    {
@@ -7066,21 +5722,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Plymouth County, in southeastern Massachusetts",
     "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -7122,21 +5766,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -7178,21 +5810,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Franklin County, in western Massachusetts",
     "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -7246,21 +5866,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a council-manager government: a professional manager handles day-to-day operations",
-    "value": "manager-council",
     "review": false
    },
    {
@@ -7308,21 +5916,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Essex County, in northeastern Massachusetts",
     "value": "essex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -7370,21 +5966,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Bristol County, in southeastern Massachusetts",
     "value": "bristol",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -7426,21 +6010,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Plymouth County, in southeastern Massachusetts",
     "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -7488,21 +6060,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Norfolk County, in southeastern Massachusetts",
     "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -7544,21 +6104,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by a representative town meeting: voters elect delegates who decide town business",
-    "value": "representative town meeting",
     "review": false
    },
    {
@@ -7600,21 +6148,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Hampden County, in western Massachusetts",
     "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a council-manager government: a professional manager handles day-to-day operations",
-    "value": "manager-council",
     "review": false
    },
    {
@@ -7656,21 +6192,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Bristol County, in southeastern Massachusetts",
     "value": "bristol",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -7712,21 +6236,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -7768,21 +6280,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Norfolk County, in southeastern Massachusetts",
     "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -7824,21 +6324,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Hampshire County, in western Massachusetts",
     "value": "hampshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -7886,21 +6374,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Plymouth County, in southeastern Massachusetts",
     "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -7942,21 +6418,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Bristol County, in southeastern Massachusetts",
     "value": "bristol",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by a representative town meeting: voters elect delegates who decide town business",
-    "value": "representative town meeting",
     "review": false
    },
    {
@@ -7998,21 +6462,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Hampden County, in western Massachusetts",
     "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -8054,21 +6506,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -8116,21 +6556,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -8172,21 +6600,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Bristol County, in southeastern Massachusetts",
     "value": "bristol",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -8228,21 +6644,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -8284,21 +6688,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Hampshire County, in western Massachusetts",
     "value": "hampshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -8346,21 +6738,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Bristol County, in southeastern Massachusetts",
     "value": "bristol",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -8402,21 +6782,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Plymouth County, in southeastern Massachusetts",
     "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -8458,21 +6826,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Essex County, in northeastern Massachusetts",
     "value": "essex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by a representative town meeting: voters elect delegates who decide town business",
-    "value": "representative town meeting",
     "review": false
    },
    {
@@ -8514,21 +6870,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Barnstable County, in Cape Cod",
     "value": "barnstable",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -8570,21 +6914,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -8632,21 +6964,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Plymouth County, in southeastern Massachusetts",
     "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -8688,21 +7008,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Barnstable County, in Cape Cod",
     "value": "barnstable",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -8744,21 +7052,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Hampden County, in western Massachusetts",
     "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -8800,21 +7096,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Plymouth County, in southeastern Massachusetts",
     "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -8862,21 +7146,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -8924,21 +7196,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Nantucket County, in the Islands",
     "value": "nantucket",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -8986,21 +7246,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -9036,21 +7284,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -9092,21 +7328,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -9148,21 +7372,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Essex County, in northeastern Massachusetts",
     "value": "essex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -9216,21 +7428,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Plymouth County, in southeastern Massachusetts",
     "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -9272,21 +7472,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Barnstable County, in Cape Cod",
     "value": "barnstable",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -9328,21 +7516,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -9384,21 +7560,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -9440,21 +7604,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Norfolk County, in southeastern Massachusetts",
     "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -9502,21 +7654,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Essex County, in northeastern Massachusetts",
     "value": "essex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -9558,21 +7698,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Berkshire County, in western Massachusetts",
     "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a mayor-council government",
-    "value": "mayor-council",
     "review": false
    },
    {
@@ -9620,21 +7748,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Norfolk County, in southeastern Massachusetts",
     "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -9676,21 +7792,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Bristol County, in southeastern Massachusetts",
     "value": "bristol",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -9732,21 +7836,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a city — one of just 59 in Massachusetts",
-    "value": "city",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Hampden County, in western Massachusetts",
     "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Runs a council-manager government: a professional manager handles day-to-day operations",
-    "value": "manager-council",
     "review": false
    },
    {
@@ -9794,21 +7886,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -9850,21 +7930,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Norfolk County, in southeastern Massachusetts",
     "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -9906,21 +7974,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -9968,21 +8024,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -10030,21 +8074,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -10086,21 +8118,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -10142,21 +8162,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -10198,21 +8206,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Norfolk County, in southeastern Massachusetts",
     "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -10254,21 +8250,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Plymouth County, in southeastern Massachusetts",
     "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -10310,21 +8294,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -10378,21 +8350,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Plymouth County, in southeastern Massachusetts",
     "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -10434,21 +8394,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Norfolk County, in southeastern Massachusetts",
     "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by a representative town meeting: voters elect delegates who decide town business",
-    "value": "representative town meeting",
     "review": false
    },
    {
@@ -10490,21 +8438,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Plymouth County, in southeastern Massachusetts",
     "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -10546,21 +8482,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -10602,21 +8526,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -10658,21 +8570,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -10720,21 +8620,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Plymouth County, in southeastern Massachusetts",
     "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -10782,21 +8670,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Bristol County, in southeastern Massachusetts",
     "value": "bristol",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -10838,21 +8714,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -10900,21 +8764,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -10962,21 +8814,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Barnstable County, in Cape Cod",
     "value": "barnstable",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -11018,21 +8858,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -11074,21 +8902,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Plymouth County, in southeastern Massachusetts",
     "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -11130,21 +8946,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Hampshire County, in western Massachusetts",
     "value": "hampshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -11186,21 +8990,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Norfolk County, in southeastern Massachusetts",
     "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -11242,21 +9034,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -11304,21 +9084,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Essex County, in northeastern Massachusetts",
     "value": "essex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -11360,21 +9128,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -11416,21 +9172,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Essex County, in northeastern Massachusetts",
     "value": "essex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -11478,21 +9222,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Hampden County, in western Massachusetts",
     "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -11534,21 +9266,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -11590,21 +9310,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Bristol County, in southeastern Massachusetts",
     "value": "bristol",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -11652,21 +9360,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -11708,21 +9404,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -11770,21 +9454,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -11832,21 +9504,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Franklin County, in western Massachusetts",
     "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by a representative town meeting: voters elect delegates who decide town business",
-    "value": "representative town meeting",
     "review": false
    },
    {
@@ -11894,21 +9554,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -11950,21 +9598,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Essex County, in northeastern Massachusetts",
     "value": "essex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -12006,21 +9642,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Norfolk County, in southeastern Massachusetts",
     "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -12068,21 +9692,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -12130,21 +9742,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Norfolk County, in southeastern Massachusetts",
     "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -12186,21 +9786,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -12242,21 +9830,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Essex County, in northeastern Massachusetts",
     "value": "essex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -12298,21 +9874,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Berkshire County, in western Massachusetts",
     "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by a representative town meeting: voters elect delegates who decide town business",
-    "value": "representative town meeting",
     "review": false
    },
    {
@@ -12354,21 +9918,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Hampden County, in western Massachusetts",
     "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -12410,21 +9962,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -12466,21 +10006,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Bristol County, in southeastern Massachusetts",
     "value": "bristol",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -12516,21 +10044,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -12572,21 +10088,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -12628,21 +10132,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -12684,21 +10176,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Plymouth County, in southeastern Massachusetts",
     "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -12740,21 +10220,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Plymouth County, in southeastern Massachusetts",
     "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -12796,21 +10264,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Franklin County, in western Massachusetts",
     "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -12852,21 +10308,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Essex County, in northeastern Massachusetts",
     "value": "essex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -12908,21 +10352,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Berkshire County, in western Massachusetts",
     "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -12976,21 +10408,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -13038,21 +10458,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -13094,21 +10502,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Berkshire County, in western Massachusetts",
     "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -13144,21 +10540,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -13200,21 +10584,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Essex County, in northeastern Massachusetts",
     "value": "essex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -13250,21 +10622,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -13306,21 +10666,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Bristol County, in southeastern Massachusetts",
     "value": "bristol",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -13362,21 +10710,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Essex County, in northeastern Massachusetts",
     "value": "essex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -13418,21 +10754,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Essex County, in northeastern Massachusetts",
     "value": "essex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -13474,21 +10798,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Essex County, in northeastern Massachusetts",
     "value": "essex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -13524,21 +10836,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Barnstable County, in Cape Cod",
     "value": "barnstable",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -13586,21 +10886,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Essex County, in northeastern Massachusetts",
     "value": "essex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -13642,21 +10930,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Plymouth County, in southeastern Massachusetts",
     "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -13698,21 +10974,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Berkshire County, in western Massachusetts",
     "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -13766,21 +11030,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -13828,21 +11080,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Barnstable County, in Cape Cod",
     "value": "barnstable",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -13884,21 +11124,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -13940,21 +11168,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Hampshire County, in western Massachusetts",
     "value": "hampshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -13996,21 +11212,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Essex County, in northeastern Massachusetts",
     "value": "essex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -14052,21 +11256,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Hampshire County, in western Massachusetts",
     "value": "hampshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -14114,21 +11306,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -14170,21 +11350,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Norfolk County, in southeastern Massachusetts",
     "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -14226,21 +11394,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Berkshire County, in western Massachusetts",
     "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -14282,21 +11438,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Barnstable County, in Cape Cod",
     "value": "barnstable",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -14338,21 +11482,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Plymouth County, in southeastern Massachusetts",
     "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -14394,21 +11526,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -14450,21 +11570,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -14506,21 +11614,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -14562,21 +11658,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Essex County, in northeastern Massachusetts",
     "value": "essex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -14618,21 +11702,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Plymouth County, in southeastern Massachusetts",
     "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -14674,21 +11746,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Dukes County, in the Islands",
     "value": "dukes",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -14730,21 +11790,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Hampshire County, in western Massachusetts",
     "value": "hampshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -14786,21 +11834,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -14842,21 +11878,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Dukes County, in the Islands",
     "value": "dukes",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -14904,21 +11928,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Berkshire County, in western Massachusetts",
     "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -14966,21 +11978,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Franklin County, in western Massachusetts",
     "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -15022,21 +12022,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -15078,21 +12066,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Essex County, in northeastern Massachusetts",
     "value": "essex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -15134,21 +12110,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -15196,21 +12160,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Hampden County, in western Massachusetts",
     "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -15252,21 +12204,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -15314,21 +12254,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Dukes County, in the Islands",
     "value": "dukes",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -15370,21 +12298,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Norfolk County, in southeastern Massachusetts",
     "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -15426,21 +12342,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -15482,21 +12386,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Essex County, in northeastern Massachusetts",
     "value": "essex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -15544,21 +12436,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -15600,21 +12480,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -15656,21 +12524,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -15712,21 +12568,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Hampden County, in western Massachusetts",
     "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -15768,21 +12612,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Essex County, in northeastern Massachusetts",
     "value": "essex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -15824,21 +12656,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Barnstable County, in Cape Cod",
     "value": "barnstable",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -15874,21 +12694,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Franklin County, in western Massachusetts",
     "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -15930,21 +12738,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Barnstable County, in Cape Cod",
     "value": "barnstable",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -15980,21 +12776,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Dukes County, in the Islands",
     "value": "dukes",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -16036,21 +12820,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -16092,21 +12864,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -16148,21 +12908,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -16204,21 +12952,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Hampshire County, in western Massachusetts",
     "value": "hampshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -16266,21 +13002,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Essex County, in northeastern Massachusetts",
     "value": "essex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -16322,21 +13046,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Berkshire County, in western Massachusetts",
     "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -16384,21 +13096,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Berkshire County, in western Massachusetts",
     "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -16440,21 +13140,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -16496,21 +13184,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -16558,21 +13234,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -16614,21 +13278,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Berkshire County, in western Massachusetts",
     "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -16676,21 +13328,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Plymouth County, in southeastern Massachusetts",
     "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -16732,21 +13372,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Franklin County, in western Massachusetts",
     "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -16788,21 +13416,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -16844,21 +13460,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Hampden County, in western Massachusetts",
     "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -16900,21 +13504,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Hampshire County, in western Massachusetts",
     "value": "hampshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -16962,21 +13554,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Barnstable County, in Cape Cod",
     "value": "barnstable",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -17018,21 +13598,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -17074,21 +13642,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Franklin County, in western Massachusetts",
     "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -17136,21 +13692,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Hampshire County, in western Massachusetts",
     "value": "hampshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -17192,21 +13736,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Berkshire County, in western Massachusetts",
     "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -17254,21 +13786,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Berkshire County, in western Massachusetts",
     "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -17310,21 +13830,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Berkshire County, in western Massachusetts",
     "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -17366,21 +13874,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Franklin County, in western Massachusetts",
     "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -17422,21 +13918,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Franklin County, in western Massachusetts",
     "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -17478,21 +13962,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -17534,21 +14006,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Hampden County, in western Massachusetts",
     "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -17596,21 +14056,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Franklin County, in western Massachusetts",
     "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -17646,21 +14094,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Franklin County, in western Massachusetts",
     "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -17702,21 +14138,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -17758,21 +14182,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Franklin County, in western Massachusetts",
     "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -17814,21 +14226,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Franklin County, in western Massachusetts",
     "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -17870,21 +14270,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Franklin County, in western Massachusetts",
     "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -17926,21 +14314,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Berkshire County, in western Massachusetts",
     "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -17982,21 +14358,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Hampden County, in western Massachusetts",
     "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -18038,21 +14402,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Berkshire County, in western Massachusetts",
     "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -18094,21 +14446,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Hampshire County, in western Massachusetts",
     "value": "hampshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -18150,21 +14490,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Franklin County, in western Massachusetts",
     "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -18206,21 +14534,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Franklin County, in western Massachusetts",
     "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -18262,21 +14578,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Franklin County, in western Massachusetts",
     "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -18318,21 +14622,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Hampden County, in western Massachusetts",
     "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -18374,21 +14666,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Berkshire County, in western Massachusetts",
     "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -18430,21 +14710,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Berkshire County, in western Massachusetts",
     "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -18486,21 +14754,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Berkshire County, in western Massachusetts",
     "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -18542,21 +14798,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Berkshire County, in western Massachusetts",
     "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -18598,21 +14842,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Hampshire County, in western Massachusetts",
     "value": "hampshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -18660,21 +14892,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -18722,21 +14942,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Hampden County, in western Massachusetts",
     "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -18778,21 +14986,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Hampden County, in western Massachusetts",
     "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -18834,21 +15030,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Dukes County, in the Islands",
     "value": "dukes",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -18890,21 +15074,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -18946,21 +15118,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Hampshire County, in western Massachusetts",
     "value": "hampshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -19002,21 +15162,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Hampshire County, in western Massachusetts",
     "value": "hampshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -19058,21 +15206,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Franklin County, in western Massachusetts",
     "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -19120,21 +15256,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Berkshire County, in western Massachusetts",
     "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -19176,21 +15300,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -19232,21 +15344,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Berkshire County, in western Massachusetts",
     "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -19288,21 +15388,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Franklin County, in western Massachusetts",
     "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -19344,21 +15432,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Hampshire County, in western Massachusetts",
     "value": "hampshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -19406,21 +15482,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Franklin County, in western Massachusetts",
     "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -19462,21 +15526,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Berkshire County, in western Massachusetts",
     "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -19518,21 +15570,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Hampshire County, in western Massachusetts",
     "value": "hampshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -19574,21 +15614,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Hampden County, in western Massachusetts",
     "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -19630,21 +15658,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Berkshire County, in western Massachusetts",
     "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -19686,21 +15702,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Franklin County, in western Massachusetts",
     "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -19742,21 +15746,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Berkshire County, in western Massachusetts",
     "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -19798,21 +15790,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Franklin County, in western Massachusetts",
     "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -19854,21 +15834,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Franklin County, in western Massachusetts",
     "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -19910,21 +15878,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Berkshire County, in western Massachusetts",
     "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -19972,21 +15928,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Berkshire County, in western Massachusetts",
     "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -20028,21 +15972,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Hampshire County, in western Massachusetts",
     "value": "hampshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -20084,21 +16016,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Berkshire County, in western Massachusetts",
     "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -20140,21 +16060,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Berkshire County, in western Massachusetts",
     "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -20196,21 +16104,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Hampden County, in western Massachusetts",
     "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -20252,21 +16148,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Dukes County, in the Islands",
     "value": "dukes",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -20308,21 +16192,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Berkshire County, in western Massachusetts",
     "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -20364,21 +16236,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Franklin County, in western Massachusetts",
     "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -20420,21 +16280,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Hampshire County, in western Massachusetts",
     "value": "hampshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -20476,21 +16324,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Franklin County, in western Massachusetts",
     "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -20532,21 +16368,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Berkshire County, in western Massachusetts",
     "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -20588,21 +16412,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Berkshire County, in western Massachusetts",
     "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -20650,21 +16462,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Franklin County, in western Massachusetts",
     "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {
@@ -20706,21 +16506,9 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "official",
-    "text": "This place is officially a town — one of 292 in Massachusetts",
-    "value": "town",
-    "review": false
-   },
-   {
     "type": "county",
     "text": "Sits in Dukes County, in the Islands",
     "value": "dukes",
-    "review": false
-   },
-   {
-    "type": "gov",
-    "text": "Governed by an open town meeting: residents vote on budgets and bylaws directly, in person, one day a year",
-    "value": "open town meeting",
     "review": false
    },
    {

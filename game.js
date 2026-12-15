@@ -39,7 +39,7 @@
 
   // Early clues should AGREE with the decoys (no free 5-point guesses);
   // late specific clues should DIVERGE (the round resolves on them).
-  const EARLY = new Set(["official", "county", "gov", "settled", "established", "population", "elevation"]);
+  const EARLY = new Set(["county", "settled", "established", "population", "elevation"]);
 
   const differsOn = (a, b) => {
     const bv = new Map(b.clues.map((c) => [c.type, c.value]));
@@ -48,14 +48,12 @@
 
   function pickDecoys(answer, pool, used) {
     const av = new Map(answer.clues.map((c) => [c.type, c.value]));
-    const answerOfficial = av.get("official");
     const candidates = pool
       .filter((t) => t.page !== answer.page && !used.has(t.page))
-      // Clue 1 must never eliminate a decoy: same city/town class, always.
-      .filter((t) => {
-        const o = t.clues.find((c) => c.type === "official");
-        return o && o.value === answerOfficial;
-      })
+      // Same city/town class keeps the option set coherent. Invisible
+      // plausibility pairing — the city/town clue itself was removed
+      // after playtest (it read as arbitrary).
+      .filter((t) => t.type === answer.type)
       .filter((t) => differsOn(answer, t) >= 2) // weak anti-near-twin
       .map((t) => {
         const tv = new Map(t.clues.map((c) => [c.type, c.value]));
