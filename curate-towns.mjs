@@ -49,6 +49,16 @@ const popTier = (pop) => {
   return TIERS.length - 1;
 };
 
+// Rev 6 (playtest): population clues give an approximation, not a range —
+// two significant figures for pop >= 1,000, nearest 10 below that. The
+// tier boundaries above still feed the `popTier` data field, which the
+// decoy picker and the game-assembly tier guarantee use.
+const approxPop = (pop) => {
+  if (pop < 1000) return Math.round(pop / 10) * 10;
+  const mag = 10 ** (Math.floor(Math.log10(pop)) - 1);
+  return Math.round(pop / mag) * mag;
+};
+
 // Reveal order: generic -> specific.
 const TYPE_ORDER = ["county", "established", "population", "elevation", "superlative", "countySeat", "demonym", "namedFor", "etymology", "firsts", "college", "nickname", "motto", "popCulture", "homeOf", "birthplace"];
 // Clues that come from the article (vs. guaranteed list-page facts).
@@ -232,8 +242,8 @@ function buildClues(muni, rec) {
     add("established", `First settled in ${settledYear}; ${verb} in ${estYear}.`, mergedYear);
   } else if (incYear === estYear) add("established", `Incorporated in ${estYear}.`, estYear);
   else add("established", `Established in ${estYear}.`, estYear);
-  const tier = popTier(muni.pop2020);
-  add("population", TIERS[tier][1], "tier" + tier);
+  const apop = approxPop(muni.pop2020);
+  add("population", `Around ${apop.toLocaleString("en-US")} people call this place home.`, apop);
   const elevRaw = infoboxValue(ib, /^elevation/i);
   const elevM = elevRaw && elevRaw.match(/([\d,]+)\s*(?:ft|feet)\b/i);
   if (elevM) add("elevation", `Sits about ${elevM[1]} feet above sea level.`, elevM[1].replace(/,/g, ""));
@@ -397,11 +407,26 @@ const included = [];
 const excluded = [];
 const typeCounts = {};
 const reviewCounts = {};
+const nameDrops = [];
 
 for (const muni of MUNIS) {
   const rec = raw.find((r) => r.page === muni.page);
   if (!rec) { excluded.push({ name: muni.name, why: "no article fetched" }); continue; }
-  const clues = applyReview(buildClues(muni, rec), muni.page);
+  let clues = applyReview(buildClues(muni, rec), muni.page);
+  // Rev 6 (playtest): a clue containing the town's own name gives the
+  // answer away for free — drop it. The pattern is word-initial, so it
+  // also catches plurals and embedded demonyms ("Bedfordians");
+  // conservative over-drops are fine, under-drops leak the answer.
+  const nameRe = new RegExp(
+    "\\b" + muni.name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/\s+/g, "\\s+") + "\\w*",
+    "i"
+  );
+  const keptClues = [];
+  for (const c of clues) {
+    if (nameRe.test(c.text)) nameDrops.push(`${muni.name}: [${c.type}] ${c.text}`);
+    else keptClues.push(c);
+  }
+  clues = keptClues;
   // rev-3 superlatives (computed corpus-wide; not review-flagged).
   const elev = elevOf.get(muni.page);
   let superAdded = false;
@@ -421,7 +446,9 @@ for (const muni of MUNIS) {
     name: muni.name,
     county: muni.county,
     region: REGION[muni.county],
-    type: muni.type,
+    // Rev 6: Boston is the only "City (capital)"; the decoy picker pairs
+    // same-class, so it could never find a decoy — normalize to "City".
+    type: muni.type === "City (capital)" ? "City" : muni.type,
     pop2020: muni.pop2020,
     popTier: popTier(muni.pop2020),
     gov: muni.gov,
@@ -486,6 +513,9 @@ for (const g of twins) report.push("  " + g.join(" / "));
 const weakTowns = included.filter((t) => t.weak);
 report.push(`\nWeak towns (no distinguishing clue — settle on years/elevation): ${weakTowns.length}`);
 report.push("  " + weakTowns.map((t) => t.name).join(", "));
+report.push(`\nName-in-clue drops (rev 6): ${nameDrops.length}`);
+for (const d of nameDrops) report.push("  " + d);
+
 report.push("\nSample towns:");
 const samples = ["Boston", "Worcester", "Lenox", "Nantucket", "Northampton", "Everett"].map((n) => included.find((t) => t.name === n)).filter(Boolean);
 for (const t of samples) {

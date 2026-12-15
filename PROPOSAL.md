@@ -50,7 +50,9 @@ merged clue carries a composite value (both years) for twin-matching.
 Effects: 329 towns lost one clue — distribution 3–10 per town (mode 4);
 the two floor towns with distinct years and no plain Elevation row (Great
 Barrington, Provincetown) sit at 3 clues and still clear the gate
-(MIN_CLUES 4 → 3). Weak count unchanged (202).
+(MIN_CLUES 4 → 3). Weak count unchanged (202). The start-screen Scoring copy
+was refreshed to match: with most towns at three to five clues, the 5→1 ladder
+usually bottoms out at two or three points rather than one.
 
 **Revision 5 (Dec 2026, playtest feedback):** after a round is revealed, a
 small map of Massachusetts shows where the town actually is — the state
@@ -60,6 +62,19 @@ article's infobox Coordinates row (Wikipedia, CC BY-SA 4.0 — all 351 towns
 have one); outline from Census-derived 1:10m state boundaries (public domain,
 Douglas-Peucker simplified, islands included). Both files are committed and
 service-worker precached, so the map works fully offline.
+
+**Revision 6 (Dec 2026, playtest feedback):** three curator changes;
+game.js untouched. (1) Population clues are approximations, not tier
+bands: "Around 53,000 people call this place home" — the clue value is the
+rounded population (2 significant figures; nearest 10 below 1,000), so the
+clue only agrees between towns whose approximations match. The tier field
+still drives decoy scoring and the per-game tier-spread guarantee.
+(2) A name filter drops any clue whose text contains the town's own name —
+89 dropped (namedFor origins, demonyms, landmarks, nicknames, county clues
+for name-equals-county towns). All 351 towns still pass the gate; twins 0;
+weak 228; distribution 3–9 (mode 4). (3) Boston's type normalizes from
+"City (capital)" to "City" — it was the only town of its class, and the
+decoy picker's same-class filter silently excluded it from every game.
 
 ---
 
@@ -127,7 +142,7 @@ own article — richer, but variable).
 | 3 | ~~`gov` — form of government~~ *(removed, rev 2 — arbitrary)* | list | — | — |
 | 4 | `established` — settled + incorporation years | article + list | 100% | "First settled in 1634; incorporated in 1668." |
 | ~~5~~ | ~~`settled` — first settlement year~~ | ~~article~~ | — | *removed, rev 4 — merged into row 4* |
-| 6 | `population` — 2020 census tier | list | 100% | "Between 20,000 and 50,000 people call this place home." |
+| 6 | `population` — 2020 census approximation | list | 100% | "Around 53,000 people call this place home." |
 | 7 | `elevation` | article | 99% | "Sits about 180 feet above sea level." |
 | 8 | `countySeat` | list | 5% (17 towns) | "Serves as the county seat of Essex County." |
 | 9 | `demonym` | article | 7% (23 towns) | "People from here are called Dracuteer." |
@@ -162,25 +177,29 @@ hand-verified and unflagged.
 - **Every town clears the bar.** Guaranteed list facts (county, established,
   population) plus near-universal article facts (elevation, the merged
   settled/incorporated clue) give every town ≥3 clues. The curation gate
-  (≥3 total, ≥1 article-derived) includes **351 of 351 towns**. The 2 towns
-  at the 3-clue floor (Great Barrington, Provincetown) have distinct
-  settlement years and no plain Elevation row. Concord was on the rev-1
-  floor; the re-crawl's motto clue — "Quam Firma Res Concordia" — lifted
-  it off.
+  (≥3 total, ≥1 article-derived) includes **351 of 351 towns**, even after
+  the rev-6 name filter drops 89 clues containing the town's own name. The
+  5 towns at the 3-clue floor (Great Barrington, Provincetown, and Norfolk,
+  Hampden and Essex, whose county clues are their own names) resolve on
+  distinct settlement years plus population and elevation. Concord's motto
+  clue — "Quam Firma Res Concordia" — was itself caught by the name filter;
+  Concord still clears the gate on years, population, elevation and county.
 - **The ladder is real, and its rungs are measured.** The early clues are
-  true of dozens of towns each — 86 share the 10–20k population tier, 60
-  share Worcester County, 54 share Middlesex County —
-  while years discriminate harder (165 distinct incorporation years across
-  351 towns, though 1775 alone accounts for 35) and elevations give 189
-  distinct values. `namedFor`/`demonym`/`nickname`/`motto`/`homeOf` are
+  true of dozens of towns each — 60 share Worcester County, 54 share
+  Middlesex County — while years discriminate harder (165 distinct
+  incorporation years across 351 towns, though 1775 alone accounts for 35)
+  and elevations give 189 distinct values. Rev 6 sharpened population: the
+  old tier bands put 86 towns in one rung; the 2-significant-figure
+  approximations top out at 12 towns sharing a value (150 distinct values
+  across 351). `namedFor`/`demonym`/`nickname`/`motto`/`homeOf` are
   usually true of exactly one town. Guessing on clue 1 is a 1-in-3 coin
   flip with extra steps; waiting for clue 8 is nearly knowing the answer.
   That gradient is exactly what makes the 5→1 scoring honest.
-- **Honest caveat: most rounds still ride the universal ladder.** Only 149
-  of 351 towns (42%) carry at least one *distinguishing* clue (county seat,
+- **Honest caveat: most rounds still ride the universal ladder.** Only 123
+  of 351 towns (35%) carry at least one *distinguishing* clue (county seat,
   namesake, demonym, nickname, motto, "home to", birthplace, plus the rev-3
-  firsts / college / pop-culture / etymology facts). The other 202 rounds
-  resolve on county → years → tier → elevation — still diagnostic, just
+  firsts / college / pop-culture / etymology facts). The other 228 rounds
+  resolve on county → years → population → elevation — still diagnostic, just
   less flavorful. The curator flags those towns `weak` and the round sampler
   caps weak rounds at ≤4 per game. The second crawl lifted this rate from
   26% to 42% via nickname/motto recapture, and rev 3's five new clue types
@@ -309,7 +328,8 @@ like Personal Life's `data.js`; no Wikipedia calls from the client.
 
 **Curation workflow** (mirrors Personal Life's `curate.mjs`):
 
-1. Curator emits every town with ≥3 clues (≥1 article-derived) — measured:
+1. Curator emits every town with ≥3 clues (≥1 article-derived), after the
+   rev-6 name filter drops clues containing the town's own name — measured:
    **351 of 351 pass**.
 2. Review-flagged clues get a human pass — the report lists all 137: 59
    `nickname`, 41 `motto`, 35 `homeOf`, 2 `birthplace` (target: keep ~70%).
@@ -341,13 +361,15 @@ Either way this is a once-a-year rebuild, not a runtime dependency.
 
 ## 7. Sample rounds (real data)
 
-> **Rev 2–4 note:** the rounds below predate the removal of the `official`
+> **Rev 2–6 note:** the rounds below predate the removal of the `official`
 > and `gov` clue types, the rev-3 clue types (etymology, firsts, college,
-> popCulture, superlative), and the rev-4 settled/incorporated merge (see
-> the revision notes at the top of the document). Current rounds drop the
-> first two, open on the county clue, can carry the rev-3 flavor clues, and
-> show a single merged years clue; the decoy logic still pairs same
-> city/town class, invisibly.
+> popCulture, superlative), the rev-4 settled/incorporated merge, and the
+> rev-6 population approximation + name filter (see the revision notes at
+> the top of the document). Current rounds drop the first two, open on the
+> county clue, can carry the rev-3 flavor clues, show a single merged years
+> clue and an "Around N people" population clue, and never print the town's
+> own name in a clue; the decoy logic still pairs same city/town class,
+> invisibly.
 
 Generated by `sample-rounds.mjs` from the actual 351-town `towns-data.js`;
 every clue below is verbatim from the crawl. The points line shows the 5→1
@@ -481,11 +503,11 @@ rounds like Lenox's from a statistics lesson into a reveal.
    twin rule + shared-value index handle the pathological cases; the
    curator report is the safety net.
 2. **Thin articles — solved, with a floor.** The ≥1-article-clue gate admits
-   all 351 towns. The 2 towns at the 3-clue floor (Great Barrington,
-   Provincetown) resolve purely on years + tier; playable but bland, hence
-   the weak-round cap (§5). If playtesting shows the floor rounds feel
-   arbitrary, hand-curate a fact from their Geography sections via the
-   overrides table.
+   all 351 towns. The 5 towns at the 3-clue floor (Great Barrington,
+   Provincetown, Norfolk, Hampden, Essex) resolve purely on years + tier;
+   playable but bland, hence the weak-round cap (§5). If playtesting shows
+   the floor rounds feel arbitrary, hand-curate a fact from their Geography
+   sections via the overrides table.
 3. **Wikipedia drift and errors.** Infobox labels vary ("ZIP Code"/"ZIP
    Codes", "Area code"/"Area code(s)", en-dash "Mayor–council"). The
    fetcher's group-aware parsing already normalizes most of it; the curator

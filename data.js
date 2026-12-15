@@ -6,7 +6,7 @@ window.TOWN_QUIZ_DATA = [
   "name": "Boston",
   "county": "Suffolk",
   "region": "northeastern Massachusetts",
-  "type": "City (capital)",
+  "type": "City",
   "pop2020": 675647,
   "popTier": 7,
   "gov": "Mayor-Council",
@@ -27,8 +27,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "More than 100,000 people call this place home",
-    "value": "tier7",
+    "text": "Around 680,000 people call this place home",
+    "value": "680000",
     "review": false
    },
    {
@@ -42,24 +42,6 @@ window.TOWN_QUIZ_DATA = [
     "text": "Serves as the county seat of Suffolk County",
     "value": "suffolk",
     "review": false
-   },
-   {
-    "type": "demonym",
-    "text": "People from here are called Bostonian",
-    "value": "bostonian",
-    "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from Boston, Lincolnshire",
-    "value": "boston, lincolnshire",
-    "review": false
-   },
-   {
-    "type": "firsts",
-    "text": "Home to the Boston Latin School, the oldest public school in America",
-    "value": "boston latin school",
-    "review": true
    },
    {
     "type": "nickname",
@@ -88,12 +70,6 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
     "type": "established",
     "text": "First settled in 1673; incorporated in 1722",
     "value": "1673-1722",
@@ -101,26 +77,14 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "More than 100,000 people call this place home",
-    "value": "tier7",
+    "text": "Around 210,000 people call this place home",
+    "value": "210000",
     "review": false
    },
    {
     "type": "elevation",
     "text": "Sits about 479 feet above sea level",
     "value": "479",
-    "review": false
-   },
-   {
-    "type": "countySeat",
-    "text": "Serves as the county seat of Worcester County",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from Worcester, Worcestershire",
-    "value": "worcester, worcestershire",
     "review": false
    },
    {
@@ -163,8 +127,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "More than 100,000 people call this place home",
-    "value": "tier7",
+    "text": "Around 160,000 people call this place home",
+    "value": "160000",
     "review": false
    },
    {
@@ -178,24 +142,6 @@ window.TOWN_QUIZ_DATA = [
     "text": "Serves as the county seat of Hampden County",
     "value": "hampden",
     "review": false
-   },
-   {
-    "type": "demonym",
-    "text": "People from here are called Springfieldian",
-    "value": "springfieldian",
-    "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from Springfield, Essex",
-    "value": "springfield, essex",
-    "review": false
-   },
-   {
-    "type": "firsts",
-    "text": "Is the site of the Springfield Armory because of its central location",
-    "value": "the springfield armory because of its central location",
-    "review": true
    }
   ]
  },
@@ -225,8 +171,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "More than 100,000 people call this place home",
-    "value": "tier7",
+    "text": "Around 120,000 people call this place home",
+    "value": "120000",
     "review": false
    },
    {
@@ -245,12 +191,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "demonym",
     "text": "People from here are called Cantabrigian",
     "value": "cantabrigian",
-    "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from University of Cambridge",
-    "value": "university of cambridge",
     "review": false
    },
    {
@@ -299,8 +239,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "More than 100,000 people call this place home",
-    "value": "tier7",
+    "text": "Around 120,000 people call this place home",
+    "value": "120000",
     "review": false
    },
    {
@@ -313,18 +253,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "countySeat",
     "text": "Serves as the county seat of Middlesex County",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "demonym",
-    "text": "People from here are called Lowellian",
-    "value": "lowellian",
-    "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from Francis Cabot Lowell",
-    "value": "francis cabot lowell",
     "review": false
    },
    {
@@ -367,8 +295,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "More than 100,000 people call this place home",
-    "value": "tier7",
+    "text": "Around 110,000 people call this place home",
+    "value": "110000",
     "review": false
    },
    {
@@ -423,20 +351,14 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "More than 100,000 people call this place home",
-    "value": "tier7",
+    "text": "Around 100,000 people call this place home",
+    "value": "100000",
     "review": false
    },
    {
     "type": "elevation",
     "text": "Sits about 30 feet above sea level",
     "value": "30",
-    "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from John Quincy",
-    "value": "john quincy",
     "review": false
    },
    {
@@ -449,12 +371,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "nickname",
     "text": "Locals know it as “City of Presidents”",
     "value": "city of presidents",
-    "review": true
-   },
-   {
-    "type": "birthplace",
-    "text": "Is the birthplace of two U.S. presidents—John Adams and his son John Quincy Adams",
-    "value": "two u.s. presidents—john adams and his son john quincy adams",
     "review": true
    }
   ]
@@ -485,8 +401,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "More than 100,000 people call this place home",
-    "value": "tier7",
+    "text": "Around 100,000 people call this place home",
+    "value": "100000",
     "review": false
    },
    {
@@ -496,27 +412,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "demonym",
-    "text": "People from here are called Lynner",
-    "value": "lynner",
-    "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from King's Lynn",
-    "value": "king's lynn",
-    "review": false
-   },
-   {
     "type": "nickname",
     "text": "Locals know it as “City of Sin and City of Firsts”",
     "value": "city of sin and city of firsts",
-    "review": true
-   },
-   {
-    "type": "homeOf",
-    "text": "Is home to Lynn Heritage State Park",
-    "value": "lynn heritage state park",
     "review": true
    }
   ]
@@ -547,8 +445,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "More than 100,000 people call this place home",
-    "value": "tier7",
+    "text": "Around 100,000 people call this place home",
+    "value": "100000",
     "review": false
    },
    {
@@ -603,8 +501,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 50,000 to 100,000 people call this place home",
-    "value": "tier6",
+    "text": "Around 94,000 people call this place home",
+    "value": "94000",
     "review": false
    },
    {
@@ -641,8 +539,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 50,000 to 100,000 people call this place home",
-    "value": "tier6",
+    "text": "Around 89,000 people call this place home",
+    "value": "89000",
     "review": false
    },
    {
@@ -655,12 +553,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "countySeat",
     "text": "Serves as the county seat of Essex County",
     "value": "essex",
-    "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from Abbott Lawrence",
-    "value": "abbott lawrence",
     "review": false
    },
    {
@@ -703,8 +595,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 50,000 to 100,000 people call this place home",
-    "value": "tier6",
+    "text": "Around 89,000 people call this place home",
+    "value": "89000",
     "review": false
    },
    {
@@ -718,12 +610,6 @@ window.TOWN_QUIZ_DATA = [
     "text": "Locals know it as “The Garden City”",
     "value": "the garden city",
     "review": true
-   },
-   {
-    "type": "popCulture",
-    "text": "The Fig Newton cookie is named after this city",
-    "value": "fig newton",
-    "review": false
    }
   ]
  },
@@ -753,8 +639,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 50,000 to 100,000 people call this place home",
-    "value": "tier6",
+    "text": "Around 81,000 people call this place home",
+    "value": "81000",
     "review": false
    },
    {
@@ -803,8 +689,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 50,000 to 100,000 people call this place home",
-    "value": "tier6",
+    "text": "Around 72,000 people call this place home",
+    "value": "72000",
     "review": false
    },
    {
@@ -841,20 +727,14 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 50,000 to 100,000 people call this place home",
-    "value": "tier6",
+    "text": "Around 68,000 people call this place home",
+    "value": "68000",
     "review": false
    },
    {
     "type": "elevation",
     "text": "Sits about 50 feet above sea level",
     "value": "50",
-    "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from Haverhill, Suffolk",
-    "value": "haverhill, suffolk",
     "review": false
    },
    {
@@ -891,8 +771,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 50,000 to 100,000 people call this place home",
-    "value": "tier6",
+    "text": "Around 66,000 people call this place home",
+    "value": "66000",
     "review": false
    },
    {
@@ -935,20 +815,14 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 50,000 to 100,000 people call this place home",
-    "value": "tier6",
+    "text": "Around 65,000 people call this place home",
+    "value": "65000",
     "review": false
    },
    {
     "type": "elevation",
     "text": "Sits about 49 feet above sea level",
     "value": "49",
-    "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from Waltham Abbey, Essex, England",
-    "value": "waltham abbey, essex, england",
     "review": false
    },
    {
@@ -997,8 +871,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 50,000 to 100,000 people call this place home",
-    "value": "tier6",
+    "text": "Around 63,000 people call this place home",
+    "value": "63000",
     "review": false
    },
    {
@@ -1047,8 +921,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 50,000 to 100,000 people call this place home",
-    "value": "tier6",
+    "text": "Around 62,000 people call this place home",
+    "value": "62000",
     "review": false
    },
    {
@@ -1084,12 +958,6 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Plymouth County, in southeastern Massachusetts",
-    "value": "plymouth",
-    "review": false
-   },
-   {
     "type": "established",
     "text": "Incorporated in 1620",
     "value": "1620",
@@ -1097,26 +965,14 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 50,000 to 100,000 people call this place home",
-    "value": "tier6",
+    "text": "Around 61,000 people call this place home",
+    "value": "61000",
     "review": false
    },
    {
     "type": "elevation",
     "text": "Sits about 187 feet above sea level",
     "value": "187",
-    "review": false
-   },
-   {
-    "type": "countySeat",
-    "text": "Serves as the county seat of Plymouth County",
-    "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from Plymouth, England",
-    "value": "plymouth, england",
     "review": false
    },
    {
@@ -1159,8 +1015,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 50,000 to 100,000 people call this place home",
-    "value": "tier6",
+    "text": "Around 60,000 people call this place home",
+    "value": "60000",
     "review": false
    },
    {
@@ -1203,8 +1059,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 50,000 to 100,000 people call this place home",
-    "value": "tier6",
+    "text": "Around 59,000 people call this place home",
+    "value": "59000",
     "review": false
    },
    {
@@ -1217,18 +1073,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "countySeat",
     "text": "Serves as the county seat of Bristol County",
     "value": "bristol",
-    "review": false
-   },
-   {
-    "type": "demonym",
-    "text": "People from here are called Tauntonian",
-    "value": "tauntonian",
-    "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from Taunton, England",
-    "value": "taunton, england",
     "review": false
    },
    {
@@ -1271,20 +1115,14 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 50,000 to 100,000 people call this place home",
-    "value": "tier6",
+    "text": "Around 57,000 people call this place home",
+    "value": "57000",
     "review": false
    },
    {
     "type": "elevation",
     "text": "Sits about 89 feet above sea level",
     "value": "89",
-    "review": false
-   },
-   {
-    "type": "demonym",
-    "text": "People from here are called Weymouthite",
-    "value": "weymouthite",
     "review": false
    },
    {
@@ -1321,8 +1159,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 50,000 to 100,000 people call this place home",
-    "value": "tier6",
+    "text": "Around 56,000 people call this place home",
+    "value": "56000",
     "review": false
    },
    {
@@ -1377,20 +1215,14 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 50,000 to 100,000 people call this place home",
-    "value": "tier6",
+    "text": "Around 54,000 people call this place home",
+    "value": "54000",
     "review": false
    },
    {
     "type": "elevation",
     "text": "Sits about 16 feet above sea level",
     "value": "16",
-    "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from George Peabody",
-    "value": "george peabody",
     "review": false
    },
    {
@@ -1411,7 +1243,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 6,
   "gov": "Mayor-Council",
   "countySeat": false,
-  "weak": false,
+  "weak": true,
   "clues": [
    {
     "type": "county",
@@ -1427,20 +1259,14 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 50,000 to 100,000 people call this place home",
-    "value": "tier6",
+    "text": "Around 53,000 people call this place home",
+    "value": "53000",
     "review": false
    },
    {
     "type": "elevation",
     "text": "Sits about 115 feet above sea level",
     "value": "115",
-    "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from Sir Paul Methuen",
-    "value": "sir paul methuen",
     "review": false
    }
   ]
@@ -1471,8 +1297,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 49,000 people call this place home",
+    "value": "49000",
     "review": false
    },
    {
@@ -1502,12 +1328,6 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Barnstable County, in Cape Cod",
-    "value": "barnstable",
-    "review": false
-   },
-   {
     "type": "established",
     "text": "First settled in 1638; incorporated in 1639",
     "value": "1638-1639",
@@ -1515,20 +1335,14 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 49,000 people call this place home",
+    "value": "49000",
     "review": false
    },
    {
     "type": "elevation",
     "text": "Sits about 36 feet above sea level",
     "value": "36",
-    "review": false
-   },
-   {
-    "type": "countySeat",
-    "text": "Serves as the county seat of Barnstable County",
-    "value": "barnstable",
     "review": false
    },
    {
@@ -1565,20 +1379,14 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 46,000 people call this place home",
+    "value": "46000",
     "review": false
    },
    {
     "type": "elevation",
     "text": "Sits about 138 feet above sea level",
     "value": "138",
-    "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from Attleborough, England",
-    "value": "attleborough, england",
     "review": false
    },
    {
@@ -1621,8 +1429,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 46,000 people call this place home",
+    "value": "46000",
     "review": false
    },
    {
@@ -1665,8 +1473,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 44,000 people call this place home",
+    "value": "44000",
     "review": false
    },
    {
@@ -1685,12 +1493,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "firsts",
     "text": "Is the site of the executions during the Witch Trials",
     "value": "the executions during the witch trials",
-    "review": true
-   },
-   {
-    "type": "college",
-    "text": "Home to Salem State University",
-    "value": "salem state university",
     "review": true
    },
    {
@@ -1733,8 +1535,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 44,000 people call this place home",
+    "value": "44000",
     "review": false
    },
    {
@@ -1783,8 +1585,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 44,000 people call this place home",
+    "value": "44000",
     "review": false
    },
    {
@@ -1827,8 +1629,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 43,000 people call this place home",
+    "value": "43000",
     "review": false
    },
    {
@@ -1877,20 +1679,14 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 42,000 people call this place home",
+    "value": "42000",
     "review": false
    },
    {
     "type": "elevation",
     "text": "Sits about 249 feet above sea level",
     "value": "249",
-    "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from Billericay",
-    "value": "billericay",
     "review": false
    },
    {
@@ -1927,8 +1723,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 42,000 people call this place home",
+    "value": "42000",
     "review": false
    },
    {
@@ -1938,22 +1734,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "college",
-    "text": "Home to Fitchburg State University",
-    "value": "fitchburg state university",
-    "review": true
-   },
-   {
     "type": "nickname",
     "text": "Locals know it as “City by the River, The Burg”",
     "value": "city by the river, the burg",
     "review": true
-   },
-   {
-    "type": "popCulture",
-    "text": "In the Harry Potter world, this city is home to the Fitchburg Finches Quidditch team",
-    "value": "fitchburg finches",
-    "review": false
    }
   ]
  },
@@ -1983,8 +1767,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 42,000 people call this place home",
+    "value": "42000",
     "review": false
    },
    {
@@ -2027,20 +1811,14 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 41,000 people call this place home",
+    "value": "41000",
     "review": false
    },
    {
     "type": "elevation",
     "text": "Sits about 98 feet above sea level",
     "value": "98",
-    "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from Woburn, Bedfordshire",
-    "value": "woburn, bedfordshire",
     "review": false
    },
    {
@@ -2077,8 +1855,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 41,000 people call this place home",
+    "value": "41000",
     "review": false
    },
    {
@@ -2127,8 +1905,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 41,000 people call this place home",
+    "value": "41000",
     "review": false
    },
    {
@@ -2155,7 +1933,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 5,
   "gov": "Manager-Council",
   "countySeat": false,
-  "weak": false,
+  "weak": true,
   "clues": [
    {
     "type": "county",
@@ -2171,8 +1949,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 39,000 people call this place home",
+    "value": "39000",
     "review": false
    },
    {
@@ -2180,24 +1958,6 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 300 feet above sea level",
     "value": "300",
     "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from Jeffery Amherst, 1st Baron Amherst",
-    "value": "jeffery amherst, 1st baron amherst",
-    "review": false
-   },
-   {
-    "type": "nickname",
-    "text": "Locals know it as “The People's Republic of Amherst”",
-    "value": "the people's republic of amherst",
-    "review": true
-   },
-   {
-    "type": "homeOf",
-    "text": "Is home to Amherst College",
-    "value": "amherst college",
-    "review": true
    }
   ]
  },
@@ -2227,8 +1987,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 39,000 people call this place home",
+    "value": "39000",
     "review": false
    },
    {
@@ -2265,8 +2025,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 38,000 people call this place home",
+    "value": "38000",
     "review": false
    },
    {
@@ -2309,20 +2069,14 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 38,000 people call this place home",
+    "value": "38000",
     "review": false
    },
    {
     "type": "elevation",
     "text": "Sits about 200 feet above sea level",
     "value": "200",
-    "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from Elizur Holyoke",
-    "value": "elizur holyoke",
     "review": false
    },
    {
@@ -2365,8 +2119,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 37,000 people call this place home",
+    "value": "37000",
     "review": false
    },
    {
@@ -2409,8 +2163,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 37,000 people call this place home",
+    "value": "37000",
     "review": false
    },
    {
@@ -2447,20 +2201,14 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 36,000 people call this place home",
+    "value": "36000",
     "review": false
    },
    {
     "type": "elevation",
     "text": "Sits about 246 feet above sea level",
     "value": "246",
-    "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from Chelmsford, Essex",
-    "value": "chelmsford, essex",
     "review": false
    },
    {
@@ -2497,8 +2245,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 35,000 people call this place home",
+    "value": "35000",
     "review": false
    },
    {
@@ -2547,8 +2295,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 35,000 people call this place home",
+    "value": "35000",
     "review": false
    },
    {
@@ -2591,20 +2339,14 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 34,000 people call this place home",
+    "value": "34000",
     "review": false
    },
    {
     "type": "elevation",
     "text": "Sits about 210 feet above sea level",
     "value": "210",
-    "review": false
-   },
-   {
-    "type": "demonym",
-    "text": "People from here are called Lexingtonian",
-    "value": "lexingtonian",
     "review": false
    },
    {
@@ -2653,8 +2395,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 34,000 people call this place home",
+    "value": "34000",
     "review": false
    },
    {
@@ -2703,8 +2445,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 33,000 people call this place home",
+    "value": "33000",
     "review": false
    },
    {
@@ -2737,7 +2479,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 5,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": false,
+  "weak": true,
   "clues": [
    {
     "type": "county",
@@ -2753,20 +2495,14 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 33,000 people call this place home",
+    "value": "33000",
     "review": false
    },
    {
     "type": "elevation",
     "text": "Sits about 156 feet above sea level",
     "value": "156",
-    "review": false
-   },
-   {
-    "type": "demonym",
-    "text": "People from here are called Dracuteer",
-    "value": "dracuteer",
     "review": false
    }
   ]
@@ -2797,8 +2533,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 33,000 people call this place home",
+    "value": "33000",
     "review": false
    },
    {
@@ -2835,20 +2571,14 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 32,000 people call this place home",
+    "value": "32000",
     "review": false
    },
    {
     "type": "elevation",
     "text": "Sits about 161 feet above sea level",
     "value": "161",
-    "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from Needham Market",
-    "value": "needham market",
     "review": false
    },
    {
@@ -2885,8 +2615,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 32,000 people call this place home",
+    "value": "32000",
     "review": false
    },
    {
@@ -2923,8 +2653,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 31,000 people call this place home",
+    "value": "31000",
     "review": false
    },
    {
@@ -2961,8 +2691,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 31,000 people call this place home",
+    "value": "31000",
     "review": false
    },
    {
@@ -3005,8 +2735,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 31,000 people call this place home",
+    "value": "31000",
     "review": false
    },
    {
@@ -3027,7 +2757,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 5,
   "gov": "Representative town meeting",
   "countySeat": false,
-  "weak": false,
+  "weak": true,
   "clues": [
    {
     "type": "county",
@@ -3043,20 +2773,14 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 30,000 people call this place home",
+    "value": "30000",
     "review": false
    },
    {
     "type": "elevation",
     "text": "Sits about 308 feet above sea level",
     "value": "308",
-    "review": false
-   },
-   {
-    "type": "demonym",
-    "text": "People from here are called Milfordian",
-    "value": "milfordian",
     "review": false
    }
   ]
@@ -3087,8 +2811,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 30,000 people call this place home",
+    "value": "30000",
     "review": false
    },
    {
@@ -3131,20 +2855,14 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 30,000 people call this place home",
+    "value": "30000",
     "review": false
    },
    {
     "type": "elevation",
     "text": "Sits about 49 feet above sea level",
     "value": "49",
-    "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from Gloucester, England",
-    "value": "gloucester, england",
     "review": false
    },
    {
@@ -3181,8 +2899,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 30,000 people call this place home",
+    "value": "30000",
     "review": false
    },
    {
@@ -3227,7 +2945,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 5,
   "gov": "Representative town meeting",
   "countySeat": false,
-  "weak": false,
+  "weak": true,
   "clues": [
    {
     "type": "county",
@@ -3243,8 +2961,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 30,000 people call this place home",
+    "value": "30000",
     "review": false
    },
    {
@@ -3252,12 +2970,6 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 141 feet above sea level",
     "value": "141",
     "review": false
-   },
-   {
-    "type": "college",
-    "text": "Home to Wellesley College",
-    "value": "wellesley college",
-    "review": true
    }
   ]
  },
@@ -3287,8 +2999,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 29,000 people call this place home",
+    "value": "29000",
     "review": false
    },
    {
@@ -3325,8 +3037,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 29,000 people call this place home",
+    "value": "29000",
     "review": false
    },
    {
@@ -3369,8 +3081,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 29,000 people call this place home",
+    "value": "29000",
     "review": false
    },
    {
@@ -3407,8 +3119,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 29,000 people call this place home",
+    "value": "29000",
     "review": false
    },
    {
@@ -3445,8 +3157,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 29,000 people call this place home",
+    "value": "29000",
     "review": false
    },
    {
@@ -3483,8 +3195,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 29,000 people call this place home",
+    "value": "29000",
     "review": false
    },
    {
@@ -3533,8 +3245,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 28,000 people call this place home",
+    "value": "28000",
     "review": false
    },
    {
@@ -3542,18 +3254,6 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 49 feet above sea level",
     "value": "49",
     "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from Danvers Osborn",
-    "value": "danvers osborn",
-    "review": false
-   },
-   {
-    "type": "firsts",
-    "text": "Is the site of Danvers State Hospital",
-    "value": "danvers state hospital",
-    "review": true
    },
    {
     "type": "nickname",
@@ -3595,8 +3295,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 27,000 people call this place home",
+    "value": "27000",
     "review": false
    },
    {
@@ -3633,26 +3333,14 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 27,000 people call this place home",
+    "value": "27000",
     "review": false
    },
    {
     "type": "elevation",
     "text": "Sits about 98 feet above sea level",
     "value": "98",
-    "review": false
-   },
-   {
-    "type": "demonym",
-    "text": "People from here are called Wakefieldian",
-    "value": "wakefieldian",
-    "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from Cyrus Wakefield",
-    "value": "cyrus wakefield",
     "review": false
    },
    {
@@ -3673,7 +3361,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 5,
   "gov": "Representative town meeting",
   "countySeat": false,
-  "weak": false,
+  "weak": true,
   "clues": [
    {
     "type": "county",
@@ -3689,20 +3377,14 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 26,000 people call this place home",
+    "value": "26000",
     "review": false
    },
    {
     "type": "elevation",
     "text": "Sits about 151 feet above sea level",
     "value": "151",
-    "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from Robert Walpole",
-    "value": "robert walpole",
     "review": false
    }
   ]
@@ -3733,20 +3415,14 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 26,000 people call this place home",
+    "value": "26000",
     "review": false
    },
    {
     "type": "elevation",
     "text": "Sits about 217 feet above sea level",
     "value": "217",
-    "review": false
-   },
-   {
-    "type": "demonym",
-    "text": "People from here are called Burlingtonian",
-    "value": "burlingtonian",
     "review": false
    },
    {
@@ -3783,8 +3459,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 26,000 people call this place home",
+    "value": "26000",
     "review": false
    },
    {
@@ -3805,7 +3481,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 5,
   "gov": "Representative town meeting",
   "countySeat": false,
-  "weak": false,
+  "weak": true,
   "clues": [
    {
     "type": "county",
@@ -3821,20 +3497,14 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 26,000 people call this place home",
+    "value": "26000",
     "review": false
    },
    {
     "type": "elevation",
     "text": "Sits about 128 feet above sea level",
     "value": "128",
-    "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from Reading, England",
-    "value": "reading, england",
     "review": false
    }
   ]
@@ -3865,8 +3535,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 25,000 people call this place home",
+    "value": "25000",
     "review": false
    },
    {
@@ -3879,12 +3549,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "countySeat",
     "text": "Serves as the county seat of Norfolk County",
     "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from Dedham, Essex",
-    "value": "dedham, essex",
     "review": false
    },
    {
@@ -3927,8 +3591,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 25,000 people call this place home",
+    "value": "25000",
     "review": false
    },
    {
@@ -3955,7 +3619,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 5,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": false,
+  "weak": true,
   "clues": [
    {
     "type": "county",
@@ -3971,20 +3635,14 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 25,000 people call this place home",
+    "value": "25000",
     "review": false
    },
    {
     "type": "elevation",
     "text": "Sits about 30 feet above sea level",
     "value": "30",
-    "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from Great Yarmouth, Norfolk",
-    "value": "great yarmouth, norfolk",
     "review": false
    }
   ]
@@ -4015,8 +3673,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 25,000 people call this place home",
+    "value": "25000",
     "review": false
    },
    {
@@ -4053,8 +3711,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 24,000 people call this place home",
+    "value": "24000",
     "review": false
    },
    {
@@ -4097,20 +3755,14 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 24,000 people call this place home",
+    "value": "24000",
     "review": false
    },
    {
     "type": "elevation",
     "text": "Sits about 59 feet above sea level",
     "value": "59",
-    "review": false
-   },
-   {
-    "type": "demonym",
-    "text": "People from here are called Hinghamite",
-    "value": "hinghamite",
     "review": false
    },
    {
@@ -4147,8 +3799,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 24,000 people call this place home",
+    "value": "24000",
     "review": false
    },
    {
@@ -4191,8 +3843,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 24,000 people call this place home",
+    "value": "24000",
     "review": false
    },
    {
@@ -4235,8 +3887,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 24,000 people call this place home",
+    "value": "24000",
     "review": false
    },
    {
@@ -4273,20 +3925,14 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 23,000 people call this place home",
+    "value": "23000",
     "review": false
    },
    {
     "type": "elevation",
     "text": "Sits about 95 feet above sea level",
     "value": "95",
-    "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from Spencer Compton, 1st Earl of Wilmington",
-    "value": "spencer compton, 1st earl of wilmington",
     "review": false
    },
    {
@@ -4323,8 +3969,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 23,000 people call this place home",
+    "value": "23000",
     "review": false
    },
    {
@@ -4361,8 +4007,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 23,000 people call this place home",
+    "value": "23000",
     "review": false
    },
    {
@@ -4389,7 +4035,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 5,
   "gov": "Representative town meeting",
   "countySeat": false,
-  "weak": false,
+  "weak": true,
   "clues": [
    {
     "type": "county",
@@ -4405,20 +4051,14 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 23,000 people call this place home",
+    "value": "23000",
     "review": false
    },
    {
     "type": "elevation",
     "text": "Sits about 62 feet above sea level",
     "value": "62",
-    "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from William P. Winchester",
-    "value": "william p. winchester",
     "review": false
    }
   ]
@@ -4449,8 +4089,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 22,000 people call this place home",
+    "value": "22000",
     "review": false
    },
    {
@@ -4493,8 +4133,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 21,000 people call this place home",
+    "value": "21000",
     "review": false
    },
    {
@@ -4537,8 +4177,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 21,000 people call this place home",
+    "value": "21000",
     "review": false
    },
    {
@@ -4575,8 +4215,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 20,000 people call this place home",
+    "value": "20000",
     "review": false
    },
    {
@@ -4597,7 +4237,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 5,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": false,
+  "weak": true,
   "clues": [
    {
     "type": "county",
@@ -4613,8 +4253,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 20,000 people call this place home",
+    "value": "20000",
     "review": false
    },
    {
@@ -4622,12 +4262,6 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 66 feet above sea level",
     "value": "66",
     "review": false
-   },
-   {
-    "type": "homeOf",
-    "text": "Is home to the Marblehead Light",
-    "value": "the marblehead light",
-    "review": true
    }
   ]
  },
@@ -4657,8 +4291,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 20,000 people call this place home",
+    "value": "20000",
     "review": false
    },
    {
@@ -4701,8 +4335,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 20,000 and 50,000 people call this place home",
-    "value": "tier5",
+    "text": "Around 20,000 people call this place home",
+    "value": "20000",
     "review": false
    },
    {
@@ -4739,8 +4373,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 20,000 people call this place home",
+    "value": "20000",
     "review": false
    },
    {
@@ -4777,20 +4411,14 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 20,000 people call this place home",
+    "value": "20000",
     "review": false
    },
    {
     "type": "elevation",
     "text": "Sits about 430 feet above sea level",
     "value": "430",
-    "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from Charles FitzRoy, 2nd Duke of Grafton",
-    "value": "charles fitzroy, 2nd duke of grafton",
     "review": false
    },
    {
@@ -4811,7 +4439,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Manager-Council",
   "countySeat": false,
-  "weak": false,
+  "weak": true,
   "clues": [
    {
     "type": "county",
@@ -4827,8 +4455,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 19,000 people call this place home",
+    "value": "19000",
     "review": false
    },
    {
@@ -4836,18 +4464,6 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 36 feet above sea level",
     "value": "36",
     "review": false
-   },
-   {
-    "type": "demonym",
-    "text": "People from here are called Winthropian",
-    "value": "winthropian",
-    "review": false
-   },
-   {
-    "type": "nickname",
-    "text": "Locals know it as “Winthrop-by-the-Sea”",
-    "value": "winthrop-by-the-sea",
-    "review": true
    }
   ]
  },
@@ -4877,8 +4493,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 19,000 people call this place home",
+    "value": "19000",
     "review": false
    },
    {
@@ -4921,8 +4537,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 19,000 people call this place home",
+    "value": "19000",
     "review": false
    },
    {
@@ -4959,8 +4575,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 19,000 people call this place home",
+    "value": "19000",
     "review": false
    },
    {
@@ -4997,8 +4613,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 19,000 people call this place home",
+    "value": "19000",
     "review": false
    },
    {
@@ -5041,8 +4657,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 19,000 people call this place home",
+    "value": "19000",
     "review": false
    },
    {
@@ -5079,8 +4695,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 19,000 people call this place home",
+    "value": "19000",
     "review": false
    },
    {
@@ -5129,8 +4745,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 19,000 people call this place home",
+    "value": "19000",
     "review": false
    },
    {
@@ -5167,8 +4783,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 18,000 people call this place home",
+    "value": "18000",
     "review": false
    },
    {
@@ -5181,12 +4797,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "firsts",
     "text": "Home to the first inland colonial settlement in New England",
     "value": "inland colonial settlement in new england",
-    "review": true
-   },
-   {
-    "type": "motto",
-    "text": "Its motto is “Quam Firma Res Concordia”",
-    "value": "quam firma res concordia",
     "review": true
    },
    {
@@ -5207,7 +4817,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": false,
+  "weak": true,
   "clues": [
    {
     "type": "county",
@@ -5223,20 +4833,14 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 18,000 people call this place home",
+    "value": "18000",
     "review": false
    },
    {
     "type": "elevation",
     "text": "Sits about 69 feet above sea level",
     "value": "69",
-    "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from Pembroke, Wales",
-    "value": "pembroke, wales",
     "review": false
    }
   ]
@@ -5267,8 +4871,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 18,000 people call this place home",
+    "value": "18000",
     "review": false
    },
    {
@@ -5305,8 +4909,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 18,000 people call this place home",
+    "value": "18000",
     "review": false
    },
    {
@@ -5349,8 +4953,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 18,000 people call this place home",
+    "value": "18000",
     "review": false
    },
    {
@@ -5399,8 +5003,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 18,000 people call this place home",
+    "value": "18000",
     "review": false
    },
    {
@@ -5437,8 +5041,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 18,000 people call this place home",
+    "value": "18000",
     "review": false
    },
    {
@@ -5475,8 +5079,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 18,000 people call this place home",
+    "value": "18000",
     "review": false
    },
    {
@@ -5490,12 +5094,6 @@ window.TOWN_QUIZ_DATA = [
     "text": "Serves as the county seat of Franklin County",
     "value": "franklin",
     "review": false
-   },
-   {
-    "type": "homeOf",
-    "text": "Is home to Greenfield Community College",
-    "value": "greenfield community college",
-    "review": true
    }
   ]
  },
@@ -5525,8 +5123,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 18,000 people call this place home",
+    "value": "18000",
     "review": false
    },
    {
@@ -5569,8 +5167,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 17,000 people call this place home",
+    "value": "17000",
     "review": false
    },
    {
@@ -5613,8 +5211,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 17,000 people call this place home",
+    "value": "17000",
     "review": false
    },
    {
@@ -5651,8 +5249,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 17,000 people call this place home",
+    "value": "17000",
     "review": false
    },
    {
@@ -5695,8 +5293,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 17,000 people call this place home",
+    "value": "17000",
     "review": false
    },
    {
@@ -5733,8 +5331,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 17,000 people call this place home",
+    "value": "17000",
     "review": false
    },
    {
@@ -5771,8 +5369,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 16,000 people call this place home",
+    "value": "16000",
     "review": false
    },
    {
@@ -5809,8 +5407,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 16,000 people call this place home",
+    "value": "16000",
     "review": false
    },
    {
@@ -5847,8 +5445,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 16,000 people call this place home",
+    "value": "16000",
     "review": false
    },
    {
@@ -5885,8 +5483,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 16,000 people call this place home",
+    "value": "16000",
     "review": false
    },
    {
@@ -5923,8 +5521,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 16,000 people call this place home",
+    "value": "16000",
     "review": false
    },
    {
@@ -5967,8 +5565,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 16,000 people call this place home",
+    "value": "16000",
     "review": false
    },
    {
@@ -6005,8 +5603,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 16,000 people call this place home",
+    "value": "16000",
     "review": false
    },
    {
@@ -6043,8 +5641,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 16,000 people call this place home",
+    "value": "16000",
     "review": false
    },
    {
@@ -6081,8 +5679,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 16,000 people call this place home",
+    "value": "16000",
     "review": false
    },
    {
@@ -6125,8 +5723,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 16,000 people call this place home",
+    "value": "16000",
     "review": false
    },
    {
@@ -6163,8 +5761,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 16,000 people call this place home",
+    "value": "16000",
     "review": false
    },
    {
@@ -6201,8 +5799,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 15,000 people call this place home",
+    "value": "15000",
     "review": false
    },
    {
@@ -6239,8 +5837,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 15,000 people call this place home",
+    "value": "15000",
     "review": false
    },
    {
@@ -6283,8 +5881,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 15,000 people call this place home",
+    "value": "15000",
     "review": false
    },
    {
@@ -6321,8 +5919,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 15,000 people call this place home",
+    "value": "15000",
     "review": false
    },
    {
@@ -6359,8 +5957,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 15,000 people call this place home",
+    "value": "15000",
     "review": false
    },
    {
@@ -6397,8 +5995,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 15,000 people call this place home",
+    "value": "15000",
     "review": false
    },
    {
@@ -6435,8 +6033,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 15,000 people call this place home",
+    "value": "15000",
     "review": false
    },
    {
@@ -6479,8 +6077,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 15,000 people call this place home",
+    "value": "15000",
     "review": false
    },
    {
@@ -6517,8 +6115,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 15,000 people call this place home",
+    "value": "15000",
     "review": false
    },
    {
@@ -6555,8 +6153,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 15,000 people call this place home",
+    "value": "15000",
     "review": false
    },
    {
@@ -6593,8 +6191,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 14,000 people call this place home",
+    "value": "14000",
     "review": false
    },
    {
@@ -6621,7 +6219,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": false,
+  "weak": true,
   "clues": [
    {
     "type": "county",
@@ -6637,20 +6235,14 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 14,000 people call this place home",
+    "value": "14000",
     "review": false
    },
    {
     "type": "elevation",
     "text": "Sits about 135 feet above sea level",
     "value": "135",
-    "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from Bedford, England",
-    "value": "bedford, england",
     "review": false
    }
   ]
@@ -6668,12 +6260,6 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Nantucket County, in the Islands",
-    "value": "nantucket",
-    "review": false
-   },
-   {
     "type": "established",
     "text": "First settled in 1641; incorporated in 1671",
     "value": "1641-1671",
@@ -6681,20 +6267,14 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 14,000 people call this place home",
+    "value": "14000",
     "review": false
    },
    {
     "type": "elevation",
     "text": "Sits about 30 feet above sea level",
     "value": "30",
-    "review": false
-   },
-   {
-    "type": "countySeat",
-    "text": "Serves as the county seat of Nantucket County",
-    "value": "nantucket",
     "review": false
    },
    {
@@ -6731,8 +6311,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 14,000 people call this place home",
+    "value": "14000",
     "review": false
    },
    {
@@ -6769,8 +6349,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 14,000 people call this place home",
+    "value": "14000",
     "review": false
    },
    {
@@ -6807,8 +6387,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 14,000 people call this place home",
+    "value": "14000",
     "review": false
    },
    {
@@ -6845,20 +6425,14 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 14,000 people call this place home",
+    "value": "14000",
     "review": false
    },
    {
     "type": "elevation",
     "text": "Sits about 50 feet above sea level",
     "value": "50",
-    "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from Ipswich, England",
-    "value": "ipswich, england",
     "review": false
    },
    {
@@ -6895,8 +6469,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 14,000 people call this place home",
+    "value": "14000",
     "review": false
    },
    {
@@ -6933,8 +6507,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 13,000 people call this place home",
+    "value": "13000",
     "review": false
    },
    {
@@ -6971,8 +6545,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 13,000 people call this place home",
+    "value": "13000",
     "review": false
    },
    {
@@ -7015,8 +6589,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 13,000 people call this place home",
+    "value": "13000",
     "review": false
    },
    {
@@ -7053,8 +6627,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 13,000 people call this place home",
+    "value": "13000",
     "review": false
    },
    {
@@ -7097,8 +6671,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 13,000 people call this place home",
+    "value": "13000",
     "review": false
    },
    {
@@ -7135,8 +6709,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 13,000 people call this place home",
+    "value": "13000",
     "review": false
    },
    {
@@ -7179,8 +6753,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 13,000 people call this place home",
+    "value": "13000",
     "review": false
    },
    {
@@ -7217,8 +6791,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 13,000 people call this place home",
+    "value": "13000",
     "review": false
    },
    {
@@ -7255,8 +6829,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 12,000 people call this place home",
+    "value": "12000",
     "review": false
    },
    {
@@ -7299,8 +6873,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 12,000 people call this place home",
+    "value": "12000",
     "review": false
    },
    {
@@ -7337,8 +6911,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 12,000 people call this place home",
+    "value": "12000",
     "review": false
    },
    {
@@ -7375,8 +6949,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 12,000 people call this place home",
+    "value": "12000",
     "review": false
    },
    {
@@ -7419,8 +6993,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 12,000 people call this place home",
+    "value": "12000",
     "review": false
    },
    {
@@ -7463,8 +7037,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 12,000 people call this place home",
+    "value": "12000",
     "review": false
    },
    {
@@ -7501,8 +7075,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 12,000 people call this place home",
+    "value": "12000",
     "review": false
    },
    {
@@ -7539,8 +7113,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 12,000 people call this place home",
+    "value": "12000",
     "review": false
    },
    {
@@ -7564,12 +7138,6 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Norfolk County, in southeastern Massachusetts",
-    "value": "norfolk",
-    "review": false
-   },
-   {
     "type": "established",
     "text": "First settled in 1695; incorporated in 1870",
     "value": "1695-1870",
@@ -7577,8 +7145,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 12,000 people call this place home",
+    "value": "12000",
     "review": false
    },
    {
@@ -7615,8 +7183,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 12,000 people call this place home",
+    "value": "12000",
     "review": false
    },
    {
@@ -7653,8 +7221,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 12,000 people call this place home",
+    "value": "12000",
     "review": false
    },
    {
@@ -7668,12 +7236,6 @@ window.TOWN_QUIZ_DATA = [
     "text": "Takes its name from Sir William Pepperrell",
     "value": "sir william pepperrell",
     "review": false
-   },
-   {
-    "type": "homeOf",
-    "text": "Is home to the Pepperell Center Historic District",
-    "value": "the pepperell center historic district",
-    "review": true
    }
   ]
  },
@@ -7703,8 +7265,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 12,000 people call this place home",
+    "value": "12000",
     "review": false
    },
    {
@@ -7741,8 +7303,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 11,000 people call this place home",
+    "value": "11000",
     "review": false
    },
    {
@@ -7779,8 +7341,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 11,000 people call this place home",
+    "value": "11000",
     "review": false
    },
    {
@@ -7801,7 +7363,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": false,
+  "weak": true,
   "clues": [
    {
     "type": "county",
@@ -7817,20 +7379,14 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 11,000 people call this place home",
+    "value": "11000",
     "review": false
    },
    {
     "type": "elevation",
     "text": "Sits about 322 feet above sea level",
     "value": "322",
-    "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from Groton, Suffolk, England",
-    "value": "groton, suffolk, england",
     "review": false
    }
   ]
@@ -7861,8 +7417,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 11,000 people call this place home",
+    "value": "11000",
     "review": false
    },
    {
@@ -7899,8 +7455,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 11,000 people call this place home",
+    "value": "11000",
     "review": false
    },
    {
@@ -7943,8 +7499,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 11,000 people call this place home",
+    "value": "11000",
     "review": false
    },
    {
@@ -7987,8 +7543,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 11,000 people call this place home",
+    "value": "11000",
     "review": false
    },
    {
@@ -8025,8 +7581,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 10,000 people call this place home",
+    "value": "10000",
     "review": false
    },
    {
@@ -8069,8 +7625,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 10,000 people call this place home",
+    "value": "10000",
     "review": false
    },
    {
@@ -8113,8 +7669,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 10,000 people call this place home",
+    "value": "10000",
     "review": false
    },
    {
@@ -8151,8 +7707,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 10,000 people call this place home",
+    "value": "10000",
     "review": false
    },
    {
@@ -8189,8 +7745,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 10,000 people call this place home",
+    "value": "10000",
     "review": false
    },
    {
@@ -8227,8 +7783,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 10,000 to 20,000 people call this place home",
-    "value": "tier4",
+    "text": "Around 10,000 people call this place home",
+    "value": "10000",
     "review": false
    },
    {
@@ -8265,8 +7821,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 9,900 people call this place home",
+    "value": "9900",
     "review": false
    },
    {
@@ -8287,7 +7843,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": false,
+  "weak": true,
   "clues": [
    {
     "type": "county",
@@ -8303,8 +7859,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 9,900 people call this place home",
+    "value": "9900",
     "review": false
    },
    {
@@ -8312,12 +7868,6 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 620 feet above sea level",
     "value": "620",
     "review": false
-   },
-   {
-    "type": "homeOf",
-    "text": "Is home to Old Sturbridge Village living history museum and other sites",
-    "value": "old sturbridge village living history museum and other sites",
-    "review": true
    }
   ]
  },
@@ -8347,8 +7897,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 9,800 people call this place home",
+    "value": "9800",
     "review": false
    },
    {
@@ -8385,8 +7935,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 9,400 people call this place home",
+    "value": "9400",
     "review": false
    },
    {
@@ -8407,7 +7957,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": false,
+  "weak": true,
   "clues": [
    {
     "type": "county",
@@ -8423,8 +7973,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 9,200 people call this place home",
+    "value": "9200",
     "review": false
    },
    {
@@ -8432,12 +7982,6 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 26 feet above sea level",
     "value": "26",
     "review": false
-   },
-   {
-    "type": "homeOf",
-    "text": "Is home to the new Salisbury Beach Boardwalk",
-    "value": "the new salisbury beach boardwalk",
-    "review": true
    }
   ]
  },
@@ -8467,8 +8011,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 9,200 people call this place home",
+    "value": "9200",
     "review": false
    },
    {
@@ -8505,8 +8049,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 9,200 people call this place home",
+    "value": "9200",
     "review": false
    },
    {
@@ -8527,7 +8071,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": false,
+  "weak": true,
   "clues": [
    {
     "type": "county",
@@ -8543,8 +8087,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 9,200 people call this place home",
+    "value": "9200",
     "review": false
    },
    {
@@ -8552,12 +8096,6 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 160 feet above sea level",
     "value": "160",
     "review": false
-   },
-   {
-    "type": "homeOf",
-    "text": "Is home to the Freetown-Fall River State Forest",
-    "value": "the freetown-fall river state forest",
-    "review": true
    }
   ]
  },
@@ -8587,8 +8125,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 9,100 people call this place home",
+    "value": "9100",
     "review": false
    },
    {
@@ -8625,8 +8163,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 9,000 people call this place home",
+    "value": "9000",
     "review": false
    },
    {
@@ -8669,8 +8207,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 9,000 people call this place home",
+    "value": "9000",
     "review": false
    },
    {
@@ -8713,8 +8251,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 8,600 people call this place home",
+    "value": "8600",
     "review": false
    },
    {
@@ -8757,8 +8295,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 8,500 people call this place home",
+    "value": "8500",
     "review": false
    },
    {
@@ -8795,8 +8333,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 8,500 people call this place home",
+    "value": "8500",
     "review": false
    },
    {
@@ -8833,8 +8371,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 8,500 people call this place home",
+    "value": "8500",
     "review": false
    },
    {
@@ -8861,7 +8399,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": false,
+  "weak": true,
   "clues": [
    {
     "type": "county",
@@ -8877,8 +8415,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 8,400 people call this place home",
+    "value": "8400",
     "review": false
    },
    {
@@ -8886,12 +8424,6 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 299 feet above sea level",
     "value": "299",
     "review": false
-   },
-   {
-    "type": "nickname",
-    "text": "Locals know it as “Lancaster-on-the-Nashua”",
-    "value": "lancaster-on-the-nashua",
-    "review": true
    }
   ]
  },
@@ -8921,8 +8453,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 8,400 people call this place home",
+    "value": "8400",
     "review": false
    },
    {
@@ -8959,8 +8491,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 8,200 people call this place home",
+    "value": "8200",
     "review": false
    },
    {
@@ -8997,8 +8529,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 8,200 people call this place home",
+    "value": "8200",
     "review": false
    },
    {
@@ -9035,8 +8567,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 8,200 people call this place home",
+    "value": "8200",
     "review": false
    },
    {
@@ -9073,8 +8605,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 8,200 people call this place home",
+    "value": "8200",
     "review": false
    },
    {
@@ -9111,8 +8643,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 8,100 people call this place home",
+    "value": "8100",
     "review": false
    },
    {
@@ -9149,8 +8681,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 8,100 people call this place home",
+    "value": "8100",
     "review": false
    },
    {
@@ -9187,8 +8719,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 8,000 people call this place home",
+    "value": "8000",
     "review": false
    },
    {
@@ -9225,8 +8757,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 8,000 people call this place home",
+    "value": "8000",
     "review": false
    },
    {
@@ -9263,8 +8795,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 7,900 people call this place home",
+    "value": "7900",
     "review": false
    },
    {
@@ -9301,8 +8833,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 7,700 people call this place home",
+    "value": "7700",
     "review": false
    },
    {
@@ -9339,8 +8871,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 7,700 people call this place home",
+    "value": "7700",
     "review": false
    },
    {
@@ -9377,8 +8909,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 7,600 people call this place home",
+    "value": "7600",
     "review": false
    },
    {
@@ -9415,8 +8947,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 7,600 people call this place home",
+    "value": "7600",
     "review": false
    },
    {
@@ -9453,8 +8985,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 7,500 people call this place home",
+    "value": "7500",
     "review": false
    },
    {
@@ -9487,7 +9019,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": false,
+  "weak": true,
   "clues": [
    {
     "type": "county",
@@ -9503,8 +9035,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 7,400 people call this place home",
+    "value": "7400",
     "review": false
    },
    {
@@ -9512,12 +9044,6 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 279 feet above sea level",
     "value": "279",
     "review": false
-   },
-   {
-    "type": "homeOf",
-    "text": "Is home to the Massachusetts Correctional Institution – Shirley",
-    "value": "the massachusetts correctional institution – shirley",
-    "review": true
    }
   ]
  },
@@ -9547,8 +9073,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 7,200 people call this place home",
+    "value": "7200",
     "review": false
    },
    {
@@ -9585,8 +9111,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 7,200 people call this place home",
+    "value": "7200",
     "review": false
    }
   ]
@@ -9617,8 +9143,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 7,000 people call this place home",
+    "value": "7000",
     "review": false
    },
    {
@@ -9661,8 +9187,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 7,000 people call this place home",
+    "value": "7000",
     "review": false
    },
    {
@@ -9699,8 +9225,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 6,900 people call this place home",
+    "value": "6900",
     "review": false
    },
    {
@@ -9737,8 +9263,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 6,800 people call this place home",
+    "value": "6800",
     "review": false
    },
    {
@@ -9775,8 +9301,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 6,800 people call this place home",
+    "value": "6800",
     "review": false
    },
    {
@@ -9813,8 +9339,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 6,700 people call this place home",
+    "value": "6700",
     "review": false
    },
    {
@@ -9851,8 +9377,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 6,700 people call this place home",
+    "value": "6700",
     "review": false
    },
    {
@@ -9873,7 +9399,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": false,
+  "weak": true,
   "clues": [
    {
     "type": "county",
@@ -9889,20 +9415,14 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 6,600 people call this place home",
+    "value": "6600",
     "review": false
    },
    {
     "type": "elevation",
     "text": "Sits about 46 feet above sea level",
     "value": "46",
-    "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from Chatham, Kent",
-    "value": "chatham, kent",
     "review": false
    }
   ]
@@ -9933,8 +9453,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 6,600 people call this place home",
+    "value": "6600",
     "review": false
    },
    {
@@ -9971,8 +9491,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 6,500 people call this place home",
+    "value": "6500",
     "review": false
    },
    {
@@ -9993,7 +9513,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": false,
+  "weak": true,
   "clues": [
    {
     "type": "county",
@@ -10009,26 +9529,14 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 6,300 people call this place home",
+    "value": "6300",
     "review": false
    },
    {
     "type": "elevation",
     "text": "Sits about 1,198 feet above sea level",
     "value": "1198",
-    "review": false
-   },
-   {
-    "type": "demonym",
-    "text": "People from here are called Daltonian",
-    "value": "daltonian",
-    "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from Tristram Dalton",
-    "value": "tristram dalton",
     "review": false
    }
   ]
@@ -10059,8 +9567,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 6,300 people call this place home",
+    "value": "6300",
     "review": false
    },
    {
@@ -10103,8 +9611,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 6,300 people call this place home",
+    "value": "6300",
     "review": false
    },
    {
@@ -10141,8 +9649,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 6,200 people call this place home",
+    "value": "6200",
     "review": false
    },
    {
@@ -10179,8 +9687,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 6,200 people call this place home",
+    "value": "6200",
     "review": false
    },
    {
@@ -10217,8 +9725,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 6,200 people call this place home",
+    "value": "6200",
     "review": false
    },
    {
@@ -10239,7 +9747,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": false,
+  "weak": true,
   "clues": [
    {
     "type": "county",
@@ -10255,20 +9763,14 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 6,100 people call this place home",
+    "value": "6100",
     "review": false
    },
    {
     "type": "elevation",
     "text": "Sits about 269 feet above sea level",
     "value": "269",
-    "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from John Manners, Marquess of Granby",
-    "value": "john manners, marquess of granby",
     "review": false
    }
   ]
@@ -10299,8 +9801,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 6,000 people call this place home",
+    "value": "6000",
     "review": false
    },
    {
@@ -10321,7 +9823,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": false,
+  "weak": true,
   "clues": [
    {
     "type": "county",
@@ -10337,20 +9839,14 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 5,900 people call this place home",
+    "value": "5900",
     "review": false
    },
    {
     "type": "elevation",
     "text": "Sits about 151 feet above sea level",
     "value": "151",
-    "review": false
-   },
-   {
-    "type": "popCulture",
-    "text": "It’s the home of the Dover Demon, a creature supposedly sighted here",
-    "value": "dover demon",
     "review": false
    }
   ]
@@ -10381,8 +9877,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 5,800 people call this place home",
+    "value": "5800",
     "review": false
    },
    {
@@ -10419,8 +9915,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 5,800 people call this place home",
+    "value": "5800",
     "review": false
    },
    {
@@ -10457,8 +9953,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 5,700 people call this place home",
+    "value": "5700",
     "review": false
    },
    {
@@ -10495,8 +9991,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 5,700 people call this place home",
+    "value": "5700",
     "review": false
    },
    {
@@ -10533,8 +10029,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 5,500 people call this place home",
+    "value": "5500",
     "review": false
    },
    {
@@ -10571,8 +10067,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 5,500 people call this place home",
+    "value": "5500",
     "review": false
    },
    {
@@ -10609,8 +10105,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 5,400 people call this place home",
+    "value": "5400",
     "review": false
    },
    {
@@ -10647,8 +10143,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 5,300 people call this place home",
+    "value": "5300",
     "review": false
    },
    {
@@ -10685,8 +10181,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 5,300 people call this place home",
+    "value": "5300",
     "review": false
    },
    {
@@ -10723,8 +10219,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 5,300 people call this place home",
+    "value": "5300",
     "review": false
    },
    {
@@ -10761,8 +10257,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 5,200 people call this place home",
+    "value": "5200",
     "review": false
    },
    {
@@ -10799,8 +10295,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 5,200 people call this place home",
+    "value": "5200",
     "review": false
    },
    {
@@ -10843,8 +10339,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 5,100 people call this place home",
+    "value": "5100",
     "review": false
    },
    {
@@ -10877,7 +10373,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": false,
+  "weak": true,
   "clues": [
    {
     "type": "county",
@@ -10893,8 +10389,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 5,100 people call this place home",
+    "value": "5100",
     "review": false
    },
    {
@@ -10902,12 +10398,6 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 151 feet above sea level",
     "value": "151",
     "review": false
-   },
-   {
-    "type": "college",
-    "text": "Home to Deerfield Academy",
-    "value": "deerfield academy",
-    "review": true
    }
   ]
  },
@@ -10937,8 +10427,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 5,000 and 10,000 people call this place home",
-    "value": "tier3",
+    "text": "Around 5,000 people call this place home",
+    "value": "5000",
     "review": false
    },
    {
@@ -10975,8 +10465,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 2,500 to 5,000 people call this place home",
-    "value": "tier2",
+    "text": "Around 5,000 people call this place home",
+    "value": "5000",
     "review": false
    },
    {
@@ -10997,7 +10487,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 2,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": false,
+  "weak": true,
   "clues": [
    {
     "type": "county",
@@ -11013,20 +10503,14 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 2,500 to 5,000 people call this place home",
-    "value": "tier2",
+    "text": "Around 5,000 people call this place home",
+    "value": "5000",
     "review": false
    },
    {
     "type": "elevation",
     "text": "Sits about 604 feet above sea level",
     "value": "604",
-    "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from Joseph Warren",
-    "value": "joseph warren",
     "review": false
    }
   ]
@@ -11044,12 +10528,6 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Hampden County, in western Massachusetts",
-    "value": "hampden",
-    "review": false
-   },
-   {
     "type": "established",
     "text": "First settled in 1741; incorporated in 1878",
     "value": "1741-1878",
@@ -11057,8 +10535,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 2,500 to 5,000 people call this place home",
-    "value": "tier2",
+    "text": "Around 5,000 people call this place home",
+    "value": "5000",
     "review": false
    },
    {
@@ -11079,7 +10557,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 2,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": false,
+  "weak": true,
   "clues": [
    {
     "type": "county",
@@ -11095,20 +10573,14 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 2,500 to 5,000 people call this place home",
-    "value": "tier2",
+    "text": "Around 4,800 people call this place home",
+    "value": "4800",
     "review": false
    },
    {
     "type": "elevation",
     "text": "Sits about 443 feet above sea level",
     "value": "443",
-    "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from Ward Nicholas Boylston",
-    "value": "ward nicholas boylston",
     "review": false
    }
   ]
@@ -11139,8 +10611,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 2,500 to 5,000 people call this place home",
-    "value": "tier2",
+    "text": "Around 4,800 people call this place home",
+    "value": "4800",
     "review": false
    },
    {
@@ -11177,8 +10649,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 2,500 to 5,000 people call this place home",
-    "value": "tier2",
+    "text": "Around 4,800 people call this place home",
+    "value": "4800",
     "review": false
    },
    {
@@ -11215,8 +10687,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 2,500 to 5,000 people call this place home",
-    "value": "tier2",
+    "text": "Around 4,700 people call this place home",
+    "value": "4700",
     "review": false
    },
    {
@@ -11253,8 +10725,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 2,500 to 5,000 people call this place home",
-    "value": "tier2",
+    "text": "Around 4,500 people call this place home",
+    "value": "4500",
     "review": false
    },
    {
@@ -11297,8 +10769,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 2,500 to 5,000 people call this place home",
-    "value": "tier2",
+    "text": "Around 4,400 people call this place home",
+    "value": "4400",
     "review": false
    },
    {
@@ -11335,8 +10807,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 2,500 to 5,000 people call this place home",
-    "value": "tier2",
+    "text": "Around 4,300 people call this place home",
+    "value": "4300",
     "review": false
    },
    {
@@ -11373,8 +10845,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 2,500 to 5,000 people call this place home",
-    "value": "tier2",
+    "text": "Around 3,800 people call this place home",
+    "value": "3800",
     "review": false
    },
    {
@@ -11417,8 +10889,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 2,500 to 5,000 people call this place home",
-    "value": "tier2",
+    "text": "Around 3,700 people call this place home",
+    "value": "3700",
     "review": false
    },
    {
@@ -11442,12 +10914,6 @@ window.TOWN_QUIZ_DATA = [
   "weak": true,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Essex County, in northeastern Massachusetts",
-    "value": "essex",
-    "review": false
-   },
-   {
     "type": "established",
     "text": "First settled in 1634; incorporated in 1819",
     "value": "1634-1819",
@@ -11455,8 +10921,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 2,500 to 5,000 people call this place home",
-    "value": "tier2",
+    "text": "Around 3,700 people call this place home",
+    "value": "3700",
     "review": false
    },
    {
@@ -11493,8 +10959,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 2,500 to 5,000 people call this place home",
-    "value": "tier2",
+    "text": "Around 3,700 people call this place home",
+    "value": "3700",
     "review": false
    }
   ]
@@ -11525,8 +10991,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 2,500 to 5,000 people call this place home",
-    "value": "tier2",
+    "text": "Around 3,700 people call this place home",
+    "value": "3700",
     "review": false
    },
    {
@@ -11563,8 +11029,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 2,500 to 5,000 people call this place home",
-    "value": "tier2",
+    "text": "Around 3,600 people call this place home",
+    "value": "3600",
     "review": false
    },
    {
@@ -11601,8 +11067,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 2,500 to 5,000 people call this place home",
-    "value": "tier2",
+    "text": "Around 3,600 people call this place home",
+    "value": "3600",
     "review": false
    },
    {
@@ -11639,8 +11105,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 2,500 to 5,000 people call this place home",
-    "value": "tier2",
+    "text": "Around 3,500 people call this place home",
+    "value": "3500",
     "review": false
    },
    {
@@ -11677,8 +11143,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 2,500 to 5,000 people call this place home",
-    "value": "tier2",
+    "text": "Around 3,400 people call this place home",
+    "value": "3400",
     "review": false
    },
    {
@@ -11715,8 +11181,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 2,500 to 5,000 people call this place home",
-    "value": "tier2",
+    "text": "Around 3,400 people call this place home",
+    "value": "3400",
     "review": false
    },
    {
@@ -11753,8 +11219,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 2,500 to 5,000 people call this place home",
-    "value": "tier2",
+    "text": "Around 3,400 people call this place home",
+    "value": "3400",
     "review": false
    },
    {
@@ -11797,8 +11263,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 2,500 to 5,000 people call this place home",
-    "value": "tier2",
+    "text": "Around 3,300 people call this place home",
+    "value": "3300",
     "review": false
    },
    {
@@ -11841,8 +11307,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 2,500 to 5,000 people call this place home",
-    "value": "tier2",
+    "text": "Around 3,300 people call this place home",
+    "value": "3300",
     "review": false
    },
    {
@@ -11885,8 +11351,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 2,500 to 5,000 people call this place home",
-    "value": "tier2",
+    "text": "Around 3,300 people call this place home",
+    "value": "3300",
     "review": false
    },
    {
@@ -11923,8 +11389,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 2,500 to 5,000 people call this place home",
-    "value": "tier2",
+    "text": "Around 3,200 people call this place home",
+    "value": "3200",
     "review": false
    },
    {
@@ -11961,8 +11427,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 2,500 to 5,000 people call this place home",
-    "value": "tier2",
+    "text": "Around 3,200 people call this place home",
+    "value": "3200",
     "review": false
    },
    {
@@ -12005,8 +11471,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 2,500 to 5,000 people call this place home",
-    "value": "tier2",
+    "text": "Around 3,200 people call this place home",
+    "value": "3200",
     "review": false
    },
    {
@@ -12043,8 +11509,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 2,500 to 5,000 people call this place home",
-    "value": "tier2",
+    "text": "Around 3,000 people call this place home",
+    "value": "3000",
     "review": false
    },
    {
@@ -12087,8 +11553,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 2,500 to 5,000 people call this place home",
-    "value": "tier2",
+    "text": "Around 2,900 people call this place home",
+    "value": "2900",
     "review": false
    },
    {
@@ -12125,8 +11591,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 2,500 to 5,000 people call this place home",
-    "value": "tier2",
+    "text": "Around 2,900 people call this place home",
+    "value": "2900",
     "review": false
    },
    {
@@ -12163,8 +11629,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 2,500 to 5,000 people call this place home",
-    "value": "tier2",
+    "text": "Around 2,700 people call this place home",
+    "value": "2700",
     "review": false
    },
    {
@@ -12201,8 +11667,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 2,500 to 5,000 people call this place home",
-    "value": "tier2",
+    "text": "Around 2,600 people call this place home",
+    "value": "2600",
     "review": false
    },
    {
@@ -12239,8 +11705,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Around 2,500 to 5,000 people call this place home",
-    "value": "tier2",
+    "text": "Around 2,500 people call this place home",
+    "value": "2500",
     "review": false
    },
    {
@@ -12283,8 +11749,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 1,000 and 2,500 people call this place home",
-    "value": "tier1",
+    "text": "Around 2,500 people call this place home",
+    "value": "2500",
     "review": false
    },
    {
@@ -12321,8 +11787,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 1,000 and 2,500 people call this place home",
-    "value": "tier1",
+    "text": "Around 2,200 people call this place home",
+    "value": "2200",
     "review": false
    },
    {
@@ -12359,8 +11825,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 1,000 and 2,500 people call this place home",
-    "value": "tier1",
+    "text": "Around 2,100 people call this place home",
+    "value": "2100",
     "review": false
    },
    {
@@ -12403,8 +11869,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 1,000 and 2,500 people call this place home",
-    "value": "tier1",
+    "text": "Around 2,100 people call this place home",
+    "value": "2100",
     "review": false
    },
    {
@@ -12441,8 +11907,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 1,000 and 2,500 people call this place home",
-    "value": "tier1",
+    "text": "Around 2,000 people call this place home",
+    "value": "2000",
     "review": false
    },
    {
@@ -12491,8 +11957,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 1,000 and 2,500 people call this place home",
-    "value": "tier1",
+    "text": "Around 1,900 people call this place home",
+    "value": "1900",
     "review": false
    },
    {
@@ -12529,8 +11995,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 1,000 and 2,500 people call this place home",
-    "value": "tier1",
+    "text": "Around 1,900 people call this place home",
+    "value": "1900",
     "review": false
    },
    {
@@ -12567,8 +12033,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 1,000 and 2,500 people call this place home",
-    "value": "tier1",
+    "text": "Around 1,900 people call this place home",
+    "value": "1900",
     "review": false
    },
    {
@@ -12605,8 +12071,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 1,000 and 2,500 people call this place home",
-    "value": "tier1",
+    "text": "Around 1,900 people call this place home",
+    "value": "1900",
     "review": false
    },
    {
@@ -12643,8 +12109,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 1,000 and 2,500 people call this place home",
-    "value": "tier1",
+    "text": "Around 1,900 people call this place home",
+    "value": "1900",
     "review": false
    },
    {
@@ -12681,8 +12147,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 1,000 and 2,500 people call this place home",
-    "value": "tier1",
+    "text": "Around 1,800 people call this place home",
+    "value": "1800",
     "review": false
    },
    {
@@ -12725,8 +12191,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 1,000 and 2,500 people call this place home",
-    "value": "tier1",
+    "text": "Around 1,800 people call this place home",
+    "value": "1800",
     "review": false
    },
    {
@@ -12763,8 +12229,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 1,000 and 2,500 people call this place home",
-    "value": "tier1",
+    "text": "Around 1,800 people call this place home",
+    "value": "1800",
     "review": false
    },
    {
@@ -12801,8 +12267,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 1,000 and 2,500 people call this place home",
-    "value": "tier1",
+    "text": "Around 1,700 people call this place home",
+    "value": "1700",
     "review": false
    },
    {
@@ -12839,8 +12305,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 1,000 and 2,500 people call this place home",
-    "value": "tier1",
+    "text": "Around 1,700 people call this place home",
+    "value": "1700",
     "review": false
    },
    {
@@ -12877,8 +12343,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 1,000 and 2,500 people call this place home",
-    "value": "tier1",
+    "text": "Around 1,700 people call this place home",
+    "value": "1700",
     "review": false
    },
    {
@@ -12915,8 +12381,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 1,000 and 2,500 people call this place home",
-    "value": "tier1",
+    "text": "Around 1,700 people call this place home",
+    "value": "1700",
     "review": false
    },
    {
@@ -12953,8 +12419,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 1,000 and 2,500 people call this place home",
-    "value": "tier1",
+    "text": "Around 1,700 people call this place home",
+    "value": "1700",
     "review": false
    },
    {
@@ -12991,8 +12457,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 1,000 and 2,500 people call this place home",
-    "value": "tier1",
+    "text": "Around 1,600 people call this place home",
+    "value": "1600",
     "review": false
    },
    {
@@ -13029,8 +12495,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 1,000 and 2,500 people call this place home",
-    "value": "tier1",
+    "text": "Around 1,600 people call this place home",
+    "value": "1600",
     "review": false
    },
    {
@@ -13067,8 +12533,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 1,000 and 2,500 people call this place home",
-    "value": "tier1",
+    "text": "Around 1,600 people call this place home",
+    "value": "1600",
     "review": false
    },
    {
@@ -13105,8 +12571,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 1,000 and 2,500 people call this place home",
-    "value": "tier1",
+    "text": "Around 1,600 people call this place home",
+    "value": "1600",
     "review": false
    },
    {
@@ -13143,8 +12609,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 1,000 and 2,500 people call this place home",
-    "value": "tier1",
+    "text": "Around 1,600 people call this place home",
+    "value": "1600",
     "review": false
    },
    {
@@ -13181,8 +12647,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 1,000 and 2,500 people call this place home",
-    "value": "tier1",
+    "text": "Around 1,600 people call this place home",
+    "value": "1600",
     "review": false
    },
    {
@@ -13219,8 +12685,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 1,000 and 2,500 people call this place home",
-    "value": "tier1",
+    "text": "Around 1,500 people call this place home",
+    "value": "1500",
     "review": false
    },
    {
@@ -13257,8 +12723,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 1,000 and 2,500 people call this place home",
-    "value": "tier1",
+    "text": "Around 1,500 people call this place home",
+    "value": "1500",
     "review": false
    },
    {
@@ -13295,8 +12761,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 1,000 and 2,500 people call this place home",
-    "value": "tier1",
+    "text": "Around 1,400 people call this place home",
+    "value": "1400",
     "review": false
    },
    {
@@ -13333,8 +12799,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 1,000 and 2,500 people call this place home",
-    "value": "tier1",
+    "text": "Around 1,400 people call this place home",
+    "value": "1400",
     "review": false
    },
    {
@@ -13371,8 +12837,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 1,000 and 2,500 people call this place home",
-    "value": "tier1",
+    "text": "Around 1,300 people call this place home",
+    "value": "1300",
     "review": false
    },
    {
@@ -13409,8 +12875,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 1,000 and 2,500 people call this place home",
-    "value": "tier1",
+    "text": "Around 1,300 people call this place home",
+    "value": "1300",
     "review": false
    },
    {
@@ -13453,8 +12919,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 1,000 and 2,500 people call this place home",
-    "value": "tier1",
+    "text": "Around 1,300 people call this place home",
+    "value": "1300",
     "review": false
    },
    {
@@ -13497,8 +12963,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 1,000 and 2,500 people call this place home",
-    "value": "tier1",
+    "text": "Around 1,200 people call this place home",
+    "value": "1200",
     "review": false
    },
    {
@@ -13535,8 +13001,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 1,000 and 2,500 people call this place home",
-    "value": "tier1",
+    "text": "Around 1,200 people call this place home",
+    "value": "1200",
     "review": false
    },
    {
@@ -13573,8 +13039,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 1,000 and 2,500 people call this place home",
-    "value": "tier1",
+    "text": "Around 1,200 people call this place home",
+    "value": "1200",
     "review": false
    },
    {
@@ -13611,8 +13077,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 1,000 and 2,500 people call this place home",
-    "value": "tier1",
+    "text": "Around 1,200 people call this place home",
+    "value": "1200",
     "review": false
    },
    {
@@ -13649,8 +13115,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 1,000 and 2,500 people call this place home",
-    "value": "tier1",
+    "text": "Around 1,200 people call this place home",
+    "value": "1200",
     "review": false
    },
    {
@@ -13687,8 +13153,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 1,000 and 2,500 people call this place home",
-    "value": "tier1",
+    "text": "Around 1,200 people call this place home",
+    "value": "1200",
     "review": false
    },
    {
@@ -13725,8 +13191,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 1,000 and 2,500 people call this place home",
-    "value": "tier1",
+    "text": "Around 1,200 people call this place home",
+    "value": "1200",
     "review": false
    },
    {
@@ -13769,8 +13235,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Between 1,000 and 2,500 people call this place home",
-    "value": "tier1",
+    "text": "Around 1,100 people call this place home",
+    "value": "1100",
     "review": false
    },
    {
@@ -13807,8 +13273,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Fewer than 1,000 people call this place home",
-    "value": "tier0",
+    "text": "Around 1,000 people call this place home",
+    "value": "1000",
     "review": false
    },
    {
@@ -13845,8 +13311,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Fewer than 1,000 people call this place home",
-    "value": "tier0",
+    "text": "Around 990 people call this place home",
+    "value": "990",
     "review": false
    },
    {
@@ -13883,8 +13349,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Fewer than 1,000 people call this place home",
-    "value": "tier0",
+    "text": "Around 980 people call this place home",
+    "value": "980",
     "review": false
    },
    {
@@ -13921,8 +13387,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Fewer than 1,000 people call this place home",
-    "value": "tier0",
+    "text": "Around 960 people call this place home",
+    "value": "960",
     "review": false
    },
    {
@@ -13965,8 +13431,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Fewer than 1,000 people call this place home",
-    "value": "tier0",
+    "text": "Around 920 people call this place home",
+    "value": "920",
     "review": false
    },
    {
@@ -14003,8 +13469,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Fewer than 1,000 people call this place home",
-    "value": "tier0",
+    "text": "Around 830 people call this place home",
+    "value": "830",
     "review": false
    },
    {
@@ -14041,8 +13507,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Fewer than 1,000 people call this place home",
-    "value": "tier0",
+    "text": "Around 830 people call this place home",
+    "value": "830",
     "review": false
    },
    {
@@ -14079,8 +13545,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Fewer than 1,000 people call this place home",
-    "value": "tier0",
+    "text": "Around 820 people call this place home",
+    "value": "820",
     "review": false
    },
    {
@@ -14117,8 +13583,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Fewer than 1,000 people call this place home",
-    "value": "tier0",
+    "text": "Around 810 people call this place home",
+    "value": "810",
     "review": false
    },
    {
@@ -14161,8 +13627,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Fewer than 1,000 people call this place home",
-    "value": "tier0",
+    "text": "Around 780 people call this place home",
+    "value": "780",
     "review": false
    },
    {
@@ -14199,8 +13665,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Fewer than 1,000 people call this place home",
-    "value": "tier0",
+    "text": "Around 760 people call this place home",
+    "value": "760",
     "review": false
    },
    {
@@ -14237,8 +13703,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Fewer than 1,000 people call this place home",
-    "value": "tier0",
+    "text": "Around 730 people call this place home",
+    "value": "730",
     "review": false
    },
    {
@@ -14275,8 +13741,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Fewer than 1,000 people call this place home",
-    "value": "tier0",
+    "text": "Around 720 people call this place home",
+    "value": "720",
     "review": false
    },
    {
@@ -14313,8 +13779,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Fewer than 1,000 people call this place home",
-    "value": "tier0",
+    "text": "Around 690 people call this place home",
+    "value": "690",
     "review": false
    },
    {
@@ -14357,8 +13823,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Fewer than 1,000 people call this place home",
-    "value": "tier0",
+    "text": "Around 650 people call this place home",
+    "value": "650",
     "review": false
    },
    {
@@ -14395,8 +13861,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Fewer than 1,000 people call this place home",
-    "value": "tier0",
+    "text": "Around 630 people call this place home",
+    "value": "630",
     "review": false
    },
    {
@@ -14433,8 +13899,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Fewer than 1,000 people call this place home",
-    "value": "tier0",
+    "text": "Around 490 people call this place home",
+    "value": "490",
     "review": false
    },
    {
@@ -14471,8 +13937,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Fewer than 1,000 people call this place home",
-    "value": "tier0",
+    "text": "Around 490 people call this place home",
+    "value": "490",
     "review": false
    },
    {
@@ -14509,8 +13975,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Fewer than 1,000 people call this place home",
-    "value": "tier0",
+    "text": "Around 470 people call this place home",
+    "value": "470",
     "review": false
    },
    {
@@ -14547,8 +14013,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Fewer than 1,000 people call this place home",
-    "value": "tier0",
+    "text": "Around 440 people call this place home",
+    "value": "440",
     "review": false
    },
    {
@@ -14585,8 +14051,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Fewer than 1,000 people call this place home",
-    "value": "tier0",
+    "text": "Around 430 people call this place home",
+    "value": "430",
     "review": false
    },
    {
@@ -14623,8 +14089,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Fewer than 1,000 people call this place home",
-    "value": "tier0",
+    "text": "Around 420 people call this place home",
+    "value": "420",
     "review": false
    },
    {
@@ -14661,8 +14127,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Fewer than 1,000 people call this place home",
-    "value": "tier0",
+    "text": "Around 390 people call this place home",
+    "value": "390",
     "review": false
    },
    {
@@ -14699,8 +14165,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Fewer than 1,000 people call this place home",
-    "value": "tier0",
+    "text": "Around 350 people call this place home",
+    "value": "350",
     "review": false
    },
    {
@@ -14737,8 +14203,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Fewer than 1,000 people call this place home",
-    "value": "tier0",
+    "text": "Around 250 people call this place home",
+    "value": "250",
     "review": false
    },
    {
@@ -14775,8 +14241,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Fewer than 1,000 people call this place home",
-    "value": "tier0",
+    "text": "Around 160 people call this place home",
+    "value": "160",
     "review": false
    },
    {
@@ -14819,8 +14285,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Fewer than 1,000 people call this place home",
-    "value": "tier0",
+    "text": "Around 120 people call this place home",
+    "value": "120",
     "review": false
    },
    {
@@ -14857,8 +14323,8 @@ window.TOWN_QUIZ_DATA = [
    },
    {
     "type": "population",
-    "text": "Fewer than 1,000 people call this place home",
-    "value": "tier0",
+    "text": "Around 70 people call this place home",
+    "value": "70",
     "review": false
    },
    {
