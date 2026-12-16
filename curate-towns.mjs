@@ -64,11 +64,11 @@ const approxPop = (pop) => {
 };
 
 // Reveal order: generic -> specific.
-const TYPE_ORDER = ["county", "politics", "established", "population", "age", "income", "elevation", "superlative", "landmark", "countySeat", "demonym", "namedFor", "etymology", "firsts", "college", "nickname", "motto", "popCulture", "homeOf", "birthplace"];
+const TYPE_ORDER = ["county", "politics", "established", "population", "age", "income", "elevation", "superlative", "landmark", "notable", "countySeat", "demonym", "namedFor", "etymology", "firsts", "college", "nickname", "motto", "popCulture", "homeOf", "birthplace"];
 // Rev 7: which specific clues are worth pulling up to slot 3 (most evocative first).
-const FRONTLOAD_PRIORITY = ["popCulture", "firsts", "landmark", "nickname", "homeOf", "birthplace", "etymology", "college", "namedFor", "motto", "superlative"];
+const FRONTLOAD_PRIORITY = ["popCulture", "notable", "firsts", "landmark", "nickname", "homeOf", "birthplace", "etymology", "college", "namedFor", "motto", "superlative"];
 // Clues that come from the article (vs. guaranteed list-page facts).
-const ARTICLE_TYPES = new Set(["established", "elevation", "superlative", "countySeat", "demonym", "namedFor", "etymology", "firsts", "college", "nickname", "motto", "popCulture", "homeOf", "birthplace", "age", "income", "landmark"]);
+const ARTICLE_TYPES = new Set(["established", "elevation", "superlative", "countySeat", "demonym", "namedFor", "etymology", "firsts", "college", "nickname", "motto", "popCulture", "homeOf", "birthplace", "age", "income", "landmark", "notable"]);
 // Clues that need a human eyeball before shipping: lead-paragraph regexes
 // (homeOf, birthplace) and infobox values with known surface noise
 // (nickname/motto: quoted or stacked cells, language-tag leftovers).
@@ -261,6 +261,76 @@ const CENSORS = {
   Sturbridge: { homeOf: "Is home to a famous living history museum" },
 };
 
+// Rev 10: hand-curated notable-people clues from the articles' "Notable
+// people" sections (dumped for the 210 weak towns, curated by hand). T1
+// entries have explicit origin-verb evidence in the source text ("born in",
+// "grew up", "hometown"); T2 entries are strongly famous people (pro
+// leagues / Olympic / Medal of Honor / renowned authors-directors) listed
+// in the section WITHOUT an origin verb — worded as "associated with" so
+// no birth is ever claimed. Clue texts never contain the town's own name
+// (the rev-6 filter re-checks downstream anyway); values drive decoy
+// matching; curation IS the human pass, so review is false.
+const NOTABLES = {
+  Methuen: [{ text: "Is the birthplace of John Ruiz, a professional boxer", value: "John Ruiz" }],
+  Stoughton: [{ text: "Fred Richard, an American artistic gymnast, is from here.", value: "Fred Richard" }],
+  Bridgewater: [{ text: "Is the birthplace of Nathaniel Ames, publisher of the first annual almanac", value: "Nathaniel Ames" }],
+  Milton: [
+    { text: "Is the birthplace of George H. W. Bush, the 41st president of the United States", value: "George H. W. Bush" },
+    { text: "Is the birthplace of Tim Bulman, an NFL player", value: "Tim Bulman" },
+  ],
+  Westford: [{ text: "Is the birthplace of Joel Abbot, a noted naval officer", value: "Joel Abbot" }],
+  "East Longmeadow": [{ text: "Is the hometown of Erik P. Kraft, a writer whose novel Miracle Wimp is set here", value: "Erik P. Kraft" }],
+  Northbridge: [{ text: "Is the birthplace of Royal C. Taft, a governor of Rhode Island", value: "Royal C. Taft" }],
+  Mashpee: [{ text: "Is the birthplace of Adrian Haynes, a chief of the Wampanoag Nation", value: "Adrian Haynes" }],
+  Medfield: [{ text: "Josh D'Amaro, the CEO of The Walt Disney Company, is from here.", value: "Josh D'Amaro" }],
+  Norwell: [{ text: "Is the birthplace of John R. Stilgoe, an American historian", value: "John R. Stilgoe" }],
+  Rochester: [{ text: "Is the birthplace of Joseph Bates, a founder of the Seventh-Day Adventist Church", value: "Joseph Bates" }],
+  Sterling: [{ text: "Is the birthplace of Prentice Rugg, chief justice of the Massachusetts Supreme Court", value: "Prentice Rugg" }],
+  "West Boylston": [{ text: "Is the birthplace of Erastus Brigham Bigelow, an inventor and businessman", value: "Erastus Brigham Bigelow" }],
+  Stow: [{ text: "Tom Barrasso, a former NHL goaltender, is from here.", value: "Tom Barrasso" }],
+  Berkley: [
+    { text: "Is the birthplace of Tony Gaffney, a former professional basketball player", value: "Tony Gaffney" },
+    { text: "Is the birthplace of C. G. W. French, a jurist and politician", value: "C. G. W. French" },
+  ],
+  Georgetown: [{ text: "Is the birthplace of Fred Tenney, a baseball player and manager", value: "Fred Tenney" }],
+  Hull: [{ text: "Is the birthplace of Joseph P. Kennedy Jr., brother of President John F. Kennedy", value: "Joseph P. Kennedy Jr." }],
+  Cheshire: [{ text: "Is the birthplace of Horace Smith, co-founder of Smith & Wesson", value: "Horace Smith" }],
+  Ashfield: [
+    { text: "Is the birthplace of Alon Bement, an artist, author, and educator", value: "Alon Bement" },
+    { text: "Cecil B. DeMille, a film director, is among the notable people associated with this place.", value: "Cecil B. DeMille" },
+  ],
+  Russell: [{ text: "Is the birthplace of Reuben Atwater Chapman, chief justice of the Massachusetts Supreme Court", value: "Reuben Atwater Chapman" }],
+  Becket: [{ text: "Is the birthplace of Joseph Plumb Martin, a Revolutionary War soldier", value: "Joseph Plumb Martin" }],
+  Hardwick: [{ text: "Is the birthplace of Adeliza Perry, a Civil War nurse and educator", value: "Adeliza Perry" }],
+  Essex: [{ text: "Is the birthplace of Benn Ferriero, an NHL player", value: "Benn Ferriero" }],
+  Boxborough: [{ text: "Ted Crowley, an NHL hockey player, grew up here.", value: "Ted Crowley" }],
+  Plainfield: [{ text: "Is the birthplace of Charles Dudley Warner, an author and editor of the Hartford Courant", value: "Charles Dudley Warner" }],
+  Alford: [{ text: "Is the birthplace of John W. Hulbert, a lawyer and congressman", value: "John W. Hulbert" }],
+  Blandford: [{ text: "Is the birthplace of George Ashmun, a U.S. congressman from Massachusetts", value: "George Ashmun" }],
+  Upton: [{ text: "Is the birthplace of Samuel Taft, a Revolutionary War soldier who hosted George Washington", value: "Samuel Taft" }],
+  Deerfield: [{ text: "Is the birthplace of John Williams, an Episcopal bishop", value: "John Williams" }],
+  Sharon: [
+    { text: "John Brebbia, an MLB pitcher for the Chicago White Sox, is among the notable people associated with this place.", value: "John Brebbia" },
+    { text: "Jake Fishman, an MLB and Team Israel baseball player, is among the notable people associated with this place.", value: "Jake Fishman" },
+  ],
+  Wellesley: [
+    { text: "Nicole Freedman, an Olympic cyclist, is among the notable people associated with this place.", value: "Nicole Freedman" },
+    { text: "Nate Freiman, an MLB first baseman, is among the notable people associated with this place.", value: "Nate Freiman" },
+  ],
+  Belmont: [{ text: "Sebastian Junger, an author and journalist, is among the notable people associated with this place.", value: "Sebastian Junger" }],
+  Adams: [{ text: "Stacy Schiff, an author, is among the notable people associated with this place.", value: "Stacy Schiff" }],
+  Auburn: [{ text: "Tyler Beede, a baseball pitcher for the Pittsburgh Pirates, is among the notable people associated with this place.", value: "Tyler Beede" }],
+  Marshfield: [{ text: "David Warsofsky, an NHL player, is among the notable people associated with this place.", value: "David Warsofsky" }],
+  Boxford: [{ text: "Chris Kreider, an NHL player, is among the notable people associated with this place.", value: "Chris Kreider" }],
+  Newbury: [{ text: "Andre Dubus III, an author and short story writer, is among the notable people associated with this place.", value: "Andre Dubus III" }],
+  Bolton: [
+    { text: "Hal Gill, a former NHL player, is among the notable people associated with this place.", value: "Hal Gill" },
+    { text: "Heather K. Gerken, a Yale Law School dean, is among the notable people associated with this place.", value: "Heather K. Gerken" },
+  ],
+  Paxton: [{ text: "David Goodman, a U.S. Army Medal of Honor recipient, is among the notable people associated with this place.", value: "David Goodman" }],
+  Provincetown: [{ text: "Barry Clifford, who discovered the Whydah shipwreck, is among the notable people associated with this place.", value: "Barry Clifford" }],
+};
+
 // Rev 2 (playtest): the `official` (city/town) and `gov` clue types were
 // removed — both read as arbitrary trivia. Every town lost exactly those
 // two clues, so the floor drops 6 → 4: the three remaining guaranteed list
@@ -277,7 +347,7 @@ const CENSORS = {
 const MIN_CLUES = 3;
 const MIN_ARTICLE_CLUES = 1;
 // Clues that actually distinguish a town from its county/tier neighbors.
-const SPECIFIC_TYPES = new Set(["countySeat", "demonym", "namedFor", "etymology", "firsts", "college", "nickname", "motto", "popCulture", "homeOf", "birthplace", "superlative", "landmark"]);
+const SPECIFIC_TYPES = new Set(["countySeat", "demonym", "namedFor", "etymology", "firsts", "college", "nickname", "motto", "popCulture", "homeOf", "birthplace", "superlative", "landmark", "notable"]);
 const MAX_CLUE_LEN = 120; // skip over-long values (messy infobox cells)
 
 // Strip alphabetic footnote markers too ("Springfieldian[a]Springfielder").
@@ -430,6 +500,18 @@ function buildClues(muni, rec) {
     const lvalue = typeof lm === "string" ? lm : lm.value;
     if (ltext.length <= MAX_CLUE_LEN) {
       clues.push({ type: "landmark", text: clean(ltext), value: String(lvalue).toLowerCase(), review: false });
+    }
+  }
+
+  // Rev 10: curated notable-people clues (hand-picked from the article's
+  // "Notable people" section; the rev-6 name filter re-checks the text
+  // downstream).
+  const nb = NOTABLES[muni.name];
+  if (nb) {
+    for (const n of nb) {
+      if (n.text.length <= MAX_CLUE_LEN) {
+        clues.push({ type: "notable", text: clean(n.text), value: String(n.value).toLowerCase(), review: false });
+      }
     }
   }
 
@@ -664,6 +746,9 @@ report.push(`Front-loaded best specific clue to slot 3 (rev 7): ${frontLoads} to
 report.push(`Age clue (rev 8): ${included.filter((t) => t.clues.some((c) => c.type === "age")).length} / ${included.length} towns`);
 report.push(`Income clue (rev 8): ${included.filter((t) => t.clues.some((c) => c.type === "income")).length} / ${included.length} towns`);
 report.push(`Landmark clue (rev 8): ${included.filter((t) => t.clues.some((c) => c.type === "landmark")).length} / ${included.length} towns`);
+const notableTowns = included.filter((t) => t.clues.some((c) => c.type === "notable"));
+report.push(`Notable-people clues (rev 10): ${notableTowns.length} / ${included.length} towns`);
+report.push("  " + notableTowns.map((t) => t.name).join(", "));
 
 report.push("\nSample towns:");
 const samples = ["Boston", "Worcester", "Lenox", "Nantucket", "Northampton", "Everett"].map((n) => included.find((t) => t.name === n)).filter(Boolean);

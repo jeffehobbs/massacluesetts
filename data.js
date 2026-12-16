@@ -1615,7 +1615,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 6,
   "gov": "Mayor-Council",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -1627,6 +1627,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this city was essentially tied — roughly 50% Democratic and 48% Republican",
     "value": "50-48",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Is the birthplace of John Ruiz, a professional boxer",
+    "value": "john ruiz",
     "review": false
    },
    {
@@ -3869,7 +3875,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 5,
   "gov": "Representative town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -3881,6 +3887,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 75% Democratic and 23% Republican",
     "value": "75-23",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Nicole Freedman, an Olympic cyclist, is among the notable people associated with this place",
+    "value": "nicole freedman",
     "review": false
    },
    {
@@ -3912,6 +3924,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 141 feet above sea level",
     "value": "141",
     "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Nate Freiman, an MLB first baseman, is among the notable people associated with this place",
+    "value": "nate freiman",
+    "review": false
    }
   ]
  },
@@ -3925,7 +3943,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 5,
   "gov": "Representative town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -3937,6 +3955,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 62% Democratic and 36% Republican",
     "value": "62-36",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Fred Richard, an American artistic gymnast, is from here",
+    "value": "fred richard",
     "review": false
    },
    {
@@ -4093,7 +4117,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 5,
   "gov": "Manager-Council",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -4105,6 +4129,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this city was essentially tied — roughly 49% Democratic and 49% Republican",
     "value": "49-49",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Is the birthplace of Nathaniel Ames, publisher of the first annual almanac",
+    "value": "nathaniel ames",
     "review": false
    },
    {
@@ -4149,7 +4179,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 5,
   "gov": "Representative town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -4161,6 +4191,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 71% Democratic and 27% Republican",
     "value": "71-27",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Is the birthplace of George H. W. Bush, the 41st president of the United States",
+    "value": "george h. w. bush",
     "review": false
    },
    {
@@ -4185,6 +4221,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "elevation",
     "text": "Sits about 130 feet above sea level",
     "value": "130",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Is the birthplace of Tim Bulman, an NFL player",
+    "value": "tim bulman",
     "review": false
    }
   ]
@@ -4335,7 +4377,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 5,
   "gov": "Representative town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -4347,6 +4389,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 77% Democratic and 20% Republican",
     "value": "77-20",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Sebastian Junger, an author and journalist, is among the notable people associated with this place",
+    "value": "sebastian junger",
     "review": false
    },
    {
@@ -4541,7 +4589,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 5,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -4553,6 +4601,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 52% Democratic and 47% Republican",
     "value": "52-47",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "David Warsofsky, an NHL player, is among the notable people associated with this place",
+    "value": "david warsofsky",
     "review": false
    },
    {
@@ -4869,7 +4923,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 5,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -4881,6 +4935,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 65% Democratic and 32% Republican",
     "value": "65-32",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Is the birthplace of Joel Abbot, a noted naval officer",
+    "value": "joel abbot",
     "review": false
    },
    {
@@ -6385,7 +6445,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -6397,6 +6457,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 71% Democratic and 26% Republican",
     "value": "71-26",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "John Brebbia, an MLB pitcher for the Chicago White Sox, is among the notable people associated with this place",
+    "value": "john brebbia",
     "review": false
    },
    {
@@ -6427,6 +6493,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "elevation",
     "text": "Sits about 249 feet above sea level",
     "value": "249",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Jake Fishman, an MLB and Team Israel baseball player, is among the notable people associated with this place",
+    "value": "jake fishman",
     "review": false
    }
   ]
@@ -7199,7 +7271,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Representative town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -7211,6 +7283,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 52% Democratic and 45% Republican",
     "value": "52-45",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Tyler Beede, a baseball pitcher for the Pittsburgh Pirates, is among the notable people associated with this place",
+    "value": "tyler beede",
     "review": false
    },
    {
@@ -7249,7 +7327,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Manager-Council",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -7261,6 +7339,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this city was essentially tied — roughly 50% Democratic and 49% Republican",
     "value": "50-49",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Is the hometown of Erik P. Kraft, a writer whose novel Miracle Wimp is set here",
+    "value": "erik p. kraft",
     "review": false
    },
    {
@@ -7361,7 +7445,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -7373,6 +7457,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town was essentially tied — roughly 48% Democratic and 50% Republican",
     "value": "48-50",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Is the birthplace of Royal C. Taft, a governor of Rhode Island",
+    "value": "royal c. taft",
     "review": false
    },
    {
@@ -8163,7 +8253,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -8175,6 +8265,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 57% Democratic and 42% Republican",
     "value": "57-42",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Is the birthplace of Adrian Haynes, a chief of the Wampanoag Nation",
+    "value": "adrian haynes",
     "review": false
    },
    {
@@ -9239,7 +9335,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -9251,6 +9347,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 66% Democratic and 32% Republican",
     "value": "66-32",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Josh D'Amaro, the CEO of The Walt Disney Company, is from here",
+    "value": "josh d'amaro",
     "review": false
    },
    {
@@ -10079,7 +10181,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -10091,6 +10193,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 56% Democratic and 42% Republican",
     "value": "56-42",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Is the birthplace of John R. Stilgoe, an American historian",
+    "value": "john r. stilgoe",
     "review": false
    },
    {
@@ -10657,7 +10765,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -10669,6 +10777,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 61% Democratic and 37% Republican",
     "value": "61-37",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Is the birthplace of Joseph P. Kennedy Jr., brother of President John F. Kennedy",
+    "value": "joseph p. kennedy jr.",
     "review": false
    },
    {
@@ -11521,7 +11635,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -11533,6 +11647,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 52% Democratic and 46% Republican",
     "value": "52-46",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Is the birthplace of Fred Tenney, a baseball player and manager",
+    "value": "fred tenney",
     "review": false
    },
    {
@@ -11801,7 +11921,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -11813,6 +11933,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 56% Democratic and 42% Republican",
     "value": "56-42",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Chris Kreider, an NHL player, is among the notable people associated with this place",
+    "value": "chris kreider",
     "review": false
    },
    {
@@ -11857,7 +11983,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Representative town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -11869,6 +11995,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 60% Democratic and 38% Republican",
     "value": "60-38",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Stacy Schiff, an author, is among the notable people associated with this place",
+    "value": "stacy schiff",
     "review": false
    },
    {
@@ -12081,7 +12213,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -12093,6 +12225,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 57% Democratic and 41% Republican",
     "value": "57-41",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Is the birthplace of Samuel Taft, a Revolutionary War soldier who hosted George Washington",
+    "value": "samuel taft",
     "review": false
    },
    {
@@ -12137,7 +12275,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -12149,6 +12287,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 52% Democratic and 46% Republican",
     "value": "52-46",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Is the birthplace of Prentice Rugg, chief justice of the Massachusetts Supreme Court",
+    "value": "prentice rugg",
     "review": false
    },
    {
@@ -12187,7 +12331,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -12199,6 +12343,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 57% Democratic and 40% Republican",
     "value": "57-40",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Is the birthplace of Erastus Brigham Bigelow, an inventor and businessman",
+    "value": "erastus brigham bigelow",
     "review": false
    },
    {
@@ -12573,7 +12723,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -12585,6 +12735,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 72% Democratic and 25% Republican",
     "value": "72-25",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Tom Barrasso, a former NHL goaltender, is from here",
+    "value": "tom barrasso",
     "review": false
    },
    {
@@ -12829,7 +12985,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -12841,6 +12997,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 38% Democratic and 61% Republican",
     "value": "38-61",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Is the birthplace of Tony Gaffney, a former professional basketball player",
+    "value": "tony gaffney",
     "review": false
    },
    {
@@ -12871,6 +13033,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "elevation",
     "text": "Sits about 79 feet above sea level",
     "value": "79",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Is the birthplace of C. G. W. French, a jurist and politician",
+    "value": "c. g. w. french",
     "review": false
    }
   ]
@@ -12991,7 +13159,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -13003,6 +13171,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 61% Democratic and 37% Republican",
     "value": "61-37",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Andre Dubus III, an author and short story writer, is among the notable people associated with this place",
+    "value": "andre dubus iii",
     "review": false
    },
    {
@@ -13831,7 +14005,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -13843,6 +14017,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 42% Democratic and 56% Republican",
     "value": "42-56",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Is the birthplace of Joseph Bates, a founder of the Seventh-Day Adventist Church",
+    "value": "joseph bates",
     "review": false
    },
    {
@@ -13887,7 +14067,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -13899,6 +14079,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 67% Democratic and 30% Republican",
     "value": "67-30",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Hal Gill, a former NHL player, is among the notable people associated with this place",
+    "value": "hal gill",
     "review": false
    },
    {
@@ -13929,6 +14115,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "elevation",
     "text": "Sits about 387 feet above sea level",
     "value": "387",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Heather K. Gerken, a Yale Law School dean, is among the notable people associated with this place",
+    "value": "heather k. gerken",
     "review": false
    }
   ]
@@ -13999,7 +14191,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -14011,6 +14203,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 73% Democratic and 24% Republican",
     "value": "73-24",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Ted Crowley, an NHL hockey player, grew up here",
+    "value": "ted crowley",
     "review": false
    },
    {
@@ -14429,7 +14627,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -14441,6 +14639,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 71% Democratic and 26% Republican",
     "value": "71-26",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Is the birthplace of John Williams, an Episcopal bishop",
+    "value": "john williams",
     "review": false
    },
    {
@@ -14479,7 +14683,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -14491,6 +14695,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 53% Democratic and 46% Republican",
     "value": "53-46",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "David Goodman, a U.S. Army Medal of Honor recipient, is among the notable people associated with this place",
+    "value": "david goodman",
     "review": false
    },
    {
@@ -15207,7 +15417,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 2,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "politics",
@@ -15219,6 +15429,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "established",
     "text": "First settled in 1634; incorporated in 1819",
     "value": "1634-1819",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Is the birthplace of Benn Ferriero, an NHL player",
+    "value": "benn ferriero",
     "review": false
    },
    {
@@ -15257,7 +15473,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 2,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -15269,6 +15485,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 91% Democratic and 7% Republican",
     "value": "91-7",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Barry Clifford, who discovered the Whydah shipwreck, is among the notable people associated with this place",
+    "value": "barry clifford",
     "review": false
    },
    {
@@ -15805,7 +16027,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 2,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -15817,6 +16039,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 54% Democratic and 46% Republican",
     "value": "54-46",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Is the birthplace of Horace Smith, co-founder of Smith & Wesson",
+    "value": "horace smith",
     "review": false
    },
    {
@@ -16209,7 +16437,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 2,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -16221,6 +16449,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 45% Democratic and 53% Republican",
     "value": "45-53",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Is the birthplace of Adeliza Perry, a Civil War nurse and educator",
+    "value": "adeliza perry",
     "review": false
    },
    {
@@ -16669,7 +16903,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 1,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -16681,6 +16915,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 61% Democratic and 37% Republican",
     "value": "61-37",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Is the birthplace of Joseph Plumb Martin, a Revolutionary War soldier",
+    "value": "joseph plumb martin",
     "review": false
    },
    {
@@ -17235,7 +17475,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 1,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -17247,6 +17487,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 76% Democratic and 20% Republican",
     "value": "76-20",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Is the birthplace of Alon Bement, an artist, author, and educator",
+    "value": "alon bement",
     "review": false
    },
    {
@@ -17277,6 +17523,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "elevation",
     "text": "Sits about 1,447 feet above sea level",
     "value": "1447",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Cecil B. DeMille, a film director, is among the notable people associated with this place",
+    "value": "cecil b. demille",
     "review": false
    }
   ]
@@ -17403,7 +17655,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 1,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -17415,6 +17667,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 39% Democratic and 58% Republican",
     "value": "39-58",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Is the birthplace of Reuben Atwater Chapman, chief justice of the Massachusetts Supreme Court",
+    "value": "reuben atwater chapman",
     "review": false
    },
    {
@@ -18199,7 +18457,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 1,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -18211,6 +18469,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 38% Democratic and 61% Republican",
     "value": "38-61",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Is the birthplace of George Ashmun, a U.S. congressman from Massachusetts",
+    "value": "george ashmun",
     "review": false
    },
    {
@@ -19431,7 +19695,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 0,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -19443,6 +19707,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 64% Democratic and 32% Republican",
     "value": "64-32",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Is the birthplace of Charles Dudley Warner, an author and editor of the Hartford Courant",
+    "value": "charles dudley warner",
     "review": false
    },
    {
@@ -19543,7 +19813,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 0,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -19555,6 +19825,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 79% Democratic and 18% Republican",
     "value": "79-18",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Is the birthplace of John W. Hulbert, a lawyer and congressman",
+    "value": "john w. hulbert",
     "review": false
    },
    {
