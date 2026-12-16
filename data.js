@@ -3235,7 +3235,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 5,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -3247,6 +3247,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 45% Democratic and 53% Republican",
     "value": "45-53",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Scott Grimes, an actor, is among the notable people associated with this place",
+    "value": "scott grimes",
     "review": false
    },
    {
@@ -3409,7 +3415,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 5,
   "gov": "Representative town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -3421,6 +3427,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 60% Democratic and 38% Republican",
     "value": "60-38",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Dicky Barrett, the lead singer of The Mighty Mighty Bosstones, is among the notable people associated with this place",
+    "value": "dicky barrett",
     "review": false
    },
    {
@@ -3627,7 +3639,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 5,
   "gov": "Representative town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -3639,6 +3651,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 55% Democratic and 43% Republican",
     "value": "55-43",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Norm Abram, a carpenter and co-host of This Old House, is among the notable people associated with this place",
+    "value": "norm abram",
     "review": false
    },
    {
@@ -4061,7 +4079,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 5,
   "gov": "Mayor-Council",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -4073,6 +4091,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this city voted roughly 44% Democratic and 54% Republican",
     "value": "44-54",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Creighton Abrams, a Vietnam War commander, is among the notable people associated with this place",
+    "value": "creighton abrams",
     "review": false
    },
    {
@@ -5693,7 +5717,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 5,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -5705,6 +5729,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 52% Democratic and 47% Republican",
     "value": "52-47",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Peter Gammons, a sportswriter, is among the notable people associated with this place",
+    "value": "peter gammons",
     "review": false
    },
    {
@@ -5749,7 +5779,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 5,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -5761,6 +5791,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 69% Democratic and 29% Republican",
     "value": "69-29",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Elbridge Gerry, the fifth Vice President of the United States, is among the notable people associated with this place",
+    "value": "elbridge gerry",
     "review": false
    },
    {
@@ -6041,7 +6077,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Manager-Council",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -6053,6 +6089,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this city voted roughly 56% Democratic and 43% Republican",
     "value": "56-43",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Mark Bavaro, a former National Football League player, is among the notable people associated with this place",
+    "value": "mark bavaro",
     "review": false
    },
    {
@@ -6643,7 +6685,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -6655,6 +6697,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 47% Democratic and 51% Republican",
     "value": "47-51",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Pamela Bustin, a 1996 Olympic field hockey player, is among the notable people associated with this place",
+    "value": "pamela bustin",
     "review": false
    },
    {
@@ -7227,7 +7275,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -7239,6 +7287,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town was essentially tied — roughly 49% Democratic and 49% Republican",
     "value": "49-49",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Geoff Bodine, a NASCAR driver, is among the notable people associated with this place",
+    "value": "geoff bodine",
     "review": false
    },
    {
@@ -7973,7 +8027,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -7985,6 +8039,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 56% Democratic and 42% Republican",
     "value": "56-42",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Clarence Brown, a film director, is among the notable people associated with this place",
+    "value": "clarence brown",
     "review": false
    },
    {
@@ -8141,7 +8201,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -8153,6 +8213,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town was essentially tied — roughly 48% Democratic and 50% Republican",
     "value": "48-50",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Sean Conover, a former defensive end for the St. Louis Rams, is among the notable people associated with this place",
+    "value": "sean conover",
     "review": false
    },
    {
@@ -8197,7 +8263,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Representative town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -8209,6 +8275,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 69% Democratic and 30% Republican",
     "value": "69-30",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Harold Alfond, the founder of Dexter Shoe, is among the notable people associated with this place",
+    "value": "harold alfond",
     "review": false
    },
    {
@@ -8421,7 +8493,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -8433,6 +8505,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 57% Democratic and 41% Republican",
     "value": "57-41",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Higgins Clark, an author, is among the notable people associated with this place",
+    "value": "higgins clark",
     "review": false
    },
    {
@@ -8477,7 +8555,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -8489,6 +8567,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 51% Democratic and 47% Republican",
     "value": "51-47",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Bill Guerin, a former hockey player and general manager, is among the notable people associated with this place",
+    "value": "bill guerin",
     "review": false
    },
    {
@@ -8807,7 +8891,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -8819,6 +8903,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town was essentially tied — roughly 48% Democratic and 50% Republican",
     "value": "48-50",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Ron Darling, a Major League Baseball player, is among the notable people associated with this place",
+    "value": "ron darling",
     "review": false
    },
    {
@@ -8987,7 +9077,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -8999,6 +9089,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 61% Democratic and 38% Republican",
     "value": "61-38",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Ruby Braff, a jazz trumpeter, is among the notable people associated with this place",
+    "value": "ruby braff",
     "review": false
    },
    {
@@ -9571,7 +9667,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -9583,6 +9679,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 51% Democratic and 47% Republican",
     "value": "51-47",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Scott Brown, a former U.S. Senator from Massachusetts, is among the notable people associated with this place",
+    "value": "scott brown",
     "review": false
    },
    {
@@ -9863,7 +9965,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -9875,6 +9977,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 53% Democratic and 44% Republican",
     "value": "53-44",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "George S. Boutwell, a former Governor of Massachusetts, is among the notable people associated with this place",
+    "value": "george s. boutwell",
     "review": false
    },
    {
@@ -10131,7 +10239,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Representative town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -10143,6 +10251,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 55% Democratic and 43% Republican",
     "value": "55-43",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Andrew Card, a former White House Chief of Staff, is among the notable people associated with this place",
+    "value": "andrew card",
     "review": false
    },
    {
@@ -10709,7 +10823,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -10721,6 +10835,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 67% Democratic and 31% Republican",
     "value": "67-31",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Steve Carell, an actor, is among the notable people associated with this place",
+    "value": "steve carell",
     "review": false
    },
    {
@@ -10883,7 +11003,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -10895,6 +11015,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 50% Democratic and 47% Republican",
     "value": "50-47",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Jeff Kinney, an author, is among the notable people associated with this place",
+    "value": "jeff kinney",
     "review": false
    },
    {
@@ -11001,7 +11127,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -11013,6 +11139,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 45% Democratic and 54% Republican",
     "value": "45-54",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Coco Crisp, a Boston Red Sox outfielder, is among the notable people associated with this place",
+    "value": "coco crisp",
     "review": false
    },
    {
@@ -11579,7 +11711,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -11591,6 +11723,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 62% Democratic and 35% Republican",
     "value": "62-35",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Bill Aucoin, the band manager of Kiss, is among the notable people associated with this place",
+    "value": "bill aucoin",
     "review": false
    },
    {
@@ -12555,7 +12693,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -12567,6 +12705,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 67% Democratic and 31% Republican",
     "value": "67-31",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "George S. Patton, a U.S. Army general, is among the notable people associated with this place",
+    "value": "george s. patton",
     "review": false
    },
    {
@@ -12667,7 +12811,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -12679,6 +12823,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 56% Democratic and 42% Republican",
     "value": "56-42",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Benton MacKaye, who proposed the Appalachian Trail, is among the notable people associated with this place",
+    "value": "benton mackaye",
     "review": false
    },
    {
@@ -12785,7 +12935,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -12797,6 +12947,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 79% Democratic and 18% Republican",
     "value": "79-18",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Karen Allen, an actress known for Raiders of the Lost Ark, is among the notable people associated with this place",
+    "value": "karen allen",
     "review": false
    },
    {
@@ -12879,7 +13035,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -12891,6 +13047,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 73% Democratic and 26% Republican",
     "value": "73-26",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Paula Cole, a Grammy Award-winning singer, is among the notable people associated with this place",
+    "value": "paula cole",
     "review": false
    },
    {
@@ -13265,7 +13427,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -13277,6 +13439,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 59% Democratic and 40% Republican",
     "value": "59-40",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Donna Murphy, a stage and film actress, is among the notable people associated with this place",
+    "value": "donna murphy",
     "review": false
    },
    {
@@ -13383,7 +13551,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -13395,6 +13563,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 65% Democratic and 33% Republican",
     "value": "65-33",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Dan Duquette, a former Boston Red Sox general manager, is among the notable people associated with this place",
+    "value": "dan duquette",
     "review": false
    },
    {
@@ -14253,7 +14427,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -14265,6 +14439,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 71% Democratic and 26% Republican",
     "value": "71-26",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Nat Faxon, a comedian and Oscar winner, is among the notable people associated with this place",
+    "value": "nat faxon",
     "review": false
    },
    {
@@ -14359,7 +14539,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -14371,6 +14551,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 73% Democratic and 26% Republican",
     "value": "73-26",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Stephen L. Carter, a Yale Law professor and writer, is among the notable people associated with this place",
+    "value": "stephen l. carter",
     "review": false
    },
    {
@@ -14459,7 +14645,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -14471,6 +14657,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 78% Democratic and 20% Republican",
     "value": "78-20",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "John Berman, a journalist and CNN anchor, is among the notable people associated with this place",
+    "value": "john berman",
     "review": false
    },
    {
@@ -14745,7 +14937,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 2,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -14757,6 +14949,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 67% Democratic and 31% Republican",
     "value": "67-31",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Paul Harding, the Pulitzer Prize-winning author of Tinkers, is among the notable people associated with this place",
+    "value": "paul harding",
     "review": false
    },
    {
@@ -14963,7 +15161,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 2,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -14975,6 +15173,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 77% Democratic and 21% Republican",
     "value": "77-21",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Katharine Cornell, an actress, is among the notable people associated with this place",
+    "value": "katharine cornell",
     "review": false
    },
    {
@@ -15567,7 +15771,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 2,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -15579,6 +15783,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 76% Democratic and 21% Republican",
     "value": "76-21",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Samuel Bellamy, a pirate, is among the notable people associated with this place",
+    "value": "samuel bellamy",
     "review": false
    },
    {
@@ -15623,7 +15833,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 2,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -15635,6 +15845,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 81% Democratic and 17% Republican",
     "value": "81-17",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "John Belushi, a comedian and actor, is among the notable people associated with this place",
+    "value": "john belushi",
     "review": false
    },
    {
@@ -16617,7 +16833,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 1,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -16629,6 +16845,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 79% Democratic and 20% Republican",
     "value": "79-20",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Edward Hopper, an artist, is among the notable people associated with this place",
+    "value": "edward hopper",
     "review": false
    },
    {
@@ -16673,7 +16895,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 1,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -16685,6 +16907,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 41% Democratic and 57% Republican",
     "value": "41-57",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Connie Mack, a baseball player, manager, and long-time owner, is among the notable people associated with this place",
+    "value": "connie mack",
     "review": false
    },
    {
@@ -17301,7 +17529,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 1,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -17313,6 +17541,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 73% Democratic and 24% Republican",
     "value": "73-24",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Jack Chesbro, a Hall of Fame pitcher, is among the notable people associated with this place",
+    "value": "jack chesbro",
     "review": false
    },
    {
@@ -17941,7 +18175,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 1,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -17953,6 +18187,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 69% Democratic and 29% Republican",
     "value": "69-29",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Bryan Callen, a stand-up comedian and actor, is among the notable people associated with this place",
+    "value": "bryan callen",
     "review": false
    },
    {
@@ -18109,7 +18349,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 1,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -18121,6 +18361,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 77% Democratic and 21% Republican",
     "value": "77-21",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Deval Patrick, a former governor of Massachusetts, is among the notable people associated with this place",
+    "value": "deval patrick",
     "review": false
    },
    {
@@ -18905,7 +19151,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 0,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -18917,6 +19163,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 56% Democratic and 42% Republican",
     "value": "56-42",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Simon Winchester, a British author and journalist, is among the notable people associated with this place",
+    "value": "simon winchester",
     "review": false
    },
    {
@@ -19185,7 +19437,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 0,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -19197,6 +19449,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 69% Democratic and 27% Republican",
     "value": "69-27",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "William Cullen Bryant, a poet, is among the notable people associated with this place",
+    "value": "william cullen bryant",
     "review": false
    },
    {
@@ -19757,7 +20015,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 0,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -19769,6 +20027,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 61% Democratic and 36% Republican",
     "value": "61-36",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "James Taylor, a singer-songwriter, is among the notable people associated with this place",
+    "value": "james taylor",
     "review": false
    },
    {
@@ -19987,7 +20251,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 0,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -19999,6 +20263,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 71% Democratic and 26% Republican",
     "value": "71-26",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Grover Cleveland, a U.S. President, is among the notable people associated with this place",
+    "value": "grover cleveland",
     "review": false
    },
    {
@@ -20099,7 +20369,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 0,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -20111,6 +20381,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 59% Democratic and 40% Republican",
     "value": "59-40",
+    "review": false
+   },
+   {
+    "type": "notable",
+    "text": "Elijah Churchill, a Revolutionary War hero, is among the notable people associated with this place",
+    "value": "elijah churchill",
     "review": false
    },
    {

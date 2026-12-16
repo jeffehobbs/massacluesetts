@@ -331,6 +331,63 @@ const NOTABLES = {
   Provincetown: [{ text: "Barry Clifford, who discovered the Whydah shipwreck, is among the notable people associated with this place.", value: "Barry Clifford" }],
 };
 
+// Rev 11: bare-list notable-people associations. These towns' Notable-people
+// sections list famous figures with NO origin verb, so we never claim a
+// birthplace — only that the person is "among the notable people associated
+// with this place" (honest, text-supported). Merged into NOTABLES below so
+// the existing push loop picks them up unchanged. One per town.
+const NOTABLES_BARE = {
+  Dracut: [{ text: "Scott Grimes, an actor, is among the notable people associated with this place.", value: "Scott Grimes" }],
+  Norwood: [{ text: "Dicky Barrett, the lead singer of The Mighty Mighty Bosstones, is among the notable people associated with this place.", value: "Dicky Barrett" }],
+  Milford: [{ text: "Norm Abram, a carpenter and co-host of This Old House, is among the notable people associated with this place.", value: "Norm Abram" }],
+  Agawam: [{ text: "Creighton Abrams, a Vietnam War commander, is among the notable people associated with this place.", value: "Creighton Abrams" }],
+  Bourne: [{ text: "Peter Gammons, a sportswriter, is among the notable people associated with this place.", value: "Peter Gammons" }],
+  Marblehead: [{ text: "Elbridge Gerry, the fifth Vice President of the United States, is among the notable people associated with this place.", value: "Elbridge Gerry" }],
+  Winthrop: [{ text: "Mark Bavaro, a former National Football League player, is among the notable people associated with this place.", value: "Mark Bavaro" }],
+  Somerset: [{ text: "Pamela Bustin, a 1996 Olympic field hockey player, is among the notable people associated with this place.", value: "Pamela Bustin" }],
+  Bellingham: [{ text: "Geoff Bodine, a NASCAR driver, is among the notable people associated with this place.", value: "Geoff Bodine" }],
+  Clinton: [{ text: "Clarence Brown, a film director, is among the notable people associated with this place.", value: "Clarence Brown" }],
+  Whitman: [{ text: "Sean Conover, a former defensive end for the St. Louis Rams, is among the notable people associated with this place.", value: "Sean Conover" }],
+  Swampscott: [{ text: "Harold Alfond, the founder of Dexter Shoe, is among the notable people associated with this place.", value: "Harold Alfond" }],
+  Dennis: [{ text: "Higgins Clark, an author, is among the notable people associated with this place.", value: "Higgins Clark" }],
+  Wilbraham: [{ text: "Bill Guerin, a former hockey player and general manager, is among the notable people associated with this place.", value: "Bill Guerin" }],
+  Millbury: [{ text: "Ron Darling, a Major League Baseball player, is among the notable people associated with this place.", value: "Ron Darling" }],
+  Harwich: [{ text: "Ruby Braff, a jazz trumpeter, is among the notable people associated with this place.", value: "Ruby Braff" }],
+  Wrentham: [{ text: "Scott Brown, a former U.S. Senator from Massachusetts, is among the notable people associated with this place.", value: "Scott Brown" }],
+  Lunenburg: [{ text: "George S. Boutwell, a former Governor of Massachusetts, is among the notable people associated with this place.", value: "George S. Boutwell" }],
+  Holbrook: [{ text: "Andrew Card, a former White House Chief of Staff, is among the notable people associated with this place.", value: "Andrew Card" }],
+  Littleton: [{ text: "Steve Carell, an actor, is among the notable people associated with this place.", value: "Steve Carell" }],
+  Plainville: [{ text: "Jeff Kinney, an author, is among the notable people associated with this place.", value: "Jeff Kinney" }],
+  Middleton: [{ text: "Coco Crisp, a Boston Red Sox outfielder, is among the notable people associated with this place.", value: "Coco Crisp" }],
+  Ayer: [{ text: "Bill Aucoin, the band manager of Kiss, is among the notable people associated with this place.", value: "Bill Aucoin" }],
+  Hamilton: [{ text: "George S. Patton, a U.S. Army general, is among the notable people associated with this place.", value: "George S. Patton" }],
+  Shirley: [{ text: "Benton MacKaye, who proposed the Appalachian Trail, is among the notable people associated with this place.", value: "Benton MacKaye" }],
+  "Great Barrington": [{ text: "Karen Allen, an actress known for Raiders of the Lost Ark, is among the notable people associated with this place.", value: "Karen Allen" }],
+  Rockport: [{ text: "Paula Cole, a Grammy Award-winning singer, is among the notable people associated with this place.", value: "Paula Cole" }],
+  Topsfield: [{ text: "Donna Murphy, a stage and film actress, is among the notable people associated with this place.", value: "Donna Murphy" }],
+  Dalton: [{ text: "Dan Duquette, a former Boston Red Sox general manager, is among the notable people associated with this place.", value: "Dan Duquette" }],
+  "Manchester-by-the-Sea": [{ text: "Nat Faxon, a comedian and Oscar winner, is among the notable people associated with this place.", value: "Nat Faxon" }],
+  "Oak Bluffs": [{ text: "Stephen L. Carter, a Yale Law professor and writer, is among the notable people associated with this place.", value: "Stephen L. Carter" }],
+  Carlisle: [{ text: "John Berman, a journalist and CNN anchor, is among the notable people associated with this place.", value: "John Berman" }],
+  Wenham: [{ text: "Paul Harding, the Pulitzer Prize-winning author of Tinkers, is among the notable people associated with this place.", value: "Paul Harding" }],
+  Tisbury: [{ text: "Katharine Cornell, an actress, is among the notable people associated with this place.", value: "Katharine Cornell" }],
+  Wellfleet: [{ text: "Samuel Bellamy, a pirate, is among the notable people associated with this place.", value: "Samuel Bellamy" }],
+  "West Tisbury": [{ text: "John Belushi, a comedian and actor, is among the notable people associated with this place.", value: "John Belushi" }],
+  Truro: [{ text: "Edward Hopper, an artist, is among the notable people associated with this place.", value: "Edward Hopper" }],
+  "East Brookfield": [{ text: "Connie Mack, a baseball player, manager, and long-time owner, is among the notable people associated with this place.", value: "Connie Mack" }],
+  Conway: [{ text: "Jack Chesbro, a Hall of Fame pitcher, is among the notable people associated with this place.", value: "Jack Chesbro" }],
+  Gill: [{ text: "Bryan Callen, a stand-up comedian and actor, is among the notable people associated with this place.", value: "Bryan Callen" }],
+  Richmond: [{ text: "Deval Patrick, a former governor of Massachusetts, is among the notable people associated with this place.", value: "Deval Patrick" }],
+  Sandisfield: [{ text: "Simon Winchester, a British author and journalist, is among the notable people associated with this place.", value: "Simon Winchester" }],
+  Cummington: [{ text: "William Cullen Bryant, a poet, is among the notable people associated with this place.", value: "William Cullen Bryant" }],
+  Washington: [{ text: "James Taylor, a singer-songwriter, is among the notable people associated with this place.", value: "James Taylor" }],
+  Tyringham: [{ text: "Grover Cleveland, a U.S. President, is among the notable people associated with this place.", value: "Grover Cleveland" }],
+  Middlefield: [{ text: "Elijah Churchill, a Revolutionary War hero, is among the notable people associated with this place.", value: "Elijah Churchill" }],
+};
+for (const [k, v] of Object.entries(NOTABLES_BARE)) {
+  (NOTABLES[k] = NOTABLES[k] || []).push(...v);
+}
+
 // Rev 2 (playtest): the `official` (city/town) and `gov` clue types were
 // removed — both read as arbitrary trivia. Every town lost exactly those
 // two clues, so the floor drops 6 → 4: the three remaining guaranteed list
@@ -747,7 +804,7 @@ report.push(`Age clue (rev 8): ${included.filter((t) => t.clues.some((c) => c.ty
 report.push(`Income clue (rev 8): ${included.filter((t) => t.clues.some((c) => c.type === "income")).length} / ${included.length} towns`);
 report.push(`Landmark clue (rev 8): ${included.filter((t) => t.clues.some((c) => c.type === "landmark")).length} / ${included.length} towns`);
 const notableTowns = included.filter((t) => t.clues.some((c) => c.type === "notable"));
-report.push(`Notable-people clues (rev 10): ${notableTowns.length} / ${included.length} towns`);
+report.push(`Notable-people clues (rev 10–11): ${notableTowns.length} / ${included.length} towns`);
 report.push("  " + notableTowns.map((t) => t.name).join(", "));
 
 report.push("\nSample towns:");

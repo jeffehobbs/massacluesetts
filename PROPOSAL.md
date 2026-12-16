@@ -137,6 +137,25 @@ and cut-off names were skipped; one entry (Mary Lavin) conflicted with
 outside memory and was dropped. Weak towns drop 210 → 170, and `notable`
 is front-loadable, so slot-3 gems rise 132 → 172.
 
+**Revision 11 (Dec 2026, playtest feedback):** Rev 10 left 170 towns still
+riding the ladder, but their articles' Notable sections list famous people
+too — just with no origin verb, so no birthplace can be honestly claimed.
+Rev 11 mines those bare lists: 46 more towns gain an association-tier
+`notable` clue, phrased as association and never birth ("Grover Cleveland,
+a U.S. President, is among the notable people associated with this place."
+for Tyringham; "Paul Harding, the Pulitzer Prize-winning author of Tinkers"
+for Wenham). A fame bar kept the entries honest: a named pro team or league,
+Olympic, Nobel, Hall of Fame, vice president / senator / governor, Medal of
+Honor, Pulitzer, a major award, or a renowned actor / author / musician /
+director — the descriptor must show the fame, verbatim from the text. Skipped
+by hand: negative figures (one article's only "notable" was a convicted
+murderer), fictional characters, truncated or obscure descriptors, and tenuous
+connections. One care point: the clue text must not contain the town's own
+name even incidentally (Harwich's Ruby Braff entry drops any resident
+framing). Weak towns drop 170 → 124; slot-3 front-loaded gems rise 172 → 218.
+The remaining 124 ladder-riders have thin or obscure Notable material, so
+this is the point of diminishing returns for the type.
+
 ---
 
 ## 1. Concept
@@ -221,7 +240,7 @@ own article — richer, but variable).
 | 21 | `age` — median resident age | article (Demographics) | 87% | "The median resident is about 32 years old." (Springfield) |
 | 22 | `income` — median household income | article (Demographics) | 74% | "Median household income is about $83,000." (Brookline) |
 | 23 | `landmark` — NRHP landmark | curated | 7% | "Whistler House is listed on the National Register of Historic Places." (Lowell) |
-| 24 | `notable` — notable person | curated | 11% (40 towns) | "Josh D'Amaro, the CEO of The Walt Disney Company, is from here." (Medfield) |
+| 24 | `notable` — notable person | curated | 24% (86 towns) | "Josh D'Amaro, the CEO of The Walt Disney Company, is from here." (Medfield) |
 
 † The first crawl found 0 nickname/motto rows — an extractor bug: these live
 in `<td>` full-data rows (Lenox's motto is exactly one), not the `<th>` label
@@ -266,17 +285,18 @@ hand-verified and unflagged.
   usually true of exactly one town. Guessing on clue 1 is a 1-in-3 coin
   flip with extra steps; waiting for clue 8 is nearly knowing the answer.
   That gradient is exactly what makes the 5→1 scoring honest.
-- **Honest caveat: most rounds still ride the universal ladder.** Only 181
-  of 351 towns (52%) carry at least one *distinguishing* clue (county seat,
+- **Honest caveat: most rounds still ride the universal ladder.** Only 227
+  of 351 towns (65%) carry at least one *distinguishing* clue (county seat,
   namesake, demonym, nickname, motto, "home to", birthplace, plus the rev-3
   firsts / college / pop-culture / etymology facts, the rev-8 curated NRHP
-  landmark, and the rev-10 curated notable people). The other 170 rounds
+  landmark, and the rev-10/11 curated notable people). The other 124 rounds
   resolve on county → politics → years → population → age → income →
   elevation — still diagnostic, just less flavorful. The curator flags those
   towns `weak` and the round sampler caps weak rounds at ≤4 per game. (Rev
   6's name filter cost ~26 towns their sole distinguishing clue; rev 8's
   curated landmarks gave 12 of them back, rev 9's censored rewrites gave 6
-  more, and rev 10's notable-people clues gave 40 more.)
+  more, rev 10's notable-people clues gave 40 more, and rev 11's bare-list
+  associations gave 46 more.)
 - **Massachusetts flavor is the hook.** 260 of 351 municipalities (74%) run
   **open town meetings** — residents vote on budgets in person, one day a
   year; add the 32 representative-town-meeting towns and every municipality
@@ -403,7 +423,7 @@ MIT Election Lab's 2024 precinct returns (a pinned Harvard Dataverse file)
 into `politics-data.js`, which the curator folds into `data.js` at build
 time — the browser never sees the 18MB raw file. Age and income come from
 the curator itself (regexes over each article's Demographics prose), and the
-23 NRHP landmarks and the 40-town notable-people map are hand-curated
+23 NRHP landmarks and the 86-town notable-people map are hand-curated
 inside the curator — no new build step for either.
 
 **Curation workflow** (mirrors Personal Life's `curate.mjs`):
