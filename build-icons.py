@@ -1,106 +1,82 @@
 #!/usr/bin/env python3
-"""Build PWA icons + og image for Massacluesetts (PIL only, no deps).
+"""Derive the Massacluesetts icons + social image from the committed source art.
 
-Design: deep-pine square (#123B27) with a white map pin whose head carries
-a "?" knockout in the background color. Maskable variant keeps the pin
-inside the central 80% safe zone.
+Sources (img/src/, committed so the build is reproducible):
+  ogimage.png — landscape logo card (navy bg, wordmark + MA-map scenery)
+  icon.png    — square app icon (red map pin over the MA silhouette)
+
+Outputs (img/): og-image.jpg (1200x630), icon-512.png, icon-512-maskable.png,
+icon-192.png, apple-touch-icon.png (180), favicon.png (64).
+PIL only — no other dependencies. Run: python3 build-icons.py
 """
 
 import os
-from PIL import Image, ImageDraw, ImageFont
 
-BG = (18, 59, 39)  # #123B27
-FG = (255, 255, 255)
-OUT = os.path.join(os.path.dirname(__file__), "img")
-os.makedirs(OUT, exist_ok=True)
+from PIL import Image
 
-FONT_CANDIDATES = [
-    "/System/Library/Fonts/Supplemental/Arial Bold.ttf",
-    "/System/Library/Fonts/Supplemental/Arial.ttf",
-    "/System/Library/Fonts/Helvetica.ttc",
-    "/System/Library/Fonts/SFNS.ttf",
-]
+HERE = os.path.dirname(os.path.abspath(__file__))
+SRC = os.path.join(HERE, "img", "src")
+OUT = os.path.join(HERE, "img")
 
-
-def find_font(size):
-    for p in FONT_CANDIDATES:
-        try:
-            return ImageFont.truetype(p, size)
-        except OSError:
-            continue
-    try:
-        return ImageFont.load_default(size=size)
-    except TypeError:
-        return ImageFont.load_default()
+# Fraction of the canvas the art fills on the maskable icon. Maskable icons
+# get cropped to circles/teardrops/squares by launchers, and only the middle
+# 80% is guaranteed on-screen — 0.78 keeps every element inside that safe zone
+# on a background-matched canvas so the padding is invisible.
+MASKABLE_SCALE = 0.78
 
 
-def draw_pin(d, s, qfont):
-    """Map pin on a 512-unit grid scaled by s; '?' knockout via qfont (scaled)."""
-    hx, hy, hr = 256 * s, 200 * s, 118 * s
-    d.ellipse([hx - hr, hy - hr, hx + hr, hy + hr], fill=FG)
-    d.polygon([(161 * s, 270 * s), (351 * s, 270 * s), (256 * s, 440 * s)], fill=FG)
-    d.text((hx, hy + 8 * s), "?", font=qfont, fill=BG, anchor="mm")
+def corner_bg(im):
+    """Mean of the four corner pixels — the art's flat background color."""
+    w, h = im.size
+    pts = [(2, 2), (w - 3, 2), (2, h - 3), (w - 3, h - 3)]
+    px = [im.getpixel(p)[:3] for p in pts]
+    n = len(px)
+    return tuple(round(sum(c[i] for c in px) / n) for i in range(3))
 
 
-def make_icon(size, maskable=False):
-    img = Image.new("RGB", (size, size), BG)
-    d = ImageDraw.Draw(img)
-    if maskable:
-        # Pin scaled to ~78% and centered so it survives any mask crop.
-        s = (size * 0.78) / 512
-        off = (size - 512 * s) / 2
-        qfont = find_font(max(8, int(170 * s)))
-        # draw on a temp layer offset by `off`
-        layer = Image.new("RGB", (size, size), BG)
-        ld = ImageDraw.Draw(layer)
-        draw_pin(ld, s, qfont)
-        img = layer
-    else:
-        s = size / 512
-        qfont = find_font(max(8, int(170 * s)))
-        draw_pin(d, s, qfont)
-    return img
+def cover_resize(im, tw, th):
+    """Scale to cover tw x th, then center-crop — never distorts."""
+    s = max(tw / im.width, th / im.height)
+    nw, nh = round(im.width * s), round(im.height * s)
+    im = im.resize((nw, nh), Image.LANCZOS)
+    left, top = (nw - tw) // 2, (nh - th) // 2
+    return im.crop((left, top, left + tw, top + th))
 
 
-# Core 512 render, resized down for the smaller sizes (LANCZOS).
-icon512 = make_icon(512)
-icon512.save(os.path.join(OUT, "icon-512.png"))
-make_icon(512, maskable=True).save(os.path.join(OUT, "icon-512-maskable.png"))
-icon512.resize((192, 192), Image.LANCZOS).save(os.path.join(OUT, "icon-192.png"))
-icon512.resize((180, 180), Image.LANCZOS).save(
-    os.path.join(OUT, "apple-touch-icon.png")
+og_src = Image.open(os.path.join(SRC, "ogimage.png")).convert("RGB")
+icon_src = Image.open(os.path.join(SRC, "icon.png")).convert("RGB")
+
+# Social image: 1200x630 JPG — the size every crawler renders, and the format
+# all of them decode (PNG would be heavier with no quality win on flat art).
+cover_resize(og_src, 1200, 630).save(
+    os.path.join(OUT, "og-image.jpg"), quality=88, optimize=True, progressive=True
 )
-icon512.resize((64, 64), Image.LANCZOS).save(os.path.join(OUT, "favicon.png"))
 
-# OG image: 1200x630, bg color, pin left-of-center, title + tagline.
-og = Image.new("RGB", (1200, 630), BG)
-ogd = ImageDraw.Draw(og)
-pin = icon512.resize((360, 360), Image.LANCZOS)
-og.paste(pin, (150, 135))
-TX = 560
-MAXW = 1200 - TX - 40
+# Core 512 render; every smaller size is a LANCZOS downscale of it.
+icon512 = cover_resize(icon_src, 512, 512)
+icon512.save(os.path.join(OUT, "icon-512.png"), optimize=True)
 
+# Maskable: art shrunk to 78% and centered on a canvas of the icon's own navy,
+# so any launcher mask shape lands on background, never on the artwork.
+navy = corner_bg(icon_src)
+canvas = Image.new("RGB", (512, 512), navy)
+side = round(512 * MASKABLE_SCALE)
+art = cover_resize(icon_src, side, side)
+canvas.paste(art, ((512 - side) // 2, (512 - side) // 2))
+canvas.save(os.path.join(OUT, "icon-512-maskable.png"), optimize=True)
 
-def fit_font(text, start):
-    """Shrink the font until `text` fits the remaining width."""
-    size = start
-    f = find_font(size)
-    while size > 18 and ogd.textlength(text, font=f) > MAXW:
-        size -= 4
-        f = find_font(size)
-    return f
+icon512.resize((192, 192), Image.LANCZOS).save(
+    os.path.join(OUT, "icon-192.png"), optimize=True
+)
+icon512.resize((180, 180), Image.LANCZOS).save(
+    os.path.join(OUT, "apple-touch-icon.png"), optimize=True
+)
+icon512.resize((64, 64), Image.LANCZOS).save(
+    os.path.join(OUT, "favicon.png"), optimize=True
+)
 
-
-title = "Massacluesetts"
-tag1 = "Which Massachusetts town is it?"
-tag2 = "Three towns. One at a time."
-try:
-    ogd.text((TX, 250), title, font=fit_font(title, 96), fill=FG, anchor="lm")
-    gf = fit_font(tag1, 44)
-    ogd.text((TX + 2, 350), tag1, font=gf, fill=(214, 228, 219), anchor="lm")
-    ogd.text((TX + 2, 415), tag2, font=gf, fill=(214, 228, 219), anchor="lm")
-except OSError:
-    pass  # no usable font — ship the pin-only card
-og.convert("RGB").save(os.path.join(OUT, "og-image.jpg"), quality=88)
-
-print("wrote:", sorted(os.listdir(OUT)))
+print("sampled navy: #%02X%02X%02X" % navy)
+for name in sorted(os.listdir(OUT)):
+    path = os.path.join(OUT, name)
+    if os.path.isfile(path):
+        print(f"  {name:28s} {os.path.getsize(path) / 1024:7.1f} KB")

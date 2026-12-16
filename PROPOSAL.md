@@ -189,6 +189,18 @@ early clues are now the *strongest* ones — early guesses are informed calls
 rather than gambles. If that inverts the risk/reward gradient too much, the
 scoring can be re-shaped in a later revision.
 
+**Revision 14 (Dec 2026):** Brand art swap. The placeholder icon generator —
+a drawn pine-green pin — is replaced by two committed source artworks in
+`img/src/` (a landscape logo card, a square map-pin icon), and
+`build-icons.py` now derives every asset from them: `og-image.jpg`
+(1200×630, the crawler canonical, 116 KB), the 512/192 icons, a 180
+apple-touch-icon, a 64 favicon, and a maskable 512 that scales the art to
+78% on a canvas of the icon's own sampled navy (`#011643`) so launcher masks
+never clip the artwork. Filenames and the precache list are unchanged, so the
+swap is pure content; `theme-color` and the manifest colors move from pine
+green to that navy. The in-page UI keeps its pine-green accent for now —
+aligning it with the navy branding is an open question.
+
 ---
 
 ## 1. Concept
