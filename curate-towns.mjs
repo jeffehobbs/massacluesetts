@@ -215,6 +215,52 @@ const LANDMARKS = {
   "Phillipston,_Massachusetts": "Searles Hill Cemetery",
 };
 
+// Rev 9: hand-written rewrites for clues the rev-6 name filter dropped
+// because the town's own name appeared incidentally (place-origin namesakes,
+// a landmark named inside its own descriptor, etc.). Keyed by town name ->
+// clue type; applied before the filter, so the rewritten text is re-checked
+// like any other clue (a buggy rewrite gets dropped and logged, never
+// leaked). Clues where the name IS the fact — demonyms, nicknames,
+// person-origin namesakes, mottos, name-equals-county county clues — stay
+// suppressed: the rewrite would either leak or be vague. Values are
+// preserved from the original clue; review is cleared because the rewrite
+// is the human pass.
+const CENSORS = {
+  Boston: {
+    namedFor: "Takes its name from a town in Lincolnshire, England",
+    firsts: "Home to the oldest public school in America",
+  },
+  Worcester: { namedFor: "Takes its name from a cathedral city on the River Severn" },
+  Springfield: {
+    namedFor: "Takes its name from a town in Essex, England",
+    firsts: "Is the site of a famous historic U.S. Army armory",
+  },
+  Cambridge: { namedFor: "Takes its name from an English university city on the River Cam" },
+  Haverhill: { namedFor: "Takes its name from a town in Suffolk, England" },
+  Waltham: { namedFor: "Takes its name from an abbey town in Essex, England" },
+  Plymouth: { namedFor: "Takes its name from the English port where the Mayflower sailed from" },
+  Lynn: { namedFor: "Takes its name from a port town in Norfolk, England" },
+  Taunton: { namedFor: "Takes its name from a town in Somerset, England" },
+  Attleboro: { namedFor: "Takes its name from a town in Norfolk, England" },
+  Billerica: { namedFor: "Takes its name from a town in Essex, England" },
+  Woburn: { namedFor: "Takes its name from a town in Bedfordshire, England" },
+  Needham: { namedFor: "Takes its name from a village in Suffolk, England" },
+  Chelmsford: { namedFor: "Takes its name from the county town of Essex, England" },
+  Gloucester: { namedFor: "Takes its name from a cathedral city famous for its historic docks" },
+  Dedham: { namedFor: "Takes its name from a village in Essex, England" },
+  Yarmouth: { namedFor: "Takes its name from a seaside town in Norfolk, England" },
+  Pembroke: { namedFor: "Takes its name from a Welsh town famous for its castle" },
+  Groton: { namedFor: "Takes its name from a village in Suffolk, England" },
+  Chatham: { namedFor: "Takes its name from a historic dockyard town in Kent, England" },
+  Bedford: { namedFor: "Takes its name from a county town on the River Ouse in England" },
+  Ipswich: { namedFor: "Takes its name from a port town in Suffolk, England" },
+  Reading: { namedFor: "Takes its name from a large town in Berkshire, England" },
+  Quincy: { birthplace: "Is the birthplace of two U.S. presidents—father and son" },
+  Newton: { popCulture: "A famous fig-filled cookie is named after this city" },
+  Dover: { popCulture: "A famous cryptid is named after this town" },
+  Sturbridge: { homeOf: "Is home to a famous living history museum" },
+};
+
 // Rev 2 (playtest): the `official` (city/town) and `gov` clue types were
 // removed — both read as arbitrary trivia. Every town lost exactly those
 // two clues, so the floor drops 6 → 4: the three remaining guaranteed list
@@ -470,12 +516,18 @@ const excluded = [];
 const typeCounts = {};
 const reviewCounts = {};
 const nameDrops = [];
+let censoredApplied = 0;
 let frontLoads = 0;
 
 for (const muni of MUNIS) {
   const rec = raw.find((r) => r.page === muni.page);
   if (!rec) { excluded.push({ name: muni.name, why: "no article fetched" }); continue; }
   let clues = applyReview(buildClues(muni, rec), muni.page);
+  // Rev 9: when the town name is incidental to a clue (a place-origin
+  // namesake, a landmark named inside its own descriptor), a hand-written
+  // rewrite keeps the clue alive; the filter below re-checks it.
+  const cen = CENSORS[muni.name];
+  if (cen) for (const c of clues) if (cen[c.type]) { c.text = clean(cen[c.type]); c.review = false; censoredApplied++; }
   // Rev 6 (playtest): a clue containing the town's own name gives the
   // answer away for free — drop it. The pattern is word-initial, so it
   // also catches plurals and embedded demonyms ("Bedfordians");
@@ -605,6 +657,7 @@ const weakTowns = included.filter((t) => t.weak);
 report.push(`\nWeak towns (no distinguishing clue — settle on years/elevation): ${weakTowns.length}`);
 report.push("  " + weakTowns.map((t) => t.name).join(", "));
 report.push(`\nName-in-clue drops (rev 6): ${nameDrops.length}`);
+report.push(`Censored rewrites (rev 9): ${censoredApplied} clues applied`);
 for (const d of nameDrops) report.push("  " + d);
 report.push(`\nPolitics clue (rev 7): ${included.filter((t) => t.clues.some((c) => c.type === "politics")).length} / ${included.length} towns`);
 report.push(`Front-loaded best specific clue to slot 3 (rev 7): ${frontLoads} towns`);

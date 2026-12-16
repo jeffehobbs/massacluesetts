@@ -106,6 +106,20 @@ properties. Ladder: county → politics → best flavor → years → population
 age → income → elevation → the rest. Weak count drops 228 → 216 (12
 landmark towns gained their first distinguishing clue).
 
+**Revision 9 (Dec 2026, playtest feedback):** the rev-6 name filter dropped
+89 clues containing the town's own name. Rev 9 splits that list by hand:
+29 clues where the name was incidental get hand-written rewrites ("Takes
+its name from a town in Lincolnshire, England" for Boston; "Is the
+birthplace of two U.S. presidents—father and son" for Quincy), and 60 stay
+suppressed because the name IS the fact (demonyms, nicknames,
+person-origin namesakes, mottos, name-equals-county county clues).
+Censored rewrites keep the original clue's value and clear the review flag;
+the name filter re-checks them, so a buggy rewrite would be dropped, never
+leaked. One care point: a rewrite must not contain the town's name even
+inside a longer word ("Worcestershire" would re-trigger the filter for
+Worcester) — the Severn, Cam and Ouse formulations sidestep that. Weak
+towns drop 216 → 210; front-loaded slot-3 clues rise 125 → 132.
+
 ---
 
 ## 1. Concept
@@ -234,15 +248,16 @@ hand-verified and unflagged.
   usually true of exactly one town. Guessing on clue 1 is a 1-in-3 coin
   flip with extra steps; waiting for clue 8 is nearly knowing the answer.
   That gradient is exactly what makes the 5→1 scoring honest.
-- **Honest caveat: most rounds still ride the universal ladder.** Only 135
-  of 351 towns (38%) carry at least one *distinguishing* clue (county seat,
+- **Honest caveat: most rounds still ride the universal ladder.** Only 141
+  of 351 towns (40%) carry at least one *distinguishing* clue (county seat,
   namesake, demonym, nickname, motto, "home to", birthplace, plus the rev-3
   firsts / college / pop-culture / etymology facts and the rev-8 curated
-  NRHP landmark). The other 216 rounds resolve on county → politics → years
+  NRHP landmark). The other 210 rounds resolve on county → politics → years
   → population → age → income → elevation — still diagnostic, just less
   flavorful. The curator flags those towns `weak` and the round sampler caps
   weak rounds at ≤4 per game. (Rev 6's name filter cost ~26 towns their sole
-  distinguishing clue; rev 8's curated landmarks gave 12 of them back.)
+  distinguishing clue; rev 8's curated landmarks gave 12 of them back, and
+  rev 9's censored rewrites gave 6 more.)
 - **Massachusetts flavor is the hook.** 260 of 351 municipalities (74%) run
   **open town meetings** — residents vote on budgets in person, one day a
   year; add the 32 representative-town-meeting towns and every municipality

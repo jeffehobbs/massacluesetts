@@ -26,10 +26,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "nickname",
-    "text": "Locals know it as “Bean Town, Title Town”",
-    "value": "bean town, title town",
-    "review": true
+    "type": "firsts",
+    "text": "Home to the oldest public school in America",
+    "value": "boston latin school",
+    "review": false
    },
    {
     "type": "established",
@@ -54,6 +54,18 @@ window.TOWN_QUIZ_DATA = [
     "text": "Serves as the county seat of Suffolk County",
     "value": "suffolk",
     "review": false
+   },
+   {
+    "type": "namedFor",
+    "text": "Takes its name from a town in Lincolnshire, England",
+    "value": "boston, lincolnshire",
+    "review": false
+   },
+   {
+    "type": "nickname",
+    "text": "Locals know it as “Bean Town, Title Town”",
+    "value": "bean town, title town",
+    "review": true
    },
    {
     "type": "motto",
@@ -106,6 +118,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "namedFor",
+    "text": "Takes its name from a cathedral city on the River Severn",
+    "value": "worcester, worcestershire",
+    "review": false
+   },
+   {
     "type": "college",
     "text": "Home to Clark University",
     "value": "clark university",
@@ -138,6 +156,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "firsts",
+    "text": "Is the site of a famous historic U.S. Army armory",
+    "value": "the springfield armory because of its central location",
+    "review": false
+   },
+   {
     "type": "established",
     "text": "Established in 1636",
     "value": "1636",
@@ -165,6 +189,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "countySeat",
     "text": "Serves as the county seat of Hampden County",
     "value": "hampden",
+    "review": false
+   },
+   {
+    "type": "namedFor",
+    "text": "Takes its name from a town in Essex, England",
+    "value": "springfield, essex",
     "review": false
    }
   ]
@@ -227,6 +257,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "demonym",
     "text": "People from here are called Cantabrigian",
     "value": "cantabrigian",
+    "review": false
+   },
+   {
+    "type": "namedFor",
+    "text": "Takes its name from an English university city on the River Cam",
+    "value": "university of cambridge",
     "review": false
    },
    {
@@ -426,6 +462,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Locals know it as “City of Presidents”",
     "value": "city of presidents",
     "review": true
+   },
+   {
+    "type": "birthplace",
+    "text": "Is the birthplace of two U.S. presidents—father and son",
+    "value": "two u.s. presidents—john adams and his son john quincy adams",
+    "review": false
    }
   ]
  },
@@ -475,6 +517,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "elevation",
     "text": "Sits about 30 feet above sea level",
     "value": "30",
+    "review": false
+   },
+   {
+    "type": "namedFor",
+    "text": "Takes its name from a port town in Norfolk, England",
+    "value": "king's lynn",
     "review": false
    },
    {
@@ -696,10 +744,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "nickname",
-    "text": "Locals know it as “The Garden City”",
-    "value": "the garden city",
-    "review": true
+    "type": "popCulture",
+    "text": "A famous fig-filled cookie is named after this city",
+    "value": "fig newton",
+    "review": false
    },
    {
     "type": "established",
@@ -724,6 +772,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 98 feet above sea level",
     "value": "98",
     "review": false
+   },
+   {
+    "type": "nickname",
+    "text": "Locals know it as “The Garden City”",
+    "value": "the garden city",
+    "review": true
    }
   ]
  },
@@ -886,6 +940,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 50 feet above sea level",
     "value": "50",
     "review": false
+   },
+   {
+    "type": "namedFor",
+    "text": "Takes its name from a town in Suffolk, England",
+    "value": "haverhill, suffolk",
+    "review": false
    }
   ]
  },
@@ -997,6 +1057,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "elevation",
     "text": "Sits about 49 feet above sea level",
     "value": "49",
+    "review": false
+   },
+   {
+    "type": "namedFor",
+    "text": "Takes its name from an abbey town in Essex, England",
+    "value": "waltham abbey, essex, england",
     "review": false
    },
    {
@@ -1198,6 +1264,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "namedFor",
+    "text": "Takes its name from the English port where the Mayflower sailed from",
+    "value": "plymouth, england",
+    "review": false
+   },
+   {
     "type": "nickname",
     "text": "Locals know it as “America's Hometown”",
     "value": "america's hometown",
@@ -1325,6 +1397,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "countySeat",
     "text": "Serves as the county seat of Bristol County",
     "value": "bristol",
+    "review": false
+   },
+   {
+    "type": "namedFor",
+    "text": "Takes its name from a town in Somerset, England",
+    "value": "taunton, england",
     "review": false
    },
    {
@@ -1738,6 +1816,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "namedFor",
+    "text": "Takes its name from a town in Norfolk, England",
+    "value": "attleborough, england",
+    "review": false
+   },
+   {
     "type": "motto",
     "text": "Its motto is “Go Big Blue”",
     "value": "go big blue",
@@ -2080,10 +2164,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "motto",
-    "text": "Its motto is “America's Yankee Doodle Town”",
-    "value": "america's yankee doodle town",
-    "review": true
+    "type": "namedFor",
+    "text": "Takes its name from a town in Essex, England",
+    "value": "billericay",
+    "review": false
    },
    {
     "type": "established",
@@ -2114,6 +2198,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 249 feet above sea level",
     "value": "249",
     "review": false
+   },
+   {
+    "type": "motto",
+    "text": "Its motto is “America's Yankee Doodle Town”",
+    "value": "america's yankee doodle town",
+    "review": true
    }
   ]
  },
@@ -2260,10 +2350,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "motto",
-    "text": "Its motto is “Industria et Virtute”",
-    "value": "industria et virtute",
-    "review": true
+    "type": "namedFor",
+    "text": "Takes its name from a town in Bedfordshire, England",
+    "value": "woburn, bedfordshire",
+    "review": false
    },
    {
     "type": "established",
@@ -2288,6 +2378,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 98 feet above sea level",
     "value": "98",
     "review": false
+   },
+   {
+    "type": "motto",
+    "text": "Its motto is “Industria et Virtute”",
+    "value": "industria et virtute",
+    "review": true
    }
   ]
  },
@@ -2798,6 +2894,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 246 feet above sea level",
     "value": "246",
     "review": false
+   },
+   {
+    "type": "namedFor",
+    "text": "Takes its name from the county town of Essex, England",
+    "value": "chelmsford, essex",
+    "review": false
    }
   ]
  },
@@ -3282,6 +3384,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 161 feet above sea level",
     "value": "161",
     "review": false
+   },
+   {
+    "type": "namedFor",
+    "text": "Takes its name from a village in Suffolk, England",
+    "value": "needham market",
+    "review": false
    }
   ]
  },
@@ -3667,6 +3775,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "elevation",
     "text": "Sits about 49 feet above sea level",
     "value": "49",
+    "review": false
+   },
+   {
+    "type": "namedFor",
+    "text": "Takes its name from a cathedral city famous for its historic docks",
+    "value": "gloucester, england",
     "review": false
    }
   ]
@@ -4532,6 +4646,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 128 feet above sea level",
     "value": "128",
     "review": false
+   },
+   {
+    "type": "namedFor",
+    "text": "Takes its name from a large town in Berkshire, England",
+    "value": "reading, england",
+    "review": false
    }
   ]
  },
@@ -4599,6 +4719,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "countySeat",
     "text": "Serves as the county seat of Norfolk County",
     "value": "norfolk",
+    "review": false
+   },
+   {
+    "type": "namedFor",
+    "text": "Takes its name from a village in Essex, England",
+    "value": "dedham, essex",
     "review": false
    },
    {
@@ -4681,7 +4807,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 5,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -4693,6 +4819,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 57% Democratic and 41% Republican",
     "value": "57-41",
+    "review": false
+   },
+   {
+    "type": "namedFor",
+    "text": "Takes its name from a seaside town in Norfolk, England",
+    "value": "great yarmouth, norfolk",
     "review": false
    },
    {
@@ -6377,7 +6509,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -6389,6 +6521,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 47% Democratic and 51% Republican",
     "value": "47-51",
+    "review": false
+   },
+   {
+    "type": "namedFor",
+    "text": "Takes its name from a Welsh town famous for its castle",
+    "value": "pembroke, wales",
     "review": false
    },
    {
@@ -8410,6 +8548,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 135 feet above sea level",
     "value": "135",
     "review": false
+   },
+   {
+    "type": "namedFor",
+    "text": "Takes its name from a county town on the River Ouse in England",
+    "value": "bedford, england",
+    "review": false
    }
   ]
  },
@@ -8665,6 +8809,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "elevation",
     "text": "Sits about 50 feet above sea level",
     "value": "50",
+    "review": false
+   },
+   {
+    "type": "namedFor",
+    "text": "Takes its name from a port town in Suffolk, England",
+    "value": "ipswich, england",
     "review": false
    },
    {
@@ -9985,7 +10135,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -9997,6 +10147,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 67% Democratic and 31% Republican",
     "value": "67-31",
+    "review": false
+   },
+   {
+    "type": "namedFor",
+    "text": "Takes its name from a village in Suffolk, England",
+    "value": "groton, suffolk, england",
     "review": false
    },
    {
@@ -10669,7 +10825,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -10681,6 +10837,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 53% Democratic and 45% Republican",
     "value": "53-45",
+    "review": false
+   },
+   {
+    "type": "homeOf",
+    "text": "Is home to a famous living history museum",
+    "value": "old sturbridge village living history museum and other sites",
     "review": false
    },
    {
@@ -12879,7 +13041,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -12891,6 +13053,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 62% Democratic and 36% Republican",
     "value": "62-36",
+    "review": false
+   },
+   {
+    "type": "namedFor",
+    "text": "Takes its name from a historic dockyard town in Kent, England",
+    "value": "chatham, kent",
     "review": false
    },
    {
@@ -13495,7 +13663,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -13507,6 +13675,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 67% Democratic and 31% Republican",
     "value": "67-31",
+    "review": false
+   },
+   {
+    "type": "popCulture",
+    "text": "A famous cryptid is named after this town",
+    "value": "dover demon",
     "review": false
    },
    {
