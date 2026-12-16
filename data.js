@@ -150,6 +150,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 32 years old",
+    "value": "32",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 69 feet above sea level",
     "value": "69",
@@ -262,10 +268,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "homeOf",
-    "text": "Is home to two institutions of higher education",
-    "value": "two institutions of higher education",
-    "review": true
+    "type": "landmark",
+    "text": "Whistler House is listed on the National Register of Historic Places",
+    "value": "whistler house",
+    "review": false
    },
    {
     "type": "established",
@@ -296,6 +302,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "The land’s Massachusett name means ‘at the falls’",
     "value": "at the falls",
     "review": false
+   },
+   {
+    "type": "homeOf",
+    "text": "Is home to two institutions of higher education",
+    "value": "two institutions of higher education",
+    "review": true
    }
   ]
  },
@@ -442,10 +454,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "nickname",
-    "text": "Locals know it as “City of Sin and City of Firsts”",
-    "value": "city of sin and city of firsts",
-    "review": true
+    "type": "landmark",
+    "text": "Diamond Historic District is listed on the National Register of Historic Places",
+    "value": "diamond historic district",
+    "review": false
    },
    {
     "type": "established",
@@ -464,6 +476,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 30 feet above sea level",
     "value": "30",
     "review": false
+   },
+   {
+    "type": "nickname",
+    "text": "Locals know it as “City of Sin and City of Firsts”",
+    "value": "city of sin and city of firsts",
+    "review": true
    }
   ]
  },
@@ -539,7 +557,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 6,
   "gov": "Mayor-Council",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -554,6 +572,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "landmark",
+    "text": "Battleship Cove, the world's largest historic naval ship exhibit, preserves a fleet of vintage warships",
+    "value": "battleship cove",
+    "review": false
+   },
+   {
     "type": "established",
     "text": "First settled in 1670; incorporated in 1803",
     "value": "1670-1803",
@@ -563,6 +587,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 94,000 people call this place home",
     "value": "94000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 39 years old",
+    "value": "39",
     "review": false
    },
    {
@@ -613,6 +643,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 89,000 people call this place home",
     "value": "89000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 33 years old",
+    "value": "33",
     "review": false
    },
    {
@@ -675,6 +711,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 89,000 people call this place home",
     "value": "89000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 41 years old",
+    "value": "41",
     "review": false
    },
    {
@@ -778,6 +820,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 160 feet above sea level",
     "value": "160",
@@ -828,6 +876,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 39 years old",
+    "value": "39",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 50 feet above sea level",
     "value": "50",
@@ -869,6 +923,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 66,000 people call this place home",
     "value": "66000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 35 years old",
+    "value": "35",
     "review": false
    },
    {
@@ -925,6 +985,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 65,000 people call this place home",
     "value": "65000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 34 years old",
+    "value": "34",
     "review": false
    },
    {
@@ -990,9 +1056,27 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 34 years old",
+    "value": "34",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $83,000",
+    "value": "83000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 49 feet above sea level",
     "value": "49",
+    "review": false
+   },
+   {
+    "type": "landmark",
+    "text": "John Goddard House is listed on the National Register of Historic Places",
+    "value": "john goddard house",
     "review": false
    },
    {
@@ -1043,6 +1127,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 62,000 people call this place home",
     "value": "62000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 37 years old",
+    "value": "37",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $63,000",
+    "value": "63000",
     "review": false
    },
    {
@@ -1134,10 +1230,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "homeOf",
-    "text": "Is home to Tufts University",
-    "value": "tufts university",
-    "review": true
+    "type": "landmark",
+    "text": "John Wade House is listed on the National Register of Historic Places",
+    "value": "john wade house",
+    "review": false
    },
    {
     "type": "established",
@@ -1152,10 +1248,22 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 35 years old",
+    "value": "35",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 13 feet above sea level",
     "value": "13",
     "review": false
+   },
+   {
+    "type": "homeOf",
+    "text": "Is home to Tufts University",
+    "value": "tufts university",
+    "review": true
    }
   ]
  },
@@ -1199,6 +1307,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 59,000 people call this place home",
     "value": "59000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 41 years old",
+    "value": "41",
     "review": false
    },
    {
@@ -1264,6 +1378,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $69,000",
+    "value": "69000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 89 feet above sea level",
     "value": "89",
@@ -1314,9 +1440,21 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 41 years old",
+    "value": "41",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 200 feet above sea level",
     "value": "200",
+    "review": false
+   },
+   {
+    "type": "landmark",
+    "text": "Edward Bellamy House is listed on the National Register of Historic Places",
+    "value": "edward bellamy house",
     "review": false
    },
    {
@@ -1373,6 +1511,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 54,000 people call this place home",
     "value": "54000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 47 years old",
+    "value": "47",
     "review": false
    },
    {
@@ -1470,9 +1614,21 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 35 years old",
+    "value": "35",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 8 feet above sea level",
     "value": "8",
+    "review": false
+   },
+   {
+    "type": "landmark",
+    "text": "Revere Beach Parkway is listed on the National Register of Historic Places",
+    "value": "revere beach parkway",
     "review": false
    }
   ]
@@ -1511,6 +1667,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 49,000 people call this place home",
     "value": "49000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 42 years old",
+    "value": "42",
     "review": false
    },
    {
@@ -1561,6 +1723,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 46,000 people call this place home",
     "value": "46000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 41 years old",
+    "value": "41",
     "review": false
    },
    {
@@ -1670,6 +1838,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 26 feet above sea level",
     "value": "26",
@@ -1738,6 +1912,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 44 years old",
+    "value": "44",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 1,040 feet above sea level",
     "value": "1040",
@@ -1794,6 +1974,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 40 years old",
+    "value": "40",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 404 feet above sea level",
     "value": "404",
@@ -1841,6 +2027,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 43,000 people call this place home",
     "value": "43000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 40 years old",
+    "value": "40",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $84,000",
+    "value": "84000",
     "review": false
    },
    {
@@ -1900,6 +2098,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 36 years old",
+    "value": "36",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $87,000",
+    "value": "87000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 249 feet above sea level",
     "value": "249",
@@ -1932,10 +2142,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "nickname",
-    "text": "Locals know it as “City by the River, The Burg”",
-    "value": "city by the river, the burg",
-    "review": true
+    "type": "landmark",
+    "text": "Crocker Field is listed on the National Register of Historic Places",
+    "value": "crocker field",
+    "review": false
    },
    {
     "type": "established",
@@ -1950,10 +2160,22 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 36 years old",
+    "value": "36",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 469 feet above sea level",
     "value": "469",
     "review": false
+   },
+   {
+    "type": "nickname",
+    "text": "Locals know it as “City by the River, The Burg”",
+    "value": "city by the river, the burg",
+    "review": true
    }
   ]
  },
@@ -1991,6 +2213,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 42,000 people call this place home",
     "value": "42000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 39 years old",
+    "value": "39",
     "review": false
    },
    {
@@ -2050,6 +2278,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 40 years old",
+    "value": "40",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 98 feet above sea level",
     "value": "98",
@@ -2097,6 +2331,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 41,000 people call this place home",
     "value": "41000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 40 years old",
+    "value": "40",
     "review": false
    },
    {
@@ -2156,6 +2396,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 33 years old",
+    "value": "33",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 8 feet above sea level",
     "value": "8",
@@ -2200,6 +2446,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 21 years old",
+    "value": "21",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 300 feet above sea level",
     "value": "300",
@@ -2241,6 +2493,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 39,000 people call this place home",
     "value": "39000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 40 years old",
+    "value": "40",
     "review": false
    },
    {
@@ -2294,6 +2552,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $109,000",
+    "value": "109000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 669 feet above sea level",
     "value": "669",
@@ -2341,6 +2611,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 38,000 people call this place home",
     "value": "38000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 39 years old",
+    "value": "39",
     "review": false
    },
    {
@@ -2400,6 +2676,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $62,000",
+    "value": "62000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 180 feet above sea level",
     "value": "180",
@@ -2441,6 +2729,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 37,000 people call this place home",
     "value": "37000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 40 years old",
+    "value": "40",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $118,000",
+    "value": "118000",
     "review": false
    },
    {
@@ -2544,6 +2844,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 37 years old",
+    "value": "37",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $60,000",
+    "value": "60000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 36 feet above sea level",
     "value": "36",
@@ -2582,10 +2894,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "motto",
-    "text": "Its motto is “Fari Quae Sentiat”",
-    "value": "fari quae sentiat",
-    "review": true
+    "type": "landmark",
+    "text": "Jonathan Belcher House is listed on the National Register of Historic Places",
+    "value": "jonathan belcher house",
+    "review": false
    },
    {
     "type": "established",
@@ -2600,10 +2912,22 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 184 feet above sea level",
     "value": "184",
     "review": false
+   },
+   {
+    "type": "motto",
+    "text": "Its motto is “Fari Quae Sentiat”",
+    "value": "fari quae sentiat",
+    "review": true
    }
   ]
  },
@@ -2768,6 +3092,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 35 years old",
+    "value": "35",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $92,000",
+    "value": "92000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 299 feet above sea level",
     "value": "299",
@@ -2818,6 +3154,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 41 years old",
+    "value": "41",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 156 feet above sea level",
     "value": "156",
@@ -2859,6 +3201,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 33,000 people call this place home",
     "value": "33000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 45 years old",
+    "value": "45",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $68,000",
+    "value": "68000",
     "review": false
    },
    {
@@ -2909,6 +3263,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 32,000 people call this place home",
     "value": "32000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 43 years old",
+    "value": "43",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $117,000",
+    "value": "117000",
     "review": false
    },
    {
@@ -3000,6 +3366,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $69,000",
+    "value": "69000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 125 feet above sea level",
     "value": "125",
@@ -3050,6 +3428,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 40 years old",
+    "value": "40",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $106,000",
+    "value": "106000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 75 feet above sea level",
     "value": "75",
@@ -3094,6 +3484,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 42 years old",
+    "value": "42",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $109,000",
+    "value": "109000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 200 feet above sea level",
     "value": "200",
@@ -3135,6 +3537,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 30,000 people call this place home",
     "value": "30000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 37 years old",
+    "value": "37",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $51,000",
+    "value": "51000",
     "review": false
    },
    {
@@ -3188,6 +3602,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 40 years old",
+    "value": "40",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 135 feet above sea level",
     "value": "135",
@@ -3238,6 +3658,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 50 years old",
+    "value": "50",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 49 feet above sea level",
     "value": "49",
@@ -3285,6 +3711,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 30,000 people call this place home",
     "value": "30000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 42 years old",
+    "value": "42",
     "review": false
    },
    {
@@ -3350,6 +3782,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $159,000",
+    "value": "159000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 141 feet above sea level",
     "value": "141",
@@ -3391,6 +3835,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 29,000 people call this place home",
     "value": "29000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 42 years old",
+    "value": "42",
     "review": false
    },
    {
@@ -3444,6 +3894,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $40,000",
+    "value": "40000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 66 feet above sea level",
     "value": "66",
@@ -3485,6 +3947,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 29,000 people call this place home",
     "value": "29000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 40 years old",
+    "value": "40",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $49,000",
+    "value": "49000",
     "review": false
    },
    {
@@ -3532,6 +4006,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 34 years old",
+    "value": "34",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $65,000",
+    "value": "65000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 105 feet above sea level",
     "value": "105",
@@ -3573,6 +4059,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 29,000 people call this place home",
     "value": "29000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 41 years old",
+    "value": "41",
     "review": false
    },
    {
@@ -3623,6 +4115,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 29,000 people call this place home",
     "value": "29000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 43 years old",
+    "value": "43",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $85,000",
+    "value": "85000",
     "review": false
    },
    {
@@ -3682,6 +4186,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 40 years old",
+    "value": "40",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $59,000",
+    "value": "59000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 49 feet above sea level",
     "value": "49",
@@ -3729,6 +4245,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 27,000 people call this place home",
     "value": "27000",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $114,000",
+    "value": "114000",
     "review": false
    },
    {
@@ -3876,6 +4398,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $95,000",
+    "value": "95000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 217 feet above sea level",
     "value": "217",
@@ -3920,6 +4454,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 37 years old",
+    "value": "37",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $143,000",
+    "value": "143000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 16 feet above sea level",
     "value": "16",
@@ -3937,7 +4483,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 5,
   "gov": "Representative town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -3952,6 +4498,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "landmark",
+    "text": "Nathaniel Parker Red House is listed on the National Register of Historic Places",
+    "value": "nathaniel parker red house",
+    "review": false
+   },
+   {
     "type": "established",
     "text": "Established in 1644",
     "value": "1644",
@@ -3961,6 +4513,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 26,000 people call this place home",
     "value": "26000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 39 years old",
+    "value": "39",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $108,000",
+    "value": "108000",
     "review": false
    },
    {
@@ -4011,6 +4575,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 25,000 people call this place home",
     "value": "25000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 40 years old",
+    "value": "40",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $129,000",
+    "value": "129000",
     "review": false
    },
    {
@@ -4076,6 +4652,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 36 years old",
+    "value": "36",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $89,000",
+    "value": "89000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 112 feet above sea level",
     "value": "112",
@@ -4120,6 +4708,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 55 years old",
+    "value": "55",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $90,000",
+    "value": "90000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 30 feet above sea level",
     "value": "30",
@@ -4161,6 +4761,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 25,000 people call this place home",
     "value": "25000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 37 years old",
+    "value": "37",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $121,000",
+    "value": "121000",
     "review": false
    },
    {
@@ -4214,6 +4826,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 40 years old",
+    "value": "40",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $109,000",
+    "value": "109000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 98 feet above sea level",
     "value": "98",
@@ -4261,6 +4885,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 24,000 people call this place home",
     "value": "24000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 40 years old",
+    "value": "40",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $142,000",
+    "value": "142000",
     "review": false
    },
    {
@@ -4314,6 +4950,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 36 years old",
+    "value": "36",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $53,000",
+    "value": "53000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 141 feet above sea level",
     "value": "141",
@@ -4364,6 +5012,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $138,000",
+    "value": "138000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 259 feet above sea level",
     "value": "259",
@@ -4381,7 +5041,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 5,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -4396,6 +5056,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "landmark",
+    "text": "Fisher–Richardson House is listed on the National Register of Historic Places",
+    "value": "fisher–richardson house",
+    "review": false
+   },
+   {
     "type": "established",
     "text": "First settled in 1658; incorporated in 1775",
     "value": "1658-1775",
@@ -4405,6 +5071,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 24,000 people call this place home",
     "value": "24000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 34 years old",
+    "value": "34",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $67,000",
+    "value": "67000",
     "review": false
    },
    {
@@ -4458,6 +5136,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 36 years old",
+    "value": "36",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $71,000",
+    "value": "71000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 95 feet above sea level",
     "value": "95",
@@ -4502,6 +5192,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 39 years old",
+    "value": "39",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $40,000",
+    "value": "40000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 20 feet above sea level",
     "value": "20",
@@ -4534,10 +5236,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "birthplace",
-    "text": "Is the birthplace of Olympic figure-skating medalist Nancy Kerrigan",
-    "value": "nancy kerrigan",
-    "review": true
+    "type": "landmark",
+    "text": "Old Burying Ground is listed on the National Register of Historic Places",
+    "value": "old burying ground",
+    "review": false
    },
    {
     "type": "established",
@@ -4552,10 +5254,28 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 42 years old",
+    "value": "42",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $113,000",
+    "value": "113000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 154 feet above sea level",
     "value": "154",
     "review": false
+   },
+   {
+    "type": "birthplace",
+    "text": "Is the birthplace of Olympic figure-skating medalist Nancy Kerrigan",
+    "value": "nancy kerrigan",
+    "review": true
    }
   ]
  },
@@ -4593,6 +5313,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 23,000 people call this place home",
     "value": "23000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 42 years old",
+    "value": "42",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $126,000",
+    "value": "126000",
     "review": false
    },
    {
@@ -4637,6 +5369,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 22,000 people call this place home",
     "value": "22000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 39 years old",
+    "value": "39",
     "review": false
    },
    {
@@ -4693,6 +5431,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 21,000 people call this place home",
     "value": "21000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 42 years old",
+    "value": "42",
     "review": false
    },
    {
@@ -4784,6 +5528,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 39 years old",
+    "value": "39",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $92,000",
+    "value": "92000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 43 feet above sea level",
     "value": "43",
@@ -4825,6 +5581,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 20,000 people call this place home",
     "value": "20000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 42 years old",
+    "value": "42",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $97,000",
+    "value": "97000",
     "review": false
    },
    {
@@ -4878,6 +5646,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 40 years old",
+    "value": "40",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $61,000",
+    "value": "61000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 20 feet above sea level",
     "value": "20",
@@ -4922,6 +5702,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 37 years old",
+    "value": "37",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $59,000",
+    "value": "59000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 260 feet above sea level",
     "value": "260",
@@ -4963,6 +5755,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 20,000 people call this place home",
     "value": "20000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 42 years old",
+    "value": "42",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $112,000",
+    "value": "112000",
     "review": false
    },
    {
@@ -5016,6 +5820,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 36 years old",
+    "value": "36",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $56,000",
+    "value": "56000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 430 feet above sea level",
     "value": "430",
@@ -5057,6 +5873,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 19,000 people call this place home",
     "value": "19000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 40 years old",
+    "value": "40",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $53,000",
+    "value": "53000",
     "review": false
    },
    {
@@ -5110,6 +5938,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 33 years old",
+    "value": "33",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $81,000",
+    "value": "81000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 105 feet above sea level",
     "value": "105",
@@ -5154,6 +5994,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 41 years old",
+    "value": "41",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $71,000",
+    "value": "71000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 30 feet above sea level",
     "value": "30",
@@ -5195,6 +6047,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 19,000 people call this place home",
     "value": "19000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 39 years old",
+    "value": "39",
     "review": false
    },
    {
@@ -5248,6 +6106,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 40 years old",
+    "value": "40",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $94,000",
+    "value": "94000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 187 feet above sea level",
     "value": "187",
@@ -5289,6 +6159,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 19,000 people call this place home",
     "value": "19000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 40 years old",
+    "value": "40",
     "review": false
    },
    {
@@ -5342,6 +6218,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $64,000",
+    "value": "64000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 285 feet above sea level",
     "value": "285",
@@ -5389,6 +6277,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 19,000 people call this place home",
     "value": "19000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 43 years old",
+    "value": "43",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $127,000",
+    "value": "127000",
     "review": false
    },
    {
@@ -5442,6 +6342,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 42 years old",
+    "value": "42",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $184,000",
+    "value": "184000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 141 feet above sea level",
     "value": "141",
@@ -5492,6 +6404,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 37 years old",
+    "value": "37",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $120,000",
+    "value": "120000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 69 feet above sea level",
     "value": "69",
@@ -5533,6 +6457,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 18,000 people call this place home",
     "value": "18000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 47 years old",
+    "value": "47",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $112,000",
+    "value": "112000",
     "review": false
    },
    {
@@ -5586,6 +6522,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 50 years old",
+    "value": "50",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 36 feet above sea level",
     "value": "36",
@@ -5636,6 +6578,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $47,000",
+    "value": "47000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 256 feet above sea level",
     "value": "256",
@@ -5659,7 +6613,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -5674,6 +6628,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "landmark",
+    "text": "Grand Army of the Republic Hall is listed on the National Register of Historic Places",
+    "value": "grand army of the republic hall",
+    "review": false
+   },
+   {
     "type": "established",
     "text": "First settled in 1673; incorporated in 1874",
     "value": "1673-1874",
@@ -5683,6 +6643,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 18,000 people call this place home",
     "value": "18000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 36 years old",
+    "value": "36",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $51,000",
+    "value": "51000",
     "review": false
    },
    {
@@ -5730,6 +6702,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 460 feet above sea level",
     "value": "460",
@@ -5771,6 +6749,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 18,000 people call this place home",
     "value": "18000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 44 years old",
+    "value": "44",
     "review": false
    },
    {
@@ -5830,6 +6814,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 36 years old",
+    "value": "36",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $34,000",
+    "value": "34000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 489 feet above sea level",
     "value": "489",
@@ -5880,6 +6876,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 37 years old",
+    "value": "37",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $35,000",
+    "value": "35000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 49 feet above sea level",
     "value": "49",
@@ -5921,6 +6929,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 17,000 people call this place home",
     "value": "17000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 44 years old",
+    "value": "44",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $117,000",
+    "value": "117000",
     "review": false
    },
    {
@@ -5971,6 +6991,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 17,000 people call this place home",
     "value": "17000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 39 years old",
+    "value": "39",
     "review": false
    },
    {
@@ -6062,6 +7088,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 40 years old",
+    "value": "40",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 604 feet above sea level",
     "value": "604",
@@ -6103,6 +7135,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 16,000 people call this place home",
     "value": "16000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 41 years old",
+    "value": "41",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $63,000",
+    "value": "63000",
     "review": false
    },
    {
@@ -6150,6 +7194,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 41 years old",
+    "value": "41",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $55,000",
+    "value": "55000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 49 feet above sea level",
     "value": "49",
@@ -6194,6 +7250,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 36 years old",
+    "value": "36",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 299 feet above sea level",
     "value": "299",
@@ -6211,7 +7273,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -6226,6 +7288,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "landmark",
+    "text": "Colburn School is listed on the National Register of Historic Places",
+    "value": "colburn school",
+    "review": false
+   },
+   {
     "type": "established",
     "text": "First settled in 1641; incorporated in 1897",
     "value": "1641-1897",
@@ -6235,6 +7303,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 16,000 people call this place home",
     "value": "16000",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $171,000",
+    "value": "171000",
     "review": false
    },
    {
@@ -6270,10 +7344,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "motto",
-    "text": "Its motto is “Artes et Literæ cum Virtute Conjunctæ”",
-    "value": "artes et literæ cum virtute conjunctæ",
-    "review": true
+    "type": "landmark",
+    "text": "Emily Williston Memorial Library is listed on the National Register of Historic Places",
+    "value": "emily williston memorial library",
+    "review": false
    },
    {
     "type": "established",
@@ -6288,10 +7362,28 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 43 years old",
+    "value": "43",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $45,000",
+    "value": "45000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 171 feet above sea level",
     "value": "171",
     "review": false
+   },
+   {
+    "type": "motto",
+    "text": "Its motto is “Artes et Literæ cum Virtute Conjunctæ”",
+    "value": "artes et literæ cum virtute conjunctæ",
+    "review": true
    }
   ]
  },
@@ -6332,6 +7424,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 44 years old",
+    "value": "44",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $117,000",
+    "value": "117000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 36 feet above sea level",
     "value": "36",
@@ -6349,7 +7453,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Representative town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -6364,6 +7468,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "landmark",
+    "text": "Oxford School is listed on the National Register of Historic Places",
+    "value": "oxford school",
+    "review": false
+   },
+   {
     "type": "established",
     "text": "First settled in 1659; incorporated in 1812",
     "value": "1659-1812",
@@ -6373,6 +7483,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 16,000 people call this place home",
     "value": "16000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 41 years old",
+    "value": "41",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $79,000",
+    "value": "79000",
     "review": false
    },
    {
@@ -6420,6 +7542,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 43 years old",
+    "value": "43",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $110,000",
+    "value": "110000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 161 feet above sea level",
     "value": "161",
@@ -6461,6 +7595,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 16,000 people call this place home",
     "value": "16000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 41 years old",
+    "value": "41",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $150,000",
+    "value": "150000",
     "review": false
    },
    {
@@ -6514,6 +7660,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $77,000",
+    "value": "77000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 98 feet above sea level",
     "value": "98",
@@ -6558,6 +7716,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 46 years old",
+    "value": "46",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $116,000",
+    "value": "116000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 49 feet above sea level",
     "value": "49",
@@ -6599,6 +7769,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 15,000 people call this place home",
     "value": "15000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 37 years old",
+    "value": "37",
     "review": false
    },
    {
@@ -6652,6 +7828,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 36 years old",
+    "value": "36",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $52,000",
+    "value": "52000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 614 feet above sea level",
     "value": "614",
@@ -6693,6 +7881,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 15,000 people call this place home",
     "value": "15000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $60,000",
+    "value": "60000",
     "review": false
    },
    {
@@ -6740,6 +7940,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 35 years old",
+    "value": "35",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $55,000",
+    "value": "55000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 112 feet above sea level",
     "value": "112",
@@ -6784,6 +7996,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 45 years old",
+    "value": "45",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $114,000",
+    "value": "114000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 46 feet above sea level",
     "value": "46",
@@ -6825,6 +8049,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 15,000 people call this place home",
     "value": "15000",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $96,000",
+    "value": "96000",
     "review": false
    },
    {
@@ -6878,6 +8108,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 187 feet above sea level",
     "value": "187",
@@ -6919,6 +8155,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 15,000 people call this place home",
     "value": "15000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $74,000",
+    "value": "74000",
     "review": false
    },
    {
@@ -6966,6 +8214,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 49 years old",
+    "value": "49",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $42,000",
+    "value": "42000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 23 feet above sea level",
     "value": "23",
@@ -7007,6 +8267,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 15,000 people call this place home",
     "value": "15000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 42 years old",
+    "value": "42",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $65,000",
+    "value": "65000",
     "review": false
    },
    {
@@ -7060,6 +8332,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 36 years old",
+    "value": "36",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $60,000",
+    "value": "60000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 85 feet above sea level",
     "value": "85",
@@ -7077,7 +8361,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -7092,6 +8376,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "landmark",
+    "text": "Two Brothers Rocks–Dudley Road Historic District is listed on the National Register of Historic Places",
+    "value": "two brothers rocks–dudley road historic district",
+    "review": false
+   },
+   {
     "type": "established",
     "text": "First settled in 1640; incorporated in 1729",
     "value": "1640-1729",
@@ -7101,6 +8391,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 14,000 people call this place home",
     "value": "14000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 42 years old",
+    "value": "42",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $88,000",
+    "value": "88000",
     "review": false
    },
    {
@@ -7236,6 +8538,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 41 years old",
+    "value": "41",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $121,000",
+    "value": "121000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 128 feet above sea level",
     "value": "128",
@@ -7280,6 +8594,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 39 years old",
+    "value": "39",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $51,000",
+    "value": "51000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 417 feet above sea level",
     "value": "417",
@@ -7312,10 +8638,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "nickname",
-    "text": "Locals know it as “Birthplace of American Independence”",
-    "value": "birthplace of american independence",
-    "review": true
+    "type": "landmark",
+    "text": "John Whipple House is listed on the National Register of Historic Places",
+    "value": "john whipple house",
+    "review": false
    },
    {
     "type": "established",
@@ -7330,10 +8656,22 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 42 years old",
+    "value": "42",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 50 feet above sea level",
     "value": "50",
     "review": false
+   },
+   {
+    "type": "nickname",
+    "text": "Locals know it as “Birthplace of American Independence”",
+    "value": "birthplace of american independence",
+    "review": true
    }
   ]
  },
@@ -7371,6 +8709,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 14,000 people call this place home",
     "value": "14000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 65 years old",
+    "value": "65",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $79,000",
+    "value": "79000",
     "review": false
    },
    {
@@ -7415,6 +8765,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 13,000 people call this place home",
     "value": "13000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 49 years old",
+    "value": "49",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $42,000",
+    "value": "42000",
     "review": false
    },
    {
@@ -7468,6 +8830,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 37 years old",
+    "value": "37",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $52,000",
+    "value": "52000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 509 feet above sea level",
     "value": "509",
@@ -7512,6 +8886,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 35 years old",
+    "value": "35",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $63,000",
+    "value": "63000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 896 feet above sea level",
     "value": "896",
@@ -7553,6 +8939,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 13,000 people call this place home",
     "value": "13000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 36 years old",
+    "value": "36",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $151,000",
+    "value": "151000",
     "review": false
    },
    {
@@ -7606,6 +9004,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 43 years old",
+    "value": "43",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $136,000",
+    "value": "136000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 98 feet above sea level",
     "value": "98",
@@ -7656,6 +9066,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 42 years old",
+    "value": "42",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 705 feet above sea level",
     "value": "705",
@@ -7700,6 +9116,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $134,000",
+    "value": "134000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 177 feet above sea level",
     "value": "177",
@@ -7741,6 +9169,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 13,000 people call this place home",
     "value": "13000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 39 years old",
+    "value": "39",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $65,000",
+    "value": "65000",
     "review": false
    },
    {
@@ -7794,6 +9234,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $41,000",
+    "value": "41000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 331 feet above sea level",
     "value": "331",
@@ -7838,6 +9290,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 35 years old",
+    "value": "35",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $103,000",
+    "value": "103000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 154 feet above sea level",
     "value": "154",
@@ -7879,6 +9343,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 12,000 people call this place home",
     "value": "12000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 39 years old",
+    "value": "39",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $78,000",
+    "value": "78000",
     "review": false
    },
    {
@@ -7932,6 +9408,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 37 years old",
+    "value": "37",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $47,000",
+    "value": "47000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 925 feet above sea level",
     "value": "925",
@@ -7982,6 +9470,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 39 years old",
+    "value": "39",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $43,000",
+    "value": "43000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 545 feet above sea level",
     "value": "545",
@@ -8023,6 +9523,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 12,000 people call this place home",
     "value": "12000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 36 years old",
+    "value": "36",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $49,000",
+    "value": "49000",
     "review": false
    },
    {
@@ -8070,6 +9582,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 42 years old",
+    "value": "42",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $154,000",
+    "value": "154000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 180 feet above sea level",
     "value": "180",
@@ -8114,6 +9638,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 39 years old",
+    "value": "39",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $57,000",
+    "value": "57000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 509 feet above sea level",
     "value": "509",
@@ -8149,6 +9685,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 12,000 people call this place home",
     "value": "12000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 37 years old",
+    "value": "37",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $86,000",
+    "value": "86000",
     "review": false
    },
    {
@@ -8193,6 +9741,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 12,000 people call this place home",
     "value": "12000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 37 years old",
+    "value": "37",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $54,000",
+    "value": "54000",
     "review": false
    },
    {
@@ -8243,6 +9803,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 12,000 people call this place home",
     "value": "12000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 35 years old",
+    "value": "35",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $82,000",
+    "value": "82000",
     "review": false
    },
    {
@@ -8334,6 +9906,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "income",
+    "text": "Median household income is about $90,000",
+    "value": "90000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 213 feet above sea level",
     "value": "213",
@@ -8375,6 +9953,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 11,000 people call this place home",
     "value": "11000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 40 years old",
+    "value": "40",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $114,000",
+    "value": "114000",
     "review": false
    },
    {
@@ -8422,6 +10012,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 40 years old",
+    "value": "40",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 322 feet above sea level",
     "value": "322",
@@ -8463,6 +10059,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 11,000 people call this place home",
     "value": "11000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 36 years old",
+    "value": "36",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $55,000",
+    "value": "55000",
     "review": false
    },
    {
@@ -8516,6 +10124,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 41 years old",
+    "value": "41",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $105,000",
+    "value": "105000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 187 feet above sea level",
     "value": "187",
@@ -8566,6 +10186,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 36 years old",
+    "value": "36",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $63,000",
+    "value": "63000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 89 feet above sea level",
     "value": "89",
@@ -8610,6 +10242,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "income",
+    "text": "Median household income is about $88,000",
+    "value": "88000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 72 feet above sea level",
     "value": "72",
@@ -8651,6 +10289,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 10,000 people call this place home",
     "value": "10000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 37 years old",
+    "value": "37",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $133,000",
+    "value": "133000",
     "review": false
    },
    {
@@ -8710,6 +10360,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 35 years old",
+    "value": "35",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $44,000",
+    "value": "44000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 1,001 feet above sea level",
     "value": "1001",
@@ -8751,6 +10413,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 10,000 people call this place home",
     "value": "10000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 47 years old",
+    "value": "47",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $49,000",
+    "value": "49000",
     "review": false
    },
    {
@@ -8798,6 +10472,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 44 years old",
+    "value": "44",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $123,000",
+    "value": "123000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 230 feet above sea level",
     "value": "230",
@@ -8839,6 +10525,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 10,000 people call this place home",
     "value": "10000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 53 years old",
+    "value": "53",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $128,000",
+    "value": "128000",
     "review": false
    },
    {
@@ -8886,6 +10584,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $37,000",
+    "value": "37000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 476 feet above sea level",
     "value": "476",
@@ -8927,6 +10637,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 9,900 people call this place home",
     "value": "9900",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 37 years old",
+    "value": "37",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $57,000",
+    "value": "57000",
     "review": false
    },
    {
@@ -8974,6 +10696,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 39 years old",
+    "value": "39",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $57,000",
+    "value": "57000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 620 feet above sea level",
     "value": "620",
@@ -9018,6 +10752,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "income",
+    "text": "Median household income is about $171,000",
+    "value": "171000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 95 feet above sea level",
     "value": "95",
@@ -9035,7 +10775,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -9050,6 +10790,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "landmark",
+    "text": "Blackstone Canal Historic District is listed on the National Register of Historic Places",
+    "value": "blackstone canal historic district",
+    "review": false
+   },
+   {
     "type": "established",
     "text": "First settled in 1704; established in 1714",
     "value": "1704-1714",
@@ -9059,6 +10805,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 9,400 people call this place home",
     "value": "9400",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 36 years old",
+    "value": "36",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $75,000",
+    "value": "75000",
     "review": false
    },
    {
@@ -9106,6 +10864,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 39 years old",
+    "value": "39",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $49,000",
+    "value": "49000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 26 feet above sea level",
     "value": "26",
@@ -9147,6 +10917,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 9,200 people call this place home",
     "value": "9200",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $52,000",
+    "value": "52000",
     "review": false
    },
    {
@@ -9194,6 +10976,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 35 years old",
+    "value": "35",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $55,000",
+    "value": "55000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 187 feet above sea level",
     "value": "187",
@@ -9238,6 +11032,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $69,000",
+    "value": "69000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 160 feet above sea level",
     "value": "160",
@@ -9279,6 +11085,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 9,100 people call this place home",
     "value": "9100",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 41 years old",
+    "value": "41",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $77,000",
+    "value": "77000",
     "review": false
    },
    {
@@ -9332,6 +11150,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 35 years old",
+    "value": "35",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $63,000",
+    "value": "63000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 1,112 feet above sea level",
     "value": "1112",
@@ -9379,6 +11209,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 9,000 people call this place home",
     "value": "9000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 34 years old",
+    "value": "34",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $61,000",
+    "value": "61000",
     "review": false
    },
    {
@@ -9432,6 +11274,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 39 years old",
+    "value": "39",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $34,000",
+    "value": "34000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 259 feet above sea level",
     "value": "259",
@@ -9476,6 +11330,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $55,000",
+    "value": "55000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 226 feet above sea level",
     "value": "226",
@@ -9517,6 +11383,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 8,500 people call this place home",
     "value": "8500",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 41 years old",
+    "value": "41",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $108,000",
+    "value": "108000",
     "review": false
    },
    {
@@ -9570,6 +11448,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "income",
+    "text": "Median household income is about $114,000",
+    "value": "114000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 160 feet above sea level",
     "value": "160",
@@ -9611,6 +11495,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 8,400 people call this place home",
     "value": "8400",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 43 years old",
+    "value": "43",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $135,000",
+    "value": "135000",
     "review": false
    },
    {
@@ -9658,6 +11554,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 43 years old",
+    "value": "43",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 49 feet above sea level",
     "value": "49",
@@ -9675,7 +11577,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -9690,6 +11592,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "landmark",
+    "text": "Ahijah Wood House is listed on the National Register of Historic Places",
+    "value": "ahijah wood house",
+    "review": false
+   },
+   {
     "type": "established",
     "text": "First settled in 1737; established in 1770",
     "value": "1737-1770",
@@ -9699,6 +11607,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 8,200 people call this place home",
     "value": "8200",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 39 years old",
+    "value": "39",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $58,000",
+    "value": "58000",
     "review": false
    },
    {
@@ -9746,6 +11666,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 39 years old",
+    "value": "39",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $113,000",
+    "value": "113000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 95 feet above sea level",
     "value": "95",
@@ -9787,6 +11719,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 8,200 people call this place home",
     "value": "8200",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 41 years old",
+    "value": "41",
     "review": false
    },
    {
@@ -9834,6 +11772,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $52,000",
+    "value": "52000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 407 feet above sea level",
     "value": "407",
@@ -9878,6 +11828,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $48,000",
+    "value": "48000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 1,142 feet above sea level",
     "value": "1142",
@@ -9895,7 +11857,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -9910,6 +11872,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "landmark",
+    "text": "Coram Shipyard Historic District is listed on the National Register of Historic Places",
+    "value": "coram shipyard historic district",
+    "review": false
+   },
+   {
     "type": "established",
     "text": "Incorporated in 1712",
     "value": "1712",
@@ -9919,6 +11887,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 8,100 people call this place home",
     "value": "8100",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $59,000",
+    "value": "59000",
     "review": false
    },
    {
@@ -9966,6 +11946,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 43 years old",
+    "value": "43",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $140,000",
+    "value": "140000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 302 feet above sea level",
     "value": "302",
@@ -10007,6 +11999,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 8,000 people call this place home",
     "value": "8000",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $119,000",
+    "value": "119000",
     "review": false
    },
    {
@@ -10054,6 +12052,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 46 years old",
+    "value": "46",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 482 feet above sea level",
     "value": "482",
@@ -10095,6 +12099,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 7,700 people call this place home",
     "value": "7700",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $57,000",
+    "value": "57000",
     "review": false
    },
    {
@@ -10142,6 +12158,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 40 years old",
+    "value": "40",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $56,000",
+    "value": "56000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 66 feet above sea level",
     "value": "66",
@@ -10186,6 +12214,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $37,000",
+    "value": "37000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 732 feet above sea level",
     "value": "732",
@@ -10227,6 +12267,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 7,600 people call this place home",
     "value": "7600",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 36 years old",
+    "value": "36",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $117,000",
+    "value": "117000",
     "review": false
    },
    {
@@ -10330,6 +12382,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 37 years old",
+    "value": "37",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $53,000",
+    "value": "53000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 279 feet above sea level",
     "value": "279",
@@ -10374,6 +12438,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 43 years old",
+    "value": "43",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $138,000",
+    "value": "138000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 230 feet above sea level",
     "value": "230",
@@ -10415,6 +12491,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 7,200 people call this place home",
     "value": "7200",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 42 years old",
+    "value": "42",
     "review": false
    }
   ]
@@ -10506,6 +12588,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 45 years old",
+    "value": "45",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 75 feet above sea level",
     "value": "75",
@@ -10547,6 +12635,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 6,900 people call this place home",
     "value": "6900",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 41 years old",
+    "value": "41",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $118,000",
+    "value": "118000",
     "review": false
    },
    {
@@ -10594,6 +12694,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 35 years old",
+    "value": "35",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $66,000",
+    "value": "66000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 79 feet above sea level",
     "value": "79",
@@ -10635,6 +12747,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 6,800 people call this place home",
     "value": "6800",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 42 years old",
+    "value": "42",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $80,000",
+    "value": "80000",
     "review": false
    },
    {
@@ -10682,6 +12806,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "income",
+    "text": "Median household income is about $123,000",
+    "value": "123000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 108 feet above sea level",
     "value": "108",
@@ -10723,6 +12853,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 6,700 people call this place home",
     "value": "6700",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 40 years old",
+    "value": "40",
     "review": false
    },
    {
@@ -10814,6 +12950,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 41 years old",
+    "value": "41",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $96,000",
+    "value": "96000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 62 feet above sea level",
     "value": "62",
@@ -10831,7 +12979,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -10846,6 +12994,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "landmark",
+    "text": "Ned Point Light is listed on the National Register of Historic Places",
+    "value": "ned point light",
+    "review": false
+   },
+   {
     "type": "established",
     "text": "First settled in 1750; incorporated in 1857",
     "value": "1750-1857",
@@ -10855,6 +13009,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 6,500 people call this place home",
     "value": "6500",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 42 years old",
+    "value": "42",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $101,000",
+    "value": "101000",
     "review": false
    },
    {
@@ -10899,6 +13065,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 6,300 people call this place home",
     "value": "6300",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 40 years old",
+    "value": "40",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $48,000",
+    "value": "48000",
     "review": false
    },
    {
@@ -10952,6 +13130,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 37 years old",
+    "value": "37",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $76,000",
+    "value": "76000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 1,027 feet above sea level",
     "value": "1027",
@@ -10993,6 +13183,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 6,300 people call this place home",
     "value": "6300",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 56 years old",
+    "value": "56",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $43,000",
+    "value": "43000",
     "review": false
    },
    {
@@ -11040,6 +13242,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 37 years old",
+    "value": "37",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $71,000",
+    "value": "71000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 331 feet above sea level",
     "value": "331",
@@ -11081,6 +13295,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 6,200 people call this place home",
     "value": "6200",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 39 years old",
+    "value": "39",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $62,000",
+    "value": "62000",
     "review": false
    },
    {
@@ -11128,6 +13354,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $62,000",
+    "value": "62000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 49 feet above sea level",
     "value": "49",
@@ -11169,6 +13407,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 6,100 people call this place home",
     "value": "6100",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $54,000",
+    "value": "54000",
     "review": false
    },
    {
@@ -11216,6 +13466,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 39 years old",
+    "value": "39",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $108,000",
+    "value": "108000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 279 feet above sea level",
     "value": "279",
@@ -11257,6 +13519,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 5,900 people call this place home",
     "value": "5900",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 40 years old",
+    "value": "40",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $142,000",
+    "value": "142000",
     "review": false
    },
    {
@@ -11304,6 +13578,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 40 years old",
+    "value": "40",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 1,001 feet above sea level",
     "value": "1001",
@@ -11345,6 +13625,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 5,800 people call this place home",
     "value": "5800",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 48 years old",
+    "value": "48",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $43,000",
+    "value": "43000",
     "review": false
    },
    {
@@ -11392,6 +13684,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $63,000",
+    "value": "63000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 30 feet above sea level",
     "value": "30",
@@ -11433,6 +13737,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 5,700 people call this place home",
     "value": "5700",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $147,000",
+    "value": "147000",
     "review": false
    },
    {
@@ -11480,6 +13796,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 37 years old",
+    "value": "37",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $51,000",
+    "value": "51000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 890 feet above sea level",
     "value": "890",
@@ -11521,6 +13849,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 5,500 people call this place home",
     "value": "5500",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 37 years old",
+    "value": "37",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $116,000",
+    "value": "116000",
     "review": false
    },
    {
@@ -11568,6 +13908,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "income",
+    "text": "Median household income is about $95,000",
+    "value": "95000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 30 feet above sea level",
     "value": "30",
@@ -11609,6 +13955,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 5,300 people call this place home",
     "value": "5300",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 42 years old",
+    "value": "42",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $106,000",
+    "value": "106000",
     "review": false
    },
    {
@@ -11700,6 +14058,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 42 years old",
+    "value": "42",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $52,000",
+    "value": "52000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 128 feet above sea level",
     "value": "128",
@@ -11741,6 +14111,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 5,200 people call this place home",
     "value": "5200",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 42 years old",
+    "value": "42",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $176,000",
+    "value": "176000",
     "review": false
    },
    {
@@ -11844,6 +14226,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 46 years old",
+    "value": "46",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 1,201 feet above sea level",
     "value": "1201",
@@ -11894,6 +14282,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "income",
+    "text": "Median household income is about $75,000",
+    "value": "75000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 151 feet above sea level",
     "value": "151",
@@ -11935,6 +14329,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 5,000 people call this place home",
     "value": "5000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $72,000",
+    "value": "72000",
     "review": false
    },
    {
@@ -11982,6 +14388,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 34 years old",
+    "value": "34",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $91,000",
+    "value": "91000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 105 feet above sea level",
     "value": "105",
@@ -12026,6 +14444,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 37 years old",
+    "value": "37",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $35,000",
+    "value": "35000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 604 feet above sea level",
     "value": "604",
@@ -12061,6 +14491,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 5,000 people call this place home",
     "value": "5000",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 47 years old",
+    "value": "47",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $81,000",
+    "value": "81000",
     "review": false
    },
    {
@@ -12108,6 +14550,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 40 years old",
+    "value": "40",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $68,000",
+    "value": "68000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 443 feet above sea level",
     "value": "443",
@@ -12149,6 +14603,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 4,800 people call this place home",
     "value": "4800",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 42 years old",
+    "value": "42",
     "review": false
    },
    {
@@ -12196,6 +14656,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 40 years old",
+    "value": "40",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $50,000",
+    "value": "50000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 220 feet above sea level",
     "value": "220",
@@ -12240,6 +14712,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 37 years old",
+    "value": "37",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $44,000",
+    "value": "44000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 915 feet above sea level",
     "value": "915",
@@ -12281,6 +14765,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 4,500 people call this place home",
     "value": "4500",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 39 years old",
+    "value": "39",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $164,000",
+    "value": "164000",
     "review": false
    },
    {
@@ -12334,6 +14830,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 41 years old",
+    "value": "41",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $223,000",
+    "value": "223000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 174 feet above sea level",
     "value": "174",
@@ -12375,6 +14883,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 4,300 people call this place home",
     "value": "4300",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 36 years old",
+    "value": "36",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $61,000",
+    "value": "61000",
     "review": false
    },
    {
@@ -12428,6 +14948,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 43 years old",
+    "value": "43",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $50,000",
+    "value": "50000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 633 feet above sea level",
     "value": "633",
@@ -12472,6 +15004,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 39 years old",
+    "value": "39",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $50,000",
+    "value": "50000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 669 feet above sea level",
     "value": "669",
@@ -12507,6 +15051,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 3,700 people call this place home",
     "value": "3700",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 40 years old",
+    "value": "40",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $60,000",
+    "value": "60000",
     "review": false
    },
    {
@@ -12592,6 +15148,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "income",
+    "text": "Median household income is about $37,000",
+    "value": "37000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 748 feet above sea level",
     "value": "748",
@@ -12633,6 +15195,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 3,600 people call this place home",
     "value": "3600",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 47 years old",
+    "value": "47",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $44,000",
+    "value": "44000",
     "review": false
    },
    {
@@ -12680,6 +15254,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 41 years old",
+    "value": "41",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $54,000",
+    "value": "54000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 36 feet above sea level",
     "value": "36",
@@ -12721,6 +15307,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 3,500 people call this place home",
     "value": "3500",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 40 years old",
+    "value": "40",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $121,000",
+    "value": "121000",
     "review": false
    },
    {
@@ -12768,6 +15366,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 39 years old",
+    "value": "39",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 715 feet above sea level",
     "value": "715",
@@ -12809,6 +15413,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 3,400 people call this place home",
     "value": "3400",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 37 years old",
+    "value": "37",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $87,000",
+    "value": "87000",
     "review": false
    },
    {
@@ -12862,6 +15478,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 43 years old",
+    "value": "43",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $50,000",
+    "value": "50000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 128 feet above sea level",
     "value": "128",
@@ -12909,6 +15537,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 3,300 people call this place home",
     "value": "3300",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 45 years old",
+    "value": "45",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $64,000",
+    "value": "64000",
     "review": false
    },
    {
@@ -12962,6 +15602,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 48 years old",
+    "value": "48",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $45,000",
+    "value": "45000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 676 feet above sea level",
     "value": "676",
@@ -13006,6 +15658,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 41 years old",
+    "value": "41",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $42,000",
+    "value": "42000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 965 feet above sea level",
     "value": "965",
@@ -13047,6 +15711,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 3,200 people call this place home",
     "value": "3200",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 42 years old",
+    "value": "42",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $83,000",
+    "value": "83000",
     "review": false
    },
    {
@@ -13100,6 +15776,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 34 years old",
+    "value": "34",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $57,000",
+    "value": "57000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 230 feet above sea level",
     "value": "230",
@@ -13141,6 +15829,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 3,200 people call this place home",
     "value": "3200",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 40 years old",
+    "value": "40",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $66,000",
+    "value": "66000",
     "review": false
    },
    {
@@ -13194,6 +15894,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 40 years old",
+    "value": "40",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $46,000",
+    "value": "46000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 1,129 feet above sea level",
     "value": "1129",
@@ -13235,6 +15947,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 2,900 people call this place home",
     "value": "2900",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $70,000",
+    "value": "70000",
     "review": false
    },
    {
@@ -13282,6 +16006,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 40 years old",
+    "value": "40",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $49,000",
+    "value": "49000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 381 feet above sea level",
     "value": "381",
@@ -13326,6 +16062,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $46,000",
+    "value": "46000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 879 feet above sea level",
     "value": "879",
@@ -13367,6 +16115,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 2,600 people call this place home",
     "value": "2600",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 42 years old",
+    "value": "42",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $75,000",
+    "value": "75000",
     "review": false
    },
    {
@@ -13420,6 +16180,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 42 years old",
+    "value": "42",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $47,000",
+    "value": "47000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 531 feet above sea level",
     "value": "531",
@@ -13464,6 +16236,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 46 years old",
+    "value": "46",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $43,000",
+    "value": "43000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 26 feet above sea level",
     "value": "26",
@@ -13505,6 +16289,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 2,200 people call this place home",
     "value": "2200",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 39 years old",
+    "value": "39",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $52,000",
+    "value": "52000",
     "review": false
    },
    {
@@ -13558,6 +16354,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 42 years old",
+    "value": "42",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $45,000",
+    "value": "45000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 374 feet above sea level",
     "value": "374",
@@ -13599,6 +16407,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 2,100 people call this place home",
     "value": "2100",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 37 years old",
+    "value": "37",
     "review": false
    },
    {
@@ -13652,6 +16466,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 49 years old",
+    "value": "49",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 843 feet above sea level",
     "value": "843",
@@ -13702,6 +16522,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 41 years old",
+    "value": "41",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $47,000",
+    "value": "47000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 1,201 feet above sea level",
     "value": "1201",
@@ -13743,6 +16575,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 1,900 people call this place home",
     "value": "1900",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $43,000",
+    "value": "43000",
     "review": false
    },
    {
@@ -13790,6 +16634,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 45 years old",
+    "value": "45",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $42,000",
+    "value": "42000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 935 feet above sea level",
     "value": "935",
@@ -13834,6 +16690,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 43 years old",
+    "value": "43",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $63,000",
+    "value": "63000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 883 feet above sea level",
     "value": "883",
@@ -13875,6 +16743,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 1,900 people call this place home",
     "value": "1900",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $61,000",
+    "value": "61000",
     "review": false
    },
    {
@@ -13928,6 +16808,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "income",
+    "text": "Median household income is about $49,000",
+    "value": "49000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 948 feet above sea level",
     "value": "948",
@@ -13969,6 +16855,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 1,800 people call this place home",
     "value": "1800",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 40 years old",
+    "value": "40",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $46,000",
+    "value": "46000",
     "review": false
    },
    {
@@ -14016,6 +16914,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 40 years old",
+    "value": "40",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $56,000",
+    "value": "56000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 673 feet above sea level",
     "value": "673",
@@ -14033,7 +16943,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 1,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -14048,6 +16958,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "landmark",
+    "text": "Searles Hill Cemetery is listed on the National Register of Historic Places",
+    "value": "searles hill cemetery",
+    "review": false
+   },
+   {
     "type": "established",
     "text": "First settled in 1751; incorporated in 1786",
     "value": "1751-1786",
@@ -14057,6 +16973,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 1,700 people call this place home",
     "value": "1700",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 37 years old",
+    "value": "37",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $47,000",
+    "value": "47000",
     "review": false
    },
    {
@@ -14104,6 +17032,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 39 years old",
+    "value": "39",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $60,000",
+    "value": "60000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 1,096 feet above sea level",
     "value": "1096",
@@ -14145,6 +17085,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 1,700 people call this place home",
     "value": "1700",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 42 years old",
+    "value": "42",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $53,000",
+    "value": "53000",
     "review": false
    },
    {
@@ -14192,6 +17144,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 39 years old",
+    "value": "39",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $40,000",
+    "value": "40000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 515 feet above sea level",
     "value": "515",
@@ -14233,6 +17197,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 1,700 people call this place home",
     "value": "1700",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 45 years old",
+    "value": "45",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $58,000",
+    "value": "58000",
     "review": false
    },
    {
@@ -14280,6 +17256,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 40 years old",
+    "value": "40",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $57,000",
+    "value": "57000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 299 feet above sea level",
     "value": "299",
@@ -14321,6 +17309,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 1,600 people call this place home",
     "value": "1600",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 42 years old",
+    "value": "42",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $51,000",
+    "value": "51000",
     "review": false
    },
    {
@@ -14368,6 +17368,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 40 years old",
+    "value": "40",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $60,000",
+    "value": "60000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 732 feet above sea level",
     "value": "732",
@@ -14409,6 +17421,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 1,600 people call this place home",
     "value": "1600",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 41 years old",
+    "value": "41",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $59,000",
+    "value": "59000",
     "review": false
    },
    {
@@ -14456,6 +17480,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $40,000",
+    "value": "40000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 902 feet above sea level",
     "value": "902",
@@ -14497,6 +17533,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 1,600 people call this place home",
     "value": "1600",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 42 years old",
+    "value": "42",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $51,000",
+    "value": "51000",
     "review": false
    },
    {
@@ -14544,6 +17592,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 39 years old",
+    "value": "39",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $53,000",
+    "value": "53000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 686 feet above sea level",
     "value": "686",
@@ -14585,6 +17645,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 1,500 people call this place home",
     "value": "1500",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 41 years old",
+    "value": "41",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $47,000",
+    "value": "47000",
     "review": false
    },
    {
@@ -14632,6 +17704,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 45 years old",
+    "value": "45",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $61,000",
+    "value": "61000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 1,056 feet above sea level",
     "value": "1056",
@@ -14676,6 +17760,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 47 years old",
+    "value": "47",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $50,000",
+    "value": "50000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 748 feet above sea level",
     "value": "748",
@@ -14717,6 +17813,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 1,300 people call this place home",
     "value": "1300",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 44 years old",
+    "value": "44",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $120,000",
+    "value": "120000",
     "review": false
    },
    {
@@ -14770,6 +17878,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 42 years old",
+    "value": "42",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $61,000",
+    "value": "61000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 1,145 feet above sea level",
     "value": "1145",
@@ -14820,6 +17940,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $44,000",
+    "value": "44000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 1,014 feet above sea level",
     "value": "1014",
@@ -14864,6 +17996,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 39 years old",
+    "value": "39",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $44,000",
+    "value": "44000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 600 feet above sea level",
     "value": "600",
@@ -14905,6 +18049,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 1,200 people call this place home",
     "value": "1200",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 40 years old",
+    "value": "40",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $53,000",
+    "value": "53000",
     "review": false
    },
    {
@@ -14996,6 +18152,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 43 years old",
+    "value": "43",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $48,000",
+    "value": "48000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 1,079 feet above sea level",
     "value": "1079",
@@ -15040,6 +18208,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 42 years old",
+    "value": "42",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $53,000",
+    "value": "53000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 1,434 feet above sea level",
     "value": "1434",
@@ -15081,6 +18261,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 1,200 people call this place home",
     "value": "1200",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 54 years old",
+    "value": "54",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $49,000",
+    "value": "49000",
     "review": false
    },
    {
@@ -15134,6 +18326,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $47,000",
+    "value": "47000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 965 feet above sea level",
     "value": "965",
@@ -15175,6 +18379,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 1,100 people call this place home",
     "value": "1100",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 44 years old",
+    "value": "44",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $50,000",
+    "value": "50000",
     "review": false
    },
    {
@@ -15222,6 +18438,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $55,000",
+    "value": "55000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 945 feet above sea level",
     "value": "945",
@@ -15266,6 +18494,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 45 years old",
+    "value": "45",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 1,578 feet above sea level",
     "value": "1578",
@@ -15307,6 +18541,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 980 people call this place home",
     "value": "980",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 42 years old",
+    "value": "42",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $49,000",
+    "value": "49000",
     "review": false
    },
    {
@@ -15360,6 +18606,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 41 years old",
+    "value": "41",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $50,000",
+    "value": "50000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 1,368 feet above sea level",
     "value": "1368",
@@ -15401,6 +18659,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 920 people call this place home",
     "value": "920",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $44,000",
+    "value": "44000",
     "review": false
    },
    {
@@ -15448,6 +18718,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 41 years old",
+    "value": "41",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $51,000",
+    "value": "51000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 2,031 feet above sea level",
     "value": "2031",
@@ -15492,6 +18774,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $42,000",
+    "value": "42000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 1,519 feet above sea level",
     "value": "1519",
@@ -15533,6 +18827,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 820 people call this place home",
     "value": "820",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 42 years old",
+    "value": "42",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $59,000",
+    "value": "59000",
     "review": false
    },
    {
@@ -15586,6 +18892,12 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 37 years old",
+    "value": "37",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 2,064 feet above sea level",
     "value": "2064",
@@ -15627,6 +18939,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 780 people call this place home",
     "value": "780",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 41 years old",
+    "value": "41",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $42,000",
+    "value": "42000",
     "review": false
    },
    {
@@ -15674,6 +18998,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 40 years old",
+    "value": "40",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $45,000",
+    "value": "45000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 1,056 feet above sea level",
     "value": "1056",
@@ -15718,6 +19054,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 40 years old",
+    "value": "40",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $50,000",
+    "value": "50000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 928 feet above sea level",
     "value": "928",
@@ -15759,6 +19107,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 720 people call this place home",
     "value": "720",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 39 years old",
+    "value": "39",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $51,000",
+    "value": "51000",
     "review": false
    },
    {
@@ -15812,6 +19172,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 40 years old",
+    "value": "40",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $43,000",
+    "value": "43000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 1,896 feet above sea level",
     "value": "1896",
@@ -15853,6 +19225,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 650 people call this place home",
     "value": "650",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 40 years old",
+    "value": "40",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $41,000",
+    "value": "41000",
     "review": false
    },
    {
@@ -15900,6 +19284,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 42 years old",
+    "value": "42",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $37,000",
+    "value": "37000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 1,677 feet above sea level",
     "value": "1677",
@@ -15941,6 +19337,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 490 people call this place home",
     "value": "490",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 41 years old",
+    "value": "41",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $55,000",
+    "value": "55000",
     "review": false
    },
    {
@@ -15988,6 +19396,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 50 years old",
+    "value": "50",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $50,000",
+    "value": "50000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 840 feet above sea level",
     "value": "840",
@@ -16029,6 +19449,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 470 people call this place home",
     "value": "470",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 41 years old",
+    "value": "41",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $53,000",
+    "value": "53000",
     "review": false
    },
    {
@@ -16076,6 +19508,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 37 years old",
+    "value": "37",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $45,000",
+    "value": "45000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 98 feet above sea level",
     "value": "98",
@@ -16117,6 +19561,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 430 people call this place home",
     "value": "430",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 48 years old",
+    "value": "48",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $60,000",
+    "value": "60000",
     "review": false
    },
    {
@@ -16164,6 +19620,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 48 years old",
+    "value": "48",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $42,000",
+    "value": "42000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 1,467 feet above sea level",
     "value": "1467",
@@ -16205,6 +19673,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 390 people call this place home",
     "value": "390",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 40 years old",
+    "value": "40",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $51,000",
+    "value": "51000",
     "review": false
    },
    {
@@ -16252,6 +19732,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 44 years old",
+    "value": "44",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $38,000",
+    "value": "38000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 1,404 feet above sea level",
     "value": "1404",
@@ -16293,6 +19785,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 250 people call this place home",
     "value": "250",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 38 years old",
+    "value": "38",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $51,000",
+    "value": "51000",
     "review": false
    },
    {
@@ -16346,6 +19850,18 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
+    "type": "age",
+    "text": "The median resident is about 52 years old",
+    "value": "52",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $53,000",
+    "value": "53000",
+    "review": false
+   },
+   {
     "type": "elevation",
     "text": "Sits about 1,631 feet above sea level",
     "value": "1631",
@@ -16387,6 +19903,18 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 120 people call this place home",
     "value": "120",
+    "review": false
+   },
+   {
+    "type": "age",
+    "text": "The median resident is about 41 years old",
+    "value": "41",
+    "review": false
+   },
+   {
+    "type": "income",
+    "text": "Median household income is about $26,000",
+    "value": "26000",
     "review": false
    },
    {

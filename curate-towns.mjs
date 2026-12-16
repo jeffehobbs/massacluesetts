@@ -64,11 +64,11 @@ const approxPop = (pop) => {
 };
 
 // Reveal order: generic -> specific.
-const TYPE_ORDER = ["county", "politics", "established", "population", "elevation", "superlative", "countySeat", "demonym", "namedFor", "etymology", "firsts", "college", "nickname", "motto", "popCulture", "homeOf", "birthplace"];
+const TYPE_ORDER = ["county", "politics", "established", "population", "age", "income", "elevation", "superlative", "landmark", "countySeat", "demonym", "namedFor", "etymology", "firsts", "college", "nickname", "motto", "popCulture", "homeOf", "birthplace"];
 // Rev 7: which specific clues are worth pulling up to slot 3 (most evocative first).
-const FRONTLOAD_PRIORITY = ["popCulture", "firsts", "nickname", "homeOf", "birthplace", "etymology", "college", "namedFor", "motto", "superlative"];
+const FRONTLOAD_PRIORITY = ["popCulture", "firsts", "landmark", "nickname", "homeOf", "birthplace", "etymology", "college", "namedFor", "motto", "superlative"];
 // Clues that come from the article (vs. guaranteed list-page facts).
-const ARTICLE_TYPES = new Set(["established", "elevation", "superlative", "countySeat", "demonym", "namedFor", "etymology", "firsts", "college", "nickname", "motto", "popCulture", "homeOf", "birthplace"]);
+const ARTICLE_TYPES = new Set(["established", "elevation", "superlative", "countySeat", "demonym", "namedFor", "etymology", "firsts", "college", "nickname", "motto", "popCulture", "homeOf", "birthplace", "age", "income", "landmark"]);
 // Clues that need a human eyeball before shipping: lead-paragraph regexes
 // (homeOf, birthplace) and infobox values with known surface noise
 // (nickname/motto: quoted or stacked cells, language-tag leftovers).
@@ -186,6 +186,35 @@ const BIRTHPLACE_EXTRA = {
   "Oxford,_Massachusetts": { text: "Is the birthplace of Clara Barton, founder of the American Red Cross.", value: "Clara Barton" },
 };
 
+// Rev 8: hand-curated National Register landmarks (probe Dec 2026; each name
+// dump-verified against the article's NRHP mentions). One per town; names
+// never contain the town's own name (the rev-6 name filter re-checks anyway).
+const LANDMARKS = {
+  "Lowell,_Massachusetts": "Whistler House",
+  "Lynn,_Massachusetts": "Diamond Historic District",
+  "Fall_River,_Massachusetts": { text: "Battleship Cove, the world's largest historic naval ship exhibit, preserves a fleet of vintage warships.", value: "Battleship Cove" },
+  "Brookline,_Massachusetts": "John Goddard House",
+  "Medford,_Massachusetts": "John Wade House",
+  "Chicopee,_Massachusetts": "Edward Bellamy House",
+  "Everett,_Massachusetts": "Revere Beach Parkway",
+  "Fitchburg,_Massachusetts": "Crocker Field",
+  "Randolph,_Massachusetts": "Jonathan Belcher House",
+  "Reading,_Massachusetts": "Nathaniel Parker Red House",
+  "Mansfield,_Massachusetts": "Fisher–Richardson House",
+  "Stoneham,_Massachusetts": "Old Burying Ground",
+  "Rockland,_Massachusetts": "Grand Army of the Republic Hall",
+  "Westwood,_Massachusetts": "Colburn School",
+  "Easthampton,_Massachusetts": "Emily Williston Memorial Library",
+  "Fairhaven,_Massachusetts": "Oxford School",
+  "Bedford,_Massachusetts": "Two Brothers Rocks–Dudley Road Historic District",
+  "Ipswich,_Massachusetts": "John Whipple House",
+  "Sutton,_Massachusetts": "Blackstone Canal Historic District",
+  "Westminster,_Massachusetts": "Ahijah Wood House",
+  "Dighton,_Massachusetts": "Coram Shipyard Historic District",
+  "Mattapoisett,_Massachusetts": "Ned Point Light",
+  "Phillipston,_Massachusetts": "Searles Hill Cemetery",
+};
+
 // Rev 2 (playtest): the `official` (city/town) and `gov` clue types were
 // removed — both read as arbitrary trivia. Every town lost exactly those
 // two clues, so the floor drops 6 → 4: the three remaining guaranteed list
@@ -202,7 +231,7 @@ const BIRTHPLACE_EXTRA = {
 const MIN_CLUES = 3;
 const MIN_ARTICLE_CLUES = 1;
 // Clues that actually distinguish a town from its county/tier neighbors.
-const SPECIFIC_TYPES = new Set(["countySeat", "demonym", "namedFor", "etymology", "firsts", "college", "nickname", "motto", "popCulture", "homeOf", "birthplace", "superlative"]);
+const SPECIFIC_TYPES = new Set(["countySeat", "demonym", "namedFor", "etymology", "firsts", "college", "nickname", "motto", "popCulture", "homeOf", "birthplace", "superlative", "landmark"]);
 const MAX_CLUE_LEN = 120; // skip over-long values (messy infobox cells)
 
 // Strip alphabetic footnote markers too ("Springfieldian[a]Springfielder").
@@ -250,6 +279,22 @@ function buildClues(muni, rec) {
   else add("established", `Established in ${estYear}.`, estYear);
   const apop = approxPop(muni.pop2020);
   add("population", `Around ${apop.toLocaleString("en-US")} people call this place home.`, apop);
+  // Rev 8: census demographics from the Demographics section (mixed ACS
+  // vintages — the "about" wording carries it; family-income rows rejected).
+  const secText = (rec.lead || []).join(" ") + " " + Object.values(rec.sections || {}).join(" ");
+  const ageM = secText.match(/median age([^.\n]{0,25}?)(\d{2})/i);
+  if (ageM && !/famil/i.test(ageM[1])) {
+    const a = Number(ageM[2]);
+    if (a >= 20 && a <= 65) add("age", `The median resident is about ${a} years old.`, a);
+  }
+  const incM = secText.match(/median (?:household )?income([^.\n]{0,60}?)\$([\d,]{5,})/i);
+  if (incM && !/famil/i.test(incM[1])) {
+    const v = Number(incM[2].replace(/,/g, ""));
+    if (v >= 25000 && v <= 250000) {
+      const rounded = Math.round(v / 1000) * 1000;
+      add("income", `Median household income is about $${(rounded / 1000).toFixed(0)},000.`, rounded);
+    }
+  }
   const elevRaw = infoboxValue(ib, /^elevation/i);
   const elevM = elevRaw && elevRaw.match(/([\d,]+)\s*(?:ft|feet)\b/i);
   if (elevM) add("elevation", `Sits about ${elevM[1]} feet above sea level.`, elevM[1].replace(/,/g, ""));
@@ -328,6 +373,17 @@ function buildClues(muni, rec) {
     const bx = BIRTHPLACE_EXTRA[rec.page];
     if (bx && bx.text.length <= MAX_CLUE_LEN) {
       clues.push({ type: "birthplace", text: clean(bx.text), value: String(bx.value).toLowerCase(), review: false });
+    }
+  }
+
+  // Rev 8: curated NRHP landmark (one per town, hand-picked; the rev-6 name
+  // filter re-checks the text downstream).
+  const lm = LANDMARKS[rec.page];
+  if (lm) {
+    const ltext = typeof lm === "string" ? `${lm} is listed on the National Register of Historic Places.` : lm.text;
+    const lvalue = typeof lm === "string" ? lm : lm.value;
+    if (ltext.length <= MAX_CLUE_LEN) {
+      clues.push({ type: "landmark", text: clean(ltext), value: String(lvalue).toLowerCase(), review: false });
     }
   }
 
@@ -552,6 +608,9 @@ report.push(`\nName-in-clue drops (rev 6): ${nameDrops.length}`);
 for (const d of nameDrops) report.push("  " + d);
 report.push(`\nPolitics clue (rev 7): ${included.filter((t) => t.clues.some((c) => c.type === "politics")).length} / ${included.length} towns`);
 report.push(`Front-loaded best specific clue to slot 3 (rev 7): ${frontLoads} towns`);
+report.push(`Age clue (rev 8): ${included.filter((t) => t.clues.some((c) => c.type === "age")).length} / ${included.length} towns`);
+report.push(`Income clue (rev 8): ${included.filter((t) => t.clues.some((c) => c.type === "income")).length} / ${included.length} towns`);
+report.push(`Landmark clue (rev 8): ${included.filter((t) => t.clues.some((c) => c.type === "landmark")).length} / ${included.length} towns`);
 
 report.push("\nSample towns:");
 const samples = ["Boston", "Worcester", "Lenox", "Nantucket", "Northampton", "Everett"].map((n) => included.find((t) => t.name === n)).filter(Boolean);

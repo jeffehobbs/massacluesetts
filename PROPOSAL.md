@@ -88,6 +88,24 @@ D/R split. (2) Front-loading: each town's most evocative specific clue
 already there — 113 of 351 towns. The reveal ladder is now county →
 politics → best flavor → years → population → elevation → the rest.
 
+**Revision 8 (Dec 2026, playtest feedback):** three new clue types.
+(1) `age` — "The median resident is about 32 years old." — extracted from
+each article's Demographics prose (307/351 towns). (2) `income` —
+"Median household income is about $83,000." — household median rounded to
+the nearest $1,000 (258/351; family-income figures and out-of-range values
+rejected). Caveat: the underlying ACS vintages are mixed (2009–2021), so
+the "about" wording carries the fuzz. (3) `landmark` — 23 hand-curated
+National Register properties ("Whistler House is listed on the National
+Register of Historic Places."; Fall River gets a custom Battleship Cove
+line), chosen from a 63-town candidate dump and skipping anything whose
+name contains the town's own name or whose NRHP status wasn't confirmable.
+A broader landmarks type was considered and mostly skipped: the homeOf and
+firsts types already cover the famous "home to" landmarks, and NRHP prose
+in the corpus is usually counts or See-also pointers rather than named
+properties. Ladder: county → politics → best flavor → years → population →
+age → income → elevation → the rest. Weak count drops 228 → 216 (12
+landmark towns gained their first distinguishing clue).
+
 ---
 
 ## 1. Concept
@@ -169,6 +187,9 @@ own article — richer, but variable).
 | 18 | `college` — institution in the lead | article | 2.6% (9 towns) | "Home to Harvard University." (Cambridge) |
 | 19 | `popCulture` — hand-curated pop-culture tie | article | 3.7% (13 towns) | "The Fig Newton cookie is named after this city." (Newton) |
 | 20 | `politics` — 2024 presidential vote share | external (MEDSL) | 100% | "In the 2024 presidential election, this city voted roughly 77% Democratic and 20% Republican." (Boston) |
+| 21 | `age` — median resident age | article (Demographics) | 87% | "The median resident is about 32 years old." (Springfield) |
+| 22 | `income` — median household income | article (Demographics) | 74% | "Median household income is about $83,000." (Brookline) |
+| 23 | `landmark` — NRHP landmark | curated | 7% | "Whistler House is listed on the National Register of Historic Places." (Lowell) |
 
 † The first crawl found 0 nickname/motto rows — an extractor bug: these live
 in `<td>` full-data rows (Lenox's motto is exactly one), not the `<th>` label
@@ -207,19 +228,21 @@ hand-verified and unflagged.
   across 351). Rev 7 put politics in slot 2: every town now carries its
   2024 presidential vote share — interesting at any position, and sharp
   (the clue value is the exact rounded D/R split, so only identical
-  splits share it). `namedFor`/`demonym`/`nickname`/`motto`/`homeOf` are
+  splits share it). Rev 8 added age and income between population and
+  elevation (307 and 258 towns) and a curated NRHP landmark type (23 towns)
+  that can take the front-loaded slot 3. `namedFor`/`demonym`/`nickname`/`motto`/`homeOf` are
   usually true of exactly one town. Guessing on clue 1 is a 1-in-3 coin
   flip with extra steps; waiting for clue 8 is nearly knowing the answer.
   That gradient is exactly what makes the 5→1 scoring honest.
-- **Honest caveat: most rounds still ride the universal ladder.** Only 123
-  of 351 towns (35%) carry at least one *distinguishing* clue (county seat,
+- **Honest caveat: most rounds still ride the universal ladder.** Only 135
+  of 351 towns (38%) carry at least one *distinguishing* clue (county seat,
   namesake, demonym, nickname, motto, "home to", birthplace, plus the rev-3
-  firsts / college / pop-culture / etymology facts). The other 228 rounds
-  resolve on county → politics → years → population → elevation — still diagnostic, just
-  less flavorful. The curator flags those towns `weak` and the round sampler
-  caps weak rounds at ≤4 per game. The second crawl lifted this rate from
-  26% to 42% via nickname/motto recapture, and rev 3's five new clue types
-  added the rest.
+  firsts / college / pop-culture / etymology facts and the rev-8 curated
+  NRHP landmark). The other 216 rounds resolve on county → politics → years
+  → population → age → income → elevation — still diagnostic, just less
+  flavorful. The curator flags those towns `weak` and the round sampler caps
+  weak rounds at ≤4 per game. (Rev 6's name filter cost ~26 towns their sole
+  distinguishing clue; rev 8's curated landmarks gave 12 of them back.)
 - **Massachusetts flavor is the hook.** 260 of 351 municipalities (74%) run
   **open town meetings** — residents vote on budgets in person, one day a
   year; add the 32 representative-town-meeting towns and every municipality
@@ -344,7 +367,10 @@ like Personal Life's `data.js`; no Wikipedia calls from the client. The
 politics clue builds the same way: `build-politics-data.mjs` aggregates the
 MIT Election Lab's 2024 precinct returns (a pinned Harvard Dataverse file)
 into `politics-data.js`, which the curator folds into `data.js` at build
-time — the browser never sees the 18MB raw file.
+time — the browser never sees the 18MB raw file. Age and income come from
+the curator itself (regexes over each article's Demographics prose), and the
+23 NRHP landmarks are a hand-curated map inside the curator — no new build
+step for either.
 
 **Curation workflow** (mirrors Personal Life's `curate.mjs`):
 
