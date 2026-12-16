@@ -64,11 +64,11 @@ const approxPop = (pop) => {
 };
 
 // Reveal order: generic -> specific.
-const TYPE_ORDER = ["county", "politics", "established", "population", "age", "income", "elevation", "superlative", "landmark", "notable", "countySeat", "demonym", "namedFor", "etymology", "firsts", "college", "nickname", "motto", "popCulture", "homeOf", "birthplace"];
+const TYPE_ORDER = ["county", "politics", "established", "population", "age", "income", "elevation", "superlative", "landmark", "notable", "essence", "countySeat", "demonym", "namedFor", "etymology", "firsts", "college", "nickname", "motto", "popCulture", "homeOf", "birthplace"];
 // Rev 7: which specific clues are worth pulling up to slot 3 (most evocative first).
-const FRONTLOAD_PRIORITY = ["popCulture", "notable", "firsts", "landmark", "nickname", "homeOf", "birthplace", "etymology", "college", "namedFor", "motto", "superlative"];
+const FRONTLOAD_PRIORITY = ["popCulture", "notable", "essence", "firsts", "landmark", "nickname", "homeOf", "birthplace", "etymology", "college", "namedFor", "motto", "superlative"];
 // Clues that come from the article (vs. guaranteed list-page facts).
-const ARTICLE_TYPES = new Set(["established", "elevation", "superlative", "countySeat", "demonym", "namedFor", "etymology", "firsts", "college", "nickname", "motto", "popCulture", "homeOf", "birthplace", "age", "income", "landmark", "notable"]);
+const ARTICLE_TYPES = new Set(["established", "elevation", "superlative", "countySeat", "demonym", "namedFor", "etymology", "firsts", "college", "nickname", "motto", "popCulture", "homeOf", "birthplace", "age", "income", "landmark", "notable", "essence"]);
 // Clues that need a human eyeball before shipping: lead-paragraph regexes
 // (homeOf, birthplace) and infobox values with known surface noise
 // (nickname/motto: quoted or stacked cells, language-tag leftovers).
@@ -388,6 +388,94 @@ for (const [k, v] of Object.entries(NOTABLES_BARE)) {
   (NOTABLES[k] = NOTABLES[k] || []).push(...v);
 }
 
+// Rev 12: hand-curated "essence" one-liners for the driest towns — each a
+// single evocative hook grounded in the article's lead/History prose, phrased
+// so the text never contains the town's own name. Keyed by town name.
+const ESSENCES = {
+  Framingham: { text: "The area's first European settler, John Stone, established a farm on the Sudbury River in 1647.", value: "John Stone" },
+  Braintree: { text: "Several present-day municipalities were carved out of this town's original territory.", value: "town splits" },
+  Andover: { text: "Early settlers here purchased land from a sachem for six pounds of currency and a coat.", value: "land purchase" },
+  Falmouth: { text: "This town hosts the ferry terminal to Martha's Vineyard.", value: "Vineyard ferry" },
+  "North Attleborough": { text: "A French settler established a brass forge here around 1780, launching the local industrial era.", value: "brass forge" },
+  Wareham: { text: "This town is home to the oldest nail manufacturer in the United States.", value: "Tremont Nail" },
+  Winchester: { text: "This is one of the wealthiest municipalities in Massachusetts.", value: "wealthy" },
+  Ludlow: { text: "This town began as Stony Hill Parish before incorporating separately in 1774.", value: "Stony Hill Parish" },
+  Holden: { text: "Founded on All Hallows' Eve in 1741, its town common was donated by John Hancock.", value: "John Hancock" },
+  Sudbury: { text: "This town contributed the most militia during King Philip's War.", value: "King Philip's War" },
+  Hopkinton: { text: "This town is the starting point of the Boston Marathon.", value: "Boston Marathon" },
+  Webster: { text: "Textile pioneer Samuel Slater founded this town and built mills here.", value: "Samuel Slater" },
+  Swansea: { text: "In 1667, a Baptist church fleeing religious intolerance relocated here.", value: "Baptist church" },
+  Westport: { text: "This was the westernmost port in the early Massachusetts Bay Colony.", value: "westernmost port" },
+  Duxbury: { text: "This town may be named after Myles Standish's ancestral home in England.", value: "Myles Standish" },
+  Longmeadow: { text: "Princeton University's neo-Gothic library is made of brownstone quarried here.", value: "brownstone" },
+  Raynham: { text: "This town was founded by the first woman to found a town in America.", value: "Elizabeth Pole" },
+  Uxbridge: { text: "The uncle of President John Adams was the first local minister of the Great Awakening.", value: "John Adams uncle" },
+  Wayland: { text: "The public library here is arguably the first free public library in the state.", value: "first free library" },
+  Kingston: { text: "One of the oldest houses in Massachusetts stands here.", value: "oldest house" },
+  Rehoboth: { text: "This rural community preserves 53 historic sites.", value: "53 historic sites" },
+  Carver: { text: "This town is named for the first governor of Plymouth Colony.", value: "John Carver" },
+  Leicester: { text: "Before colonization, the Nipmuc people knew this area as Towtaid.", value: "Towtaid" },
+  Brewster: { text: "This town is named after a Mayflower Pilgrim elder.", value: "Mayflower elder" },
+  Ware: { text: "This area was once called 'Manor of Peace'.", value: "Manor of Peace" },
+  Salisbury: { text: "This beach town was laid out defensively, with a garrison house and night watch.", value: "defensive layout" },
+  Southwick: { text: "Early settlers nicknamed this area 'Poverty Plains' because the land seemed infertile.", value: "Poverty Plains" },
+  Blackstone: { text: "Named after William Blaxton, the first European settler of Boston and Rhode Island.", value: "William Blaxton" },
+  Freetown: { text: "This land was purchased from the Wampanoag for 20 coats, 2 rugs, and two yards of broadcloth.", value: "Wampanoag purchase" },
+  Townsend: { text: "Named after Charles Townshend, an English statesman who opposed the Tories.", value: "Charles Townshend" },
+  Lancaster: { text: "Incorporated in 1653, this is the oldest town in Worcester County.", value: "oldest Worcester County town" },
+  Cohasset: { text: "This town's name comes from the Massachusett word 'Conahasset'.", value: "Conahasset" },
+  Monson: { text: "This was the site of the first house built between Springfield and Brookfield.", value: "first house" },
+  Harvard: { text: "The land here was purchased from Nashaway sachems Sholan and his nephew Tahanto.", value: "Sholan and Tahanto" },
+  Orleans: { text: "This town was named in honor of France's support during the American Revolution.", value: "French alliance" },
+  Mendon: { text: "This town is part of the Blackstone River Valley, an early center of the Industrial Revolution.", value: "Industrial Revolution corridor" },
+  Rowley: { text: "This town was first known as Rogers Plantation.", value: "Rogers Plantation" },
+  Hopedale: { text: "This town originated as a Christian utopian community.", value: "utopian community" },
+  Eastham: { text: "This was the site of the Pilgrims' first encounter with the Nauset people.", value: "First Encounter Beach" },
+  Barre: { text: "This town was incorporated as Hutchinson in 1774 before taking its current name.", value: "Hutchinson" },
+  Marion: { text: "This coastal town was once known for its many sea captains and sailors.", value: "sea captains" },
+  Hadley: { text: "Before it was renamed, this area was known as Norwottuck.", value: "Norwottuck" },
+  Warren: { text: "Named for a Revolutionary War general who fell at Bunker Hill.", value: "Bunker Hill general" },
+  Avon: { text: "This land was once part of the largest town in New England.", value: "Dorchester New Grant" },
+  Hubbardston: { text: "A colonial official promised to supply the glass for this town's meetinghouse.", value: "meetinghouse glass" },
+  Ashby: { text: "This is the least populous municipality in Middlesex County.", value: "least populous Middlesex" },
+  Berlin: { text: "This town is named for a German city but stresses the first syllable.", value: "pronunciation" },
+  Plympton: { text: "Deborah Sampson, who fought in the Revolution disguised as a man, was born here.", value: "Deborah Sampson" },
+  Northfield: { text: "Before colonization, this area was home to the Nashaway Nipmuc and Sokoki Abenaki.", value: "Nashaway and Sokoki" },
+  Holland: { text: "This town is named for a British statesman who backed American independence.", value: "Lord Holland" },
+  Hinsdale: { text: "This town was first incorporated under the name Partridgefield.", value: "Partridgefield" },
+  Shelburne: { text: "This town honors an Irish-born British politician who became prime minister.", value: "Prime Minister namesake" },
+  Leverett: { text: "The New England Peace Pagoda, a Buddhist stupa, stands in this town.", value: "Peace Pagoda" },
+  Oakham: { text: "One village here developed around a natural iron spring.", value: "Coldbrook iron spring" },
+  Buckland: { text: "Mary Lyon, founder of Mount Holyoke, was born in this town.", value: "Mary Lyon" },
+  Shutesbury: { text: "This town was once known as 'Road Town' before taking its current name.", value: "Road Town" },
+  Erving: { text: "This town was nearly the last unincorporated land in Massachusetts.", value: "last unincorporated" },
+  Lee: { text: "Before it was renamed, the area here was known as Dodgetown.", value: "Dodgetown" },
+  Hampden: { text: "This area was once known as Springfield Mountain.", value: "Springfield Mountain" },
+  Westhampton: { text: "The first minister here was the brother of American spy Nathan Hale.", value: "Nathan Hale brother" },
+  Colrain: { text: "For over a century, official maps spelled this town's name with an extra 'e'.", value: "extra-e spelling" },
+  Granville: { text: "A famous resident, Oliver Phelps, purchased 6 million acres in western New York.", value: "Oliver Phelps" },
+  Egremont: { text: "This town was first settled in 1722 by Dutch settlers from New York.", value: "Dutch settlers" },
+  Chester: { text: "This town was first incorporated under the name Murrayfield.", value: "Murrayfield" },
+  Chilmark: { text: "This was the first town to separate from the island's two original towns.", value: "first separate town" },
+  Petersham: { text: "This town was the site of the second battle of Shays' Rebellion.", value: "Shays' Rebellion battle" },
+  Monterey: { text: "This town was named to commemorate a battle in the Mexican-American War.", value: "Mexican-American War namesake" },
+  "New Braintree": { text: "People lived here for at least 9,000 years before European settlement.", value: "9,000 years" },
+  Windsor: { text: "This town was first named 'Gageborough' for a British general, then renamed.", value: "Gageborough" },
+  Montgomery: { text: "This town honors a general who fell trying to capture Quebec City.", value: "General Richard Montgomery" },
+  Warwick: { text: "This area was initially called 'Gardner's Canada'.", value: "Gardner's Canada" },
+  Hancock: { text: "This town's Shaker Village is famous for its Round Stone Barn.", value: "Shaker Round Barn" },
+  Leyden: { text: "This town is named for the Dutch city where the Pilgrims found refuge.", value: "Leiden Pilgrim refuge" },
+  Heath: { text: "A Pre-Columbian stone circle, Burnt Hill, stands in this town.", value: "Burnt Hill Stone Circle" },
+  Savoy: { text: "This town was originally called 'New Seconk' by its settlers.", value: "New Seconk" },
+  Tolland: { text: "This is the smallest town in Hampden County by population.", value: "smallest Hampden County" },
+  Aquinnah: { text: "From 1870 to 1997, this town was incorporated as Gay Head.", value: "Gay Head" },
+  Rowe: { text: "This town was once named 'Myrifield', from the Greek word for 'thousand'.", value: "Myrifield" },
+  Hawley: { text: "This town was called the 'Hatfield Reserve' before its 1792 incorporation.", value: "Hatfield Reserve" },
+  "New Ashford": { text: "For a few years after 1916, this town cast the first vote in US presidential elections.", value: "first presidential vote" },
+  Monroe: { text: "This is the second-smallest town by population in Massachusetts.", value: "second-smallest in Commonwealth" },
+  Gosnold: { text: "This is the least populous town in Massachusetts.", value: "least populous in Massachusetts" },
+};
+
 // Rev 2 (playtest): the `official` (city/town) and `gov` clue types were
 // removed — both read as arbitrary trivia. Every town lost exactly those
 // two clues, so the floor drops 6 → 4: the three remaining guaranteed list
@@ -404,7 +492,7 @@ for (const [k, v] of Object.entries(NOTABLES_BARE)) {
 const MIN_CLUES = 3;
 const MIN_ARTICLE_CLUES = 1;
 // Clues that actually distinguish a town from its county/tier neighbors.
-const SPECIFIC_TYPES = new Set(["countySeat", "demonym", "namedFor", "etymology", "firsts", "college", "nickname", "motto", "popCulture", "homeOf", "birthplace", "superlative", "landmark", "notable"]);
+const SPECIFIC_TYPES = new Set(["countySeat", "demonym", "namedFor", "etymology", "firsts", "college", "nickname", "motto", "popCulture", "homeOf", "birthplace", "superlative", "landmark", "notable", "essence"]);
 const MAX_CLUE_LEN = 120; // skip over-long values (messy infobox cells)
 
 // Strip alphabetic footnote markers too ("Springfieldian[a]Springfielder").
@@ -558,6 +646,13 @@ function buildClues(muni, rec) {
     if (ltext.length <= MAX_CLUE_LEN) {
       clues.push({ type: "landmark", text: clean(ltext), value: String(lvalue).toLowerCase(), review: false });
     }
+  }
+
+  // Rev 12: hand-curated essence one-liners for the driest towns. Map-based
+  // guard (order-independent): only fire when the town has no notable clue.
+  const es = ESSENCES[muni.name];
+  if (es && !NOTABLES[muni.name] && es.text.length <= MAX_CLUE_LEN) {
+    clues.push({ type: "essence", text: clean(es.text), value: String(es.value).toLowerCase(), review: false });
   }
 
   // Rev 10: curated notable-people clues (hand-picked from the article's
@@ -806,6 +901,9 @@ report.push(`Landmark clue (rev 8): ${included.filter((t) => t.clues.some((c) =>
 const notableTowns = included.filter((t) => t.clues.some((c) => c.type === "notable"));
 report.push(`Notable-people clues (rev 10–11): ${notableTowns.length} / ${included.length} towns`);
 report.push("  " + notableTowns.map((t) => t.name).join(", "));
+const essenceTowns = included.filter((t) => t.clues.some((c) => c.type === "essence"));
+report.push(`Essence one-liners (rev 12): ${essenceTowns.length} / ${included.length} towns`);
+report.push("  " + essenceTowns.map((t) => t.name).join(", "));
 
 report.push("\nSample towns:");
 const samples = ["Boston", "Worcester", "Lenox", "Nantucket", "Northampton", "Everett"].map((n) => included.find((t) => t.name === n)).filter(Boolean);

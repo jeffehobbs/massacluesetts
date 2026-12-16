@@ -156,6 +156,21 @@ framing). Weak towns drop 170 → 124; slot-3 front-loaded gems rise 172 → 218
 The remaining 124 ladder-riders have thin or obscure Notable material, so
 this is the point of diminishing returns for the type.
 
+**Revision 12 (Dec 2026, playtest feedback):** Rev 11 bottomed out the
+Notable-people vein, but 124 towns still rode the universal ladder. Rev 12
+hand-writes an `essence` one-liner for each — a single evocative fact from
+the article's History/lead prose: a founding story, a former name, a
+geographic superlative, a local landmark. Gosnold gets "This is the least
+populous town in Massachusetts"; Hancock gets "This town's Shaker Village is
+famous for its Round Stone Barn"; New Ashford gets "For a few years after
+1916, this town cast the first vote in US presidential elections." 82 of the
+124 dry towns got a hook; 42 were skipped as too dry, garbled, or because
+the only fact tangled with the town's own name. The name-filter rule still
+applies — a hook can't contain its town's name even inside a longer word
+(Colrain's old "Colraine" spelling is described, not quoted). Weak towns
+drop 124 → 42; slot-3 front-loaded gems rise 218 → 300. With only 42 weak
+towns left (12%), the universal ladder is now the exception, not the rule.
+
 ---
 
 ## 1. Concept
@@ -241,6 +256,7 @@ own article — richer, but variable).
 | 22 | `income` — median household income | article (Demographics) | 74% | "Median household income is about $83,000." (Brookline) |
 | 23 | `landmark` — NRHP landmark | curated | 7% | "Whistler House is listed on the National Register of Historic Places." (Lowell) |
 | 24 | `notable` — notable person | curated | 24% (86 towns) | "Josh D'Amaro, the CEO of The Walt Disney Company, is from here." (Medfield) |
+| 25 | `essence` — hand-curated one-liner | curated | 23% (82 towns) | "This is the least populous town in Massachusetts." (Gosnold) |
 
 † The first crawl found 0 nickname/motto rows — an extractor bug: these live
 in `<td>` full-data rows (Lenox's motto is exactly one), not the `<th>` label
@@ -285,18 +301,19 @@ hand-verified and unflagged.
   usually true of exactly one town. Guessing on clue 1 is a 1-in-3 coin
   flip with extra steps; waiting for clue 8 is nearly knowing the answer.
   That gradient is exactly what makes the 5→1 scoring honest.
-- **Honest caveat: most rounds still ride the universal ladder.** Only 227
-  of 351 towns (65%) carry at least one *distinguishing* clue (county seat,
-  namesake, demonym, nickname, motto, "home to", birthplace, plus the rev-3
-  firsts / college / pop-culture / etymology facts, the rev-8 curated NRHP
-  landmark, and the rev-10/11 curated notable people). The other 124 rounds
-  resolve on county → politics → years → population → age → income →
-  elevation — still diagnostic, just less flavorful. The curator flags those
-  towns `weak` and the round sampler caps weak rounds at ≤4 per game. (Rev
-  6's name filter cost ~26 towns their sole distinguishing clue; rev 8's
-  curated landmarks gave 12 of them back, rev 9's censored rewrites gave 6
-  more, rev 10's notable-people clues gave 40 more, and rev 11's bare-list
-  associations gave 46 more.)
+- **Honest caveat: a thin tail still rides the universal ladder.** 309
+  of 351 towns (88%) now carry at least one *distinguishing* clue (county
+  seat, namesake, demonym, nickname, motto, "home to", birthplace, plus the
+  rev-3 firsts / college / pop-culture / etymology facts, the rev-8 curated
+  NRHP landmark, the rev-10/11 curated notable people, and the rev-12
+  curated essence one-liners). The other 42 rounds resolve on county →
+  politics → years → population → age → income → elevation — still
+  diagnostic, just less flavorful. The curator flags those towns `weak` and
+  the round sampler caps weak rounds at ≤4 per game. (Rev 6's name filter
+  cost ~26 towns their sole distinguishing clue; rev 8's curated landmarks
+  gave 12 of them back, rev 9's censored rewrites gave 6 more, rev 10's
+  notable-people clues gave 40 more, rev 11's bare-list associations gave 46
+  more, and rev 12's essence one-liners gave 82 more.)
 - **Massachusetts flavor is the hook.** 260 of 351 municipalities (74%) run
   **open town meetings** — residents vote on budgets in person, one day a
   year; add the 32 representative-town-meeting towns and every municipality
@@ -423,8 +440,8 @@ MIT Election Lab's 2024 precinct returns (a pinned Harvard Dataverse file)
 into `politics-data.js`, which the curator folds into `data.js` at build
 time — the browser never sees the 18MB raw file. Age and income come from
 the curator itself (regexes over each article's Demographics prose), and the
-23 NRHP landmarks and the 86-town notable-people map are hand-curated
-inside the curator — no new build step for either.
+23 NRHP landmarks, the 86-town notable-people map, and the 82-town essence
+map are hand-curated inside the curator — no new build step for any of them.
 
 **Curation workflow** (mirrors Personal Life's `curate.mjs`):
 

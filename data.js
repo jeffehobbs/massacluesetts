@@ -847,7 +847,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 6,
   "gov": "Mayor-Council",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -859,6 +859,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this city voted roughly 70% Democratic and 28% Republican",
     "value": "70-28",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "The area's first European settler, John Stone, established a farm on the Sudbury River in 1647",
+    "value": "john stone",
     "review": false
    },
    {
@@ -2571,7 +2577,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 5,
   "gov": "Mayor-Council",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -2583,6 +2589,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this city voted roughly 52% Democratic and 46% Republican",
     "value": "52-46",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "Several present-day municipalities were carved out of this town's original territory",
+    "value": "town splits",
     "review": false
    },
    {
@@ -2807,7 +2819,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 5,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -2819,6 +2831,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 65% Democratic and 33% Republican",
     "value": "65-33",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "Early settlers here purchased land from a sachem for six pounds of currency and a coat",
+    "value": "land purchase",
     "review": false
    },
    {
@@ -3291,7 +3309,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 5,
   "gov": "Representative town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -3303,6 +3321,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 63% Democratic and 36% Republican",
     "value": "63-36",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This town hosts the ferry terminal to Martha's Vineyard",
+    "value": "vineyard ferry",
     "review": false
    },
    {
@@ -3583,7 +3607,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 5,
   "gov": "Manager-Council",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -3595,6 +3619,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this city voted roughly 53% Democratic and 45% Republican",
     "value": "53-45",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "A French settler established a brass forge here around 1780, launching the local industrial era",
+    "value": "brass forge",
     "review": false
    },
    {
@@ -5381,7 +5411,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 5,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -5393,6 +5423,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town was essentially tied — roughly 50% Democratic and 48% Republican",
     "value": "50-48",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This town is home to the oldest nail manufacturer in the United States",
+    "value": "tremont nail",
     "review": false
    },
    {
@@ -5505,7 +5541,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 5,
   "gov": "Representative town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -5517,6 +5553,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 70% Democratic and 28% Republican",
     "value": "70-28",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This is one of the wealthiest municipalities in Massachusetts",
+    "value": "wealthy",
     "review": false
    },
    {
@@ -5673,7 +5715,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 5,
   "gov": "Representative town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -5685,6 +5727,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 45% Democratic and 53% Republican",
     "value": "45-53",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This town began as Stony Hill Parish before incorporating separately in 1774",
+    "value": "stony hill parish",
     "review": false
    },
    {
@@ -5959,7 +6007,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -5971,6 +6019,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 56% Democratic and 42% Republican",
     "value": "56-42",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "Founded on All Hallows' Eve in 1741, its town common was donated by John Hancock",
+    "value": "john hancock",
     "review": false
    },
    {
@@ -6257,7 +6311,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -6269,6 +6323,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 75% Democratic and 23% Republican",
     "value": "75-23",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This town contributed the most militia during King Philip's War",
+    "value": "king philip's war",
     "review": false
    },
    {
@@ -6369,7 +6429,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -6381,6 +6441,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 67% Democratic and 31% Republican",
     "value": "67-31",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This town is the starting point of the Boston Marathon",
+    "value": "boston marathon",
     "review": false
    },
    {
@@ -6933,7 +6999,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -6945,6 +7011,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 45% Democratic and 53% Republican",
     "value": "45-53",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "Textile pioneer Samuel Slater founded this town and built mills here",
+    "value": "samuel slater",
     "review": false
    },
    {
@@ -7163,7 +7235,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -7175,6 +7247,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 43% Democratic and 56% Republican",
     "value": "43-56",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "In 1667, a Baptist church fleeing religious intolerance relocated here",
+    "value": "baptist church",
     "review": false
    },
    {
@@ -7443,7 +7521,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -7455,6 +7533,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 46% Democratic and 53% Republican",
     "value": "46-53",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This was the westernmost port in the early Massachusetts Bay Colony",
+    "value": "westernmost port",
     "review": false
    },
    {
@@ -7679,7 +7763,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -7691,6 +7775,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 60% Democratic and 38% Republican",
     "value": "60-38",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This town may be named after Myles Standish's ancestral home in England",
+    "value": "myles standish",
     "review": false
    },
    {
@@ -7797,7 +7887,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -7809,6 +7899,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 62% Democratic and 36% Republican",
     "value": "62-36",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "Princeton University's neo-Gothic library is made of brownstone quarried here",
+    "value": "brownstone",
     "review": false
    },
    {
@@ -8145,7 +8241,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -8157,6 +8253,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 45% Democratic and 53% Republican",
     "value": "45-53",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This town was founded by the first woman to found a town in America",
+    "value": "elizabeth pole",
     "review": false
    },
    {
@@ -8791,7 +8893,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -8803,6 +8905,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 47% Democratic and 51% Republican",
     "value": "47-51",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "The uncle of President John Adams was the first local minister of the Great Awakening",
+    "value": "john adams uncle",
     "review": false
    },
    {
@@ -8835,7 +8943,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -8847,6 +8955,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 78% Democratic and 20% Republican",
     "value": "78-20",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "The public library here is arguably the first free public library in the state",
+    "value": "first free library",
     "review": false
    },
    {
@@ -9021,7 +9135,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -9033,6 +9147,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town was essentially tied — roughly 49% Democratic and 49% Republican",
     "value": "49-49",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "One of the oldest houses in Massachusetts stands here",
+    "value": "oldest house",
     "review": false
    },
    {
@@ -9493,7 +9613,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -9505,6 +9625,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 43% Democratic and 56% Republican",
     "value": "43-56",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This rural community preserves 53 historic sites",
+    "value": "53 historic sites",
     "review": false
    },
    {
@@ -10077,7 +10203,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -10089,6 +10215,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 43% Democratic and 56% Republican",
     "value": "43-56",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This town is named for the first governor of Plymouth Colony",
+    "value": "john carver",
     "review": false
    },
    {
@@ -10413,7 +10545,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -10425,6 +10557,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 45% Democratic and 53% Republican",
     "value": "45-53",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "Before colonization, the Nipmuc people knew this area as Towtaid",
+    "value": "towtaid",
     "review": false
    },
    {
@@ -10767,7 +10905,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -10779,6 +10917,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 66% Democratic and 32% Republican",
     "value": "66-32",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This town is named after a Mayflower Pilgrim elder",
+    "value": "mayflower elder",
     "review": false
    },
    {
@@ -10947,7 +11091,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 4,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -10959,6 +11103,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 45% Democratic and 53% Republican",
     "value": "45-53",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This area was once called 'Manor of Peace'",
+    "value": "manor of peace",
     "review": false
    },
    {
@@ -11245,7 +11395,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -11257,6 +11407,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town was essentially tied — roughly 49% Democratic and 50% Republican",
     "value": "49-50",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This beach town was laid out defensively, with a garrison house and night watch",
+    "value": "defensive layout",
     "review": false
    },
    {
@@ -11301,7 +11457,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -11313,6 +11469,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 39% Democratic and 59% Republican",
     "value": "39-59",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "Early settlers nicknamed this area 'Poverty Plains' because the land seemed infertile",
+    "value": "poverty plains",
     "review": false
    },
    {
@@ -11357,7 +11519,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -11369,6 +11531,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 44% Democratic and 54% Republican",
     "value": "44-54",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "Named after William Blaxton, the first European settler of Boston and Rhode Island",
+    "value": "william blaxton",
     "review": false
    },
    {
@@ -11413,7 +11581,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -11425,6 +11593,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 41% Democratic and 58% Republican",
     "value": "41-58",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This land was purchased from the Wampanoag for 20 coats, 2 rugs, and two yards of broadcloth",
+    "value": "wampanoag purchase",
     "review": false
    },
    {
@@ -11469,7 +11643,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -11481,6 +11655,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 46% Democratic and 52% Republican",
     "value": "46-52",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "Named after Charles Townshend, an English statesman who opposed the Tories",
+    "value": "charles townshend",
     "review": false
    },
    {
@@ -11891,7 +12071,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -11903,6 +12083,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 55% Democratic and 43% Republican",
     "value": "55-43",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "Incorporated in 1653, this is the oldest town in Worcester County",
+    "value": "oldest worcester county town",
     "review": false
    },
    {
@@ -11947,7 +12133,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -11959,6 +12145,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 65% Democratic and 32% Republican",
     "value": "65-32",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This town's name comes from the Massachusett word 'Conahasset'",
+    "value": "conahasset",
     "review": false
    },
    {
@@ -12177,7 +12369,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -12189,6 +12381,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 44% Democratic and 54% Republican",
     "value": "44-54",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This was the site of the first house built between Springfield and Brookfield",
+    "value": "first house",
     "review": false
    },
    {
@@ -13091,7 +13289,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -13103,6 +13301,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 75% Democratic and 23% Republican",
     "value": "75-23",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "The land here was purchased from Nashaway sachems Sholan and his nephew Tahanto",
+    "value": "sholan and tahanto",
     "review": false
    },
    {
@@ -13675,7 +13879,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -13687,6 +13891,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 68% Democratic and 30% Republican",
     "value": "68-30",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This town was named in honor of France's support during the American Revolution",
+    "value": "french alliance",
     "review": false
    },
    {
@@ -13731,7 +13941,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -13743,6 +13953,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town was essentially tied — roughly 50% Democratic and 48% Republican",
     "value": "50-48",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This town is part of the Blackstone River Valley, an early center of the Industrial Revolution",
+    "value": "industrial revolution corridor",
     "review": false
    },
    {
@@ -13843,7 +14059,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -13855,6 +14071,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 51% Democratic and 47% Republican",
     "value": "51-47",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This town was first known as Rogers Plantation",
+    "value": "rogers plantation",
     "review": false
    },
    {
@@ -13955,7 +14177,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -13967,6 +14189,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 58% Democratic and 40% Republican",
     "value": "58-40",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This town originated as a Christian utopian community",
+    "value": "utopian community",
     "review": false
    },
    {
@@ -14073,7 +14301,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -14085,6 +14313,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 67% Democratic and 31% Republican",
     "value": "67-31",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "Before it was renamed, the area here was known as Dodgetown",
+    "value": "dodgetown",
     "review": false
    },
    {
@@ -14123,7 +14357,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -14135,6 +14369,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 70% Democratic and 28% Republican",
     "value": "70-28",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This was the site of the Pilgrims' first encounter with the Nauset people",
+    "value": "first encounter beach",
     "review": false
    },
    {
@@ -14309,7 +14549,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -14321,6 +14561,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 46% Democratic and 53% Republican",
     "value": "46-53",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This town was incorporated as Hutchinson in 1774 before taking its current name",
+    "value": "hutchinson",
     "review": false
    },
    {
@@ -14483,7 +14729,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -14495,6 +14741,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 62% Democratic and 36% Republican",
     "value": "62-36",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This coastal town was once known for its many sea captains and sailors",
+    "value": "sea captains",
     "review": false
    },
    {
@@ -14589,7 +14841,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 3,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -14601,6 +14853,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 68% Democratic and 29% Republican",
     "value": "68-29",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "Before it was renamed, this area was known as Norwottuck",
+    "value": "norwottuck",
     "review": false
    },
    {
@@ -14999,7 +15257,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 2,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -15011,6 +15269,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 41% Democratic and 57% Republican",
     "value": "41-57",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "Named for a Revolutionary War general who fell at Bunker Hill",
+    "value": "bunker hill general",
     "review": false
    },
    {
@@ -15055,7 +15319,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 2,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "politics",
@@ -15067,6 +15331,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "established",
     "text": "First settled in 1741; incorporated in 1878",
     "value": "1741-1878",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This area was once known as Springfield Mountain",
+    "value": "springfield mountain",
     "review": false
    },
    {
@@ -15217,7 +15487,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 2,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -15229,6 +15499,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 54% Democratic and 44% Republican",
     "value": "54-44",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This land was once part of the largest town in New England",
+    "value": "dorchester new grant",
     "review": false
    },
    {
@@ -15447,7 +15723,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 2,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -15459,6 +15735,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 43% Democratic and 55% Republican",
     "value": "43-55",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "A colonial official promised to supply the glass for this town's meetinghouse",
+    "value": "meetinghouse glass",
     "review": false
    },
    {
@@ -16305,7 +16587,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 2,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -16317,6 +16599,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 47% Democratic and 51% Republican",
     "value": "47-51",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This is the least populous municipality in Middlesex County",
+    "value": "least populous middlesex",
     "review": false
    },
    {
@@ -16423,7 +16711,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 2,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -16435,6 +16723,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 58% Democratic and 39% Republican",
     "value": "58-39",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This town is named for a German city but stresses the first syllable",
+    "value": "pronunciation",
     "review": false
    },
    {
@@ -16541,7 +16835,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 2,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -16553,6 +16847,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 44% Democratic and 54% Republican",
     "value": "44-54",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "Deborah Sampson, who fought in the Revolution disguised as a man, was born here",
+    "value": "deborah sampson",
     "review": false
    },
    {
@@ -16597,7 +16897,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 2,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -16609,6 +16909,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 61% Democratic and 36% Republican",
     "value": "61-36",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "Before colonization, this area was home to the Nashaway Nipmuc and Sokoki Abenaki",
+    "value": "nashaway and sokoki",
     "review": false
    },
    {
@@ -16715,7 +17021,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 2,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -16727,6 +17033,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 42% Democratic and 56% Republican",
     "value": "42-56",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This town is named for a British statesman who backed American independence",
+    "value": "lord holland",
     "review": false
    },
    {
@@ -17193,7 +17505,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 1,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -17205,6 +17517,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 59% Democratic and 39% Republican",
     "value": "59-39",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This town was first incorporated under the name Partridgefield",
+    "value": "partridgefield",
     "review": false
    },
    {
@@ -17249,7 +17567,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 1,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -17261,6 +17579,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 75% Democratic and 21% Republican",
     "value": "75-21",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This town honors an Irish-born British politician who became prime minister",
+    "value": "prime minister namesake",
     "review": false
    },
    {
@@ -17305,7 +17629,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 1,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -17317,6 +17641,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 83% Democratic and 12% Republican",
     "value": "83-12",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "The New England Peace Pagoda, a Buddhist stupa, stands in this town",
+    "value": "peace pagoda",
     "review": false
    },
    {
@@ -17361,7 +17691,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 1,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -17373,6 +17703,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 41% Democratic and 57% Republican",
     "value": "41-57",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "One village here developed around a natural iron spring",
+    "value": "coldbrook iron spring",
     "review": false
    },
    {
@@ -17473,7 +17809,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 1,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -17485,6 +17821,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 71% Democratic and 26% Republican",
     "value": "71-26",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "Mary Lyon, founder of Mount Holyoke, was born in this town",
+    "value": "mary lyon",
     "review": false
    },
    {
@@ -17653,7 +17995,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 1,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -17665,6 +18007,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 83% Democratic and 14% Republican",
     "value": "83-14",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This town was once known as 'Road Town' before taking its current name",
+    "value": "road town",
     "review": false
    },
    {
@@ -17777,7 +18125,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 1,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -17789,6 +18137,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 52% Democratic and 45% Republican",
     "value": "52-45",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This town was nearly the last unincorporated land in Massachusetts",
+    "value": "last unincorporated",
     "review": false
    },
    {
@@ -18007,7 +18361,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 1,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -18019,6 +18373,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 62% Democratic and 35% Republican",
     "value": "62-35",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "The first minister here was the brother of American spy Nathan Hale",
+    "value": "nathan hale brother",
     "review": false
    },
    {
@@ -18119,7 +18479,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 1,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -18131,6 +18491,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 62% Democratic and 35% Republican",
     "value": "62-35",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "For over a century, official maps spelled this town's name with an extra 'e'",
+    "value": "extra-e spelling",
     "review": false
    },
    {
@@ -18237,7 +18603,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 1,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -18249,6 +18615,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 37% Democratic and 61% Republican",
     "value": "37-61",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "A famous resident, Oliver Phelps, purchased 6 million acres in western New York",
+    "value": "oliver phelps",
     "review": false
    },
    {
@@ -18411,7 +18783,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 1,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -18423,6 +18795,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 79% Democratic and 19% Republican",
     "value": "79-19",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This town was first settled in 1722 by Dutch settlers from New York",
+    "value": "dutch settlers",
     "review": false
    },
    {
@@ -18647,7 +19025,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 1,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -18659,6 +19037,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 39% Democratic and 58% Republican",
     "value": "39-58",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This town was first incorporated under the name Murrayfield",
+    "value": "murrayfield",
     "review": false
    },
    {
@@ -18765,7 +19149,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 1,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -18777,6 +19161,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 84% Democratic and 13% Republican",
     "value": "84-13",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This was the first town to separate from the island's two original towns",
+    "value": "first separate town",
     "review": false
    },
    {
@@ -18809,7 +19199,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 1,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -18821,6 +19211,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 58% Democratic and 39% Republican",
     "value": "58-39",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This town was the site of the second battle of Shays' Rebellion",
+    "value": "shays' rebellion battle",
     "review": false
    },
    {
@@ -19039,7 +19435,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 1,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -19051,6 +19447,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 81% Democratic and 16% Republican",
     "value": "81-16",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This town was named to commemorate a battle in the Mexican-American War",
+    "value": "mexican-american war namesake",
     "review": false
    },
    {
@@ -19095,7 +19497,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 0,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -19107,6 +19509,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 46% Democratic and 52% Republican",
     "value": "46-52",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "People lived here for at least 9,000 years before European settlement",
+    "value": "9,000 years",
     "review": false
    },
    {
@@ -19381,7 +19789,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 0,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -19393,6 +19801,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 61% Democratic and 37% Republican",
     "value": "61-37",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This town was first named 'Gageborough' for a British general, then renamed",
+    "value": "gageborough",
     "review": false
    },
    {
@@ -19499,7 +19913,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 0,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -19511,6 +19925,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 43% Democratic and 55% Republican",
     "value": "43-55",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This town honors a general who fell trying to capture Quebec City",
+    "value": "general richard montgomery",
     "review": false
    },
    {
@@ -19611,7 +20031,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 0,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -19623,6 +20043,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 61% Democratic and 35% Republican",
     "value": "61-35",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This area was initially called 'Gardner's Canada'",
+    "value": "gardner's canada",
     "review": false
    },
    {
@@ -19667,7 +20093,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 0,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -19679,6 +20105,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 51% Democratic and 47% Republican",
     "value": "51-47",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This town's Shaker Village is famous for its Round Stone Barn",
+    "value": "shaker round barn",
     "review": false
    },
    {
@@ -19723,7 +20155,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 0,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -19735,6 +20167,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 64% Democratic and 32% Republican",
     "value": "64-32",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This town is named for the Dutch city where the Pilgrims found refuge",
+    "value": "leiden pilgrim refuge",
     "review": false
    },
    {
@@ -19779,7 +20217,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 0,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -19791,6 +20229,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 60% Democratic and 38% Republican",
     "value": "60-38",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "A Pre-Columbian stone circle, Burnt Hill, stands in this town",
+    "value": "burnt hill stone circle",
     "review": false
    },
    {
@@ -19897,7 +20341,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 0,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -19909,6 +20353,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town was essentially tied — roughly 49% Democratic and 49% Republican",
     "value": "49-49",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This town was originally called 'New Seconk' by its settlers",
+    "value": "new seconk",
     "review": false
    },
    {
@@ -20139,7 +20589,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 0,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -20151,6 +20601,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 46% Democratic and 54% Republican",
     "value": "46-54",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This is the smallest town in Hampden County by population",
+    "value": "smallest hampden county",
     "review": false
    },
    {
@@ -20195,7 +20651,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 0,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -20207,6 +20663,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 88% Democratic and 11% Republican",
     "value": "88-11",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "From 1870 to 1997, this town was incorporated as Gay Head",
+    "value": "gay head",
     "review": false
    },
    {
@@ -20313,7 +20775,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 0,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -20325,6 +20787,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 53% Democratic and 46% Republican",
     "value": "53-46",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This town was once named 'Myrifield', from the Greek word for 'thousand'",
+    "value": "myrifield",
     "review": false
    },
    {
@@ -20431,7 +20899,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 0,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -20443,6 +20911,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 62% Democratic and 35% Republican",
     "value": "62-35",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This town was called the 'Hatfield Reserve' before its 1792 incorporation",
+    "value": "hatfield reserve",
     "review": false
    },
    {
@@ -20487,7 +20961,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 0,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -20499,6 +20973,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 57% Democratic and 40% Republican",
     "value": "57-40",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "For a few years after 1916, this town cast the first vote in US presidential elections",
+    "value": "first presidential vote",
     "review": false
    },
    {
@@ -20605,7 +21085,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 0,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -20617,6 +21097,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 36% Democratic and 59% Republican",
     "value": "36-59",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This is the second-smallest town by population in Massachusetts",
+    "value": "second-smallest in commonwealth",
     "review": false
    },
    {
@@ -20661,7 +21147,7 @@ window.TOWN_QUIZ_DATA = [
   "popTier": 0,
   "gov": "Open town meeting",
   "countySeat": false,
-  "weak": true,
+  "weak": false,
   "clues": [
    {
     "type": "county",
@@ -20673,6 +21159,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "politics",
     "text": "In the 2024 presidential election, this town voted roughly 76% Democratic and 22% Republican",
     "value": "76-22",
+    "review": false
+   },
+   {
+    "type": "essence",
+    "text": "This is the least populous town in Massachusetts",
+    "value": "least populous in massachusetts",
     "review": false
    },
    {
