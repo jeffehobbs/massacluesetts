@@ -63,10 +63,17 @@ const approxPop = (pop) => {
   return Math.round(pop / mag) * mag;
 };
 
-// Reveal order: generic -> specific.
-const TYPE_ORDER = ["county", "politics", "established", "population", "age", "income", "elevation", "superlative", "landmark", "notable", "essence", "countySeat", "demonym", "namedFor", "etymology", "firsts", "college", "nickname", "motto", "popCulture", "homeOf", "birthplace"];
-// Rev 7: which specific clues are worth pulling up to slot 3 (most evocative first).
-const FRONTLOAD_PRIORITY = ["popCulture", "notable", "essence", "firsts", "landmark", "nickname", "homeOf", "birthplace", "etymology", "college", "namedFor", "motto", "superlative"];
+// Rev 7: evocativeness ranking of clue types (most interesting first);
+// extended with `essence` in rev 12. Rev 13: this now defines the
+// interesting-first tier of TYPE_ORDER (the old slot-3 front-load loop
+// is retired — the sort does the job natively).
+const EVOCATIVE_ORDER = ["popCulture", "notable", "essence", "firsts", "landmark", "nickname", "homeOf", "birthplace", "etymology", "college", "namedFor", "motto", "superlative"];
+// Reveal order: interesting -> dull (rev 13 playtest). The genuinely
+// unique aspects of each town lead the round — evocative clue types
+// first, then the remaining specific types — and the data-based rungs
+// (county, years, population, age, income, elevation, 2024 vote share)
+// close it out.
+const TYPE_ORDER = [...EVOCATIVE_ORDER, "countySeat", "demonym", "county", "established", "population", "age", "income", "elevation", "politics"];
 // Clues that come from the article (vs. guaranteed list-page facts).
 const ARTICLE_TYPES = new Set(["established", "elevation", "superlative", "countySeat", "demonym", "namedFor", "etymology", "firsts", "college", "nickname", "motto", "popCulture", "homeOf", "birthplace", "age", "income", "landmark", "notable", "essence"]);
 // Clues that need a human eyeball before shipping: lead-paragraph regexes
@@ -751,7 +758,6 @@ const typeCounts = {};
 const reviewCounts = {};
 const nameDrops = [];
 let censoredApplied = 0;
-let frontLoads = 0;
 
 for (const muni of MUNIS) {
   const rec = raw.find((r) => r.page === muni.page);
@@ -804,17 +810,8 @@ for (const muni of MUNIS) {
     superAdded = true;
   }
   clues.sort((a, b) => TYPE_ORDER.indexOf(a.type) - TYPE_ORDER.indexOf(b.type)); // rev 7: always re-sort — the politics clue is appended after buildClues' internal sort
-  // Rev 7: pull the most evocative specific clue up to slot 3 — right after
-  // county + politics — so the interesting clue arrives before the dry rungs.
-  for (const t of FRONTLOAD_PRIORITY) {
-    const i = clues.findIndex((c) => c.type === t);
-    if (i > 2) {
-      const [c] = clues.splice(i, 1);
-      clues.splice(2, 0, c);
-      frontLoads++;
-      break;
-    }
-  }
+  // Rev 13: TYPE_ORDER now orders the whole stack interesting-first, so
+  // the rev-7 front-load hack (pull one good clue up to slot 3) is retired.
   const articleClues = clues.filter((c) => ARTICLE_TYPES.has(c.type));
   if (clues.length < MIN_CLUES) { excluded.push({ name: muni.name, why: `only ${clues.length} clues` }); continue; }
   if (articleClues.length < MIN_ARTICLE_CLUES) { excluded.push({ name: muni.name, why: `only ${articleClues.length} article-derived clues` }); continue; }
@@ -894,7 +891,6 @@ report.push(`\nName-in-clue drops (rev 6): ${nameDrops.length}`);
 report.push(`Censored rewrites (rev 9): ${censoredApplied} clues applied`);
 for (const d of nameDrops) report.push("  " + d);
 report.push(`\nPolitics clue (rev 7): ${included.filter((t) => t.clues.some((c) => c.type === "politics")).length} / ${included.length} towns`);
-report.push(`Front-loaded best specific clue to slot 3 (rev 7): ${frontLoads} towns`);
 report.push(`Age clue (rev 8): ${included.filter((t) => t.clues.some((c) => c.type === "age")).length} / ${included.length} towns`);
 report.push(`Income clue (rev 8): ${included.filter((t) => t.clues.some((c) => c.type === "income")).length} / ${included.length} towns`);
 report.push(`Landmark clue (rev 8): ${included.filter((t) => t.clues.some((c) => c.type === "landmark")).length} / ${included.length} towns`);

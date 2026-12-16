@@ -14,21 +14,39 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Suffolk County, in northeastern Massachusetts",
+    "type": "firsts",
+    "text": "Home to the oldest public school in America",
+    "value": "boston latin school",
+    "review": false
+   },
+   {
+    "type": "nickname",
+    "text": "Locals know it as “Bean Town, Title Town”",
+    "value": "bean town, title town",
+    "review": true
+   },
+   {
+    "type": "namedFor",
+    "text": "Takes its name from a town in Lincolnshire, England",
+    "value": "boston, lincolnshire",
+    "review": false
+   },
+   {
+    "type": "motto",
+    "text": "Its motto is “Sicut patribus sit Deus nobis”",
+    "value": "sicut patribus sit deus nobis",
+    "review": true
+   },
+   {
+    "type": "countySeat",
+    "text": "Serves as the county seat of Suffolk County",
     "value": "suffolk",
     "review": false
    },
    {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 77% Democratic and 20% Republican",
-    "value": "77-20",
-    "review": false
-   },
-   {
-    "type": "firsts",
-    "text": "Home to the oldest public school in America",
-    "value": "boston latin school",
+    "type": "county",
+    "text": "Sits in Suffolk County, in northeastern Massachusetts",
+    "value": "suffolk",
     "review": false
    },
    {
@@ -50,28 +68,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "countySeat",
-    "text": "Serves as the county seat of Suffolk County",
-    "value": "suffolk",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 77% Democratic and 20% Republican",
+    "value": "77-20",
     "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from a town in Lincolnshire, England",
-    "value": "boston, lincolnshire",
-    "review": false
-   },
-   {
-    "type": "nickname",
-    "text": "Locals know it as “Bean Town, Title Town”",
-    "value": "bean town, title town",
-    "review": true
-   },
-   {
-    "type": "motto",
-    "text": "Its motto is “Sicut patribus sit Deus nobis”",
-    "value": "sicut patribus sit deus nobis",
-    "review": true
    }
   ]
  },
@@ -88,9 +88,21 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 63% Democratic and 35% Republican",
-    "value": "63-35",
+    "type": "homeOf",
+    "text": "Is home to eight colleges and universities",
+    "value": "eight colleges and universities",
+    "review": true
+   },
+   {
+    "type": "college",
+    "text": "Home to Clark University",
+    "value": "clark university",
+    "review": true
+   },
+   {
+    "type": "namedFor",
+    "text": "Takes its name from a cathedral city on the River Severn",
+    "value": "worcester, worcestershire",
     "review": false
    },
    {
@@ -98,12 +110,6 @@ window.TOWN_QUIZ_DATA = [
     "text": "First settled in 1673; incorporated in 1722",
     "value": "1673-1722",
     "review": false
-   },
-   {
-    "type": "homeOf",
-    "text": "Is home to eight colleges and universities",
-    "value": "eight colleges and universities",
-    "review": true
    },
    {
     "type": "population",
@@ -118,16 +124,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "namedFor",
-    "text": "Takes its name from a cathedral city on the River Severn",
-    "value": "worcester, worcestershire",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 63% Democratic and 35% Republican",
+    "value": "63-35",
     "review": false
-   },
-   {
-    "type": "college",
-    "text": "Home to Clark University",
-    "value": "clark university",
-    "review": true
    }
   ]
  },
@@ -144,21 +144,27 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Hampden County, in western Massachusetts",
+    "type": "firsts",
+    "text": "Is the site of a famous historic U.S. Army armory",
+    "value": "the springfield armory because of its central location",
+    "review": false
+   },
+   {
+    "type": "namedFor",
+    "text": "Takes its name from a town in Essex, England",
+    "value": "springfield, essex",
+    "review": false
+   },
+   {
+    "type": "countySeat",
+    "text": "Serves as the county seat of Hampden County",
     "value": "hampden",
     "review": false
    },
    {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 66% Democratic and 32% Republican",
-    "value": "66-32",
-    "review": false
-   },
-   {
-    "type": "firsts",
-    "text": "Is the site of a famous historic U.S. Army armory",
-    "value": "the springfield armory because of its central location",
+    "type": "county",
+    "text": "Sits in Hampden County, in western Massachusetts",
+    "value": "hampden",
     "review": false
    },
    {
@@ -186,15 +192,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "countySeat",
-    "text": "Serves as the county seat of Hampden County",
-    "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from a town in Essex, England",
-    "value": "springfield, essex",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 66% Democratic and 32% Republican",
+    "value": "66-32",
     "review": false
    }
   ]
@@ -212,22 +212,46 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 88% Democratic and 8% Republican",
-    "value": "88-8",
-    "review": false
-   },
-   {
     "type": "firsts",
     "text": "Was one of the first cities established in the Thirteen Colonies",
     "value": "first cities",
     "review": true
+   },
+   {
+    "type": "college",
+    "text": "Home to Harvard University",
+    "value": "harvard university",
+    "review": true
+   },
+   {
+    "type": "namedFor",
+    "text": "Takes its name from an English university city on the River Cam",
+    "value": "university of cambridge",
+    "review": false
+   },
+   {
+    "type": "motto",
+    "text": "Its motto is “Literis Antiquis Novis Institutis Decora”",
+    "value": "literis antiquis novis institutis decora",
+    "review": true
+   },
+   {
+    "type": "countySeat",
+    "text": "Serves as the county seat of Middlesex County",
+    "value": "middlesex",
+    "review": false
+   },
+   {
+    "type": "demonym",
+    "text": "People from here are called Cantabrigian",
+    "value": "cantabrigian",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
+    "review": false
    },
    {
     "type": "established",
@@ -248,34 +272,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "countySeat",
-    "text": "Serves as the county seat of Middlesex County",
-    "value": "middlesex",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 88% Democratic and 8% Republican",
+    "value": "88-8",
     "review": false
-   },
-   {
-    "type": "demonym",
-    "text": "People from here are called Cantabrigian",
-    "value": "cantabrigian",
-    "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from an English university city on the River Cam",
-    "value": "university of cambridge",
-    "review": false
-   },
-   {
-    "type": "college",
-    "text": "Home to Harvard University",
-    "value": "harvard university",
-    "review": true
-   },
-   {
-    "type": "motto",
-    "text": "Its motto is “Literis Antiquis Novis Institutis Decora”",
-    "value": "literis antiquis novis institutis decora",
-    "review": true
    }
   ]
  },
@@ -292,21 +292,33 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "type": "landmark",
+    "text": "Whistler House is listed on the National Register of Historic Places",
+    "value": "whistler house",
+    "review": false
+   },
+   {
+    "type": "homeOf",
+    "text": "Is home to two institutions of higher education",
+    "value": "two institutions of higher education",
+    "review": true
+   },
+   {
+    "type": "etymology",
+    "text": "The land’s Massachusett name means ‘at the falls’",
+    "value": "at the falls",
+    "review": false
+   },
+   {
+    "type": "countySeat",
+    "text": "Serves as the county seat of Middlesex County",
     "value": "middlesex",
     "review": false
    },
    {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 61% Democratic and 37% Republican",
-    "value": "61-37",
-    "review": false
-   },
-   {
-    "type": "landmark",
-    "text": "Whistler House is listed on the National Register of Historic Places",
-    "value": "whistler house",
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
     "review": false
    },
    {
@@ -328,22 +340,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "countySeat",
-    "text": "Serves as the county seat of Middlesex County",
-    "value": "middlesex",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 61% Democratic and 37% Republican",
+    "value": "61-37",
     "review": false
-   },
-   {
-    "type": "etymology",
-    "text": "The land’s Massachusett name means ‘at the falls’",
-    "value": "at the falls",
-    "review": false
-   },
-   {
-    "type": "homeOf",
-    "text": "Is home to two institutions of higher education",
-    "value": "two institutions of higher education",
-    "review": true
    }
   ]
  },
@@ -360,22 +360,28 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Plymouth County, in southeastern Massachusetts",
-    "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 71% Democratic and 27% Republican",
-    "value": "71-27",
-    "review": false
-   },
-   {
     "type": "nickname",
     "text": "Locals know it as “The City of Champions”",
     "value": "the city of champions",
     "review": true
+   },
+   {
+    "type": "etymology",
+    "text": "The ‘Brock’ in its name comes from an old word meaning ‘badger’",
+    "value": "badger",
+    "review": false
+   },
+   {
+    "type": "countySeat",
+    "text": "Serves as the county seat of Plymouth County",
+    "value": "plymouth",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Plymouth County, in southeastern Massachusetts",
+    "value": "plymouth",
+    "review": false
    },
    {
     "type": "established",
@@ -396,15 +402,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "countySeat",
-    "text": "Serves as the county seat of Plymouth County",
-    "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "etymology",
-    "text": "The ‘Brock’ in its name comes from an old word meaning ‘badger’",
-    "value": "badger",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 71% Democratic and 27% Republican",
+    "value": "71-27",
     "review": false
    }
   ]
@@ -422,22 +422,28 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Norfolk County, in southeastern Massachusetts",
-    "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 61% Democratic and 36% Republican",
-    "value": "61-36",
-    "review": false
-   },
-   {
     "type": "firsts",
     "text": "Is the site of the Granite Railway",
     "value": "the granite railway",
     "review": true
+   },
+   {
+    "type": "nickname",
+    "text": "Locals know it as “City of Presidents”",
+    "value": "city of presidents",
+    "review": true
+   },
+   {
+    "type": "birthplace",
+    "text": "Is the birthplace of two U.S. presidents—father and son",
+    "value": "two u.s. presidents—john adams and his son john quincy adams",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Norfolk County, in southeastern Massachusetts",
+    "value": "norfolk",
+    "review": false
    },
    {
     "type": "established",
@@ -458,15 +464,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "nickname",
-    "text": "Locals know it as “City of Presidents”",
-    "value": "city of presidents",
-    "review": true
-   },
-   {
-    "type": "birthplace",
-    "text": "Is the birthplace of two U.S. presidents—father and son",
-    "value": "two u.s. presidents—john adams and his son john quincy adams",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 61% Democratic and 36% Republican",
+    "value": "61-36",
     "review": false
    }
   ]
@@ -484,21 +484,27 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Essex County, in northeastern Massachusetts",
-    "value": "essex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 60% Democratic and 38% Republican",
-    "value": "60-38",
-    "review": false
-   },
-   {
     "type": "landmark",
     "text": "Diamond Historic District is listed on the National Register of Historic Places",
     "value": "diamond historic district",
+    "review": false
+   },
+   {
+    "type": "nickname",
+    "text": "Locals know it as “City of Sin and City of Firsts”",
+    "value": "city of sin and city of firsts",
+    "review": true
+   },
+   {
+    "type": "namedFor",
+    "text": "Takes its name from a port town in Norfolk, England",
+    "value": "king's lynn",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Essex County, in northeastern Massachusetts",
+    "value": "essex",
     "review": false
    },
    {
@@ -520,16 +526,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "namedFor",
-    "text": "Takes its name from a port town in Norfolk, England",
-    "value": "king's lynn",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 60% Democratic and 38% Republican",
+    "value": "60-38",
     "review": false
-   },
-   {
-    "type": "nickname",
-    "text": "Locals know it as “City of Sin and City of Firsts”",
-    "value": "city of sin and city of firsts",
-    "review": true
    }
   ]
  },
@@ -546,21 +546,27 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Bristol County, in southeastern Massachusetts",
-    "value": "bristol",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 53% Democratic and 45% Republican",
-    "value": "53-45",
-    "review": false
-   },
-   {
     "type": "popCulture",
     "text": "Was the setting for the 2002 film Passionada",
     "value": "passionada",
+    "review": false
+   },
+   {
+    "type": "nickname",
+    "text": "Locals know it as “The Whaling City”",
+    "value": "the whaling city",
+    "review": true
+   },
+   {
+    "type": "motto",
+    "text": "Its motto is “Lucem Diffundo”",
+    "value": "lucem diffundo",
+    "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Bristol County, in southeastern Massachusetts",
+    "value": "bristol",
     "review": false
    },
    {
@@ -582,16 +588,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "nickname",
-    "text": "Locals know it as “The Whaling City”",
-    "value": "the whaling city",
-    "review": true
-   },
-   {
-    "type": "motto",
-    "text": "Its motto is “Lucem Diffundo”",
-    "value": "lucem diffundo",
-    "review": true
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 53% Democratic and 45% Republican",
+    "value": "53-45",
+    "review": false
    }
   ]
  },
@@ -608,21 +608,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Bristol County, in southeastern Massachusetts",
-    "value": "bristol",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city was essentially tied — roughly 48% Democratic and 50% Republican",
-    "value": "48-50",
-    "review": false
-   },
-   {
     "type": "landmark",
     "text": "Battleship Cove, the world's largest historic naval ship exhibit, preserves a fleet of vintage warships",
     "value": "battleship cove",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Bristol County, in southeastern Massachusetts",
+    "value": "bristol",
     "review": false
    },
    {
@@ -648,6 +642,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 121 feet above sea level",
     "value": "121",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city was essentially tied — roughly 48% Democratic and 50% Republican",
+    "value": "48-50",
+    "review": false
    }
   ]
  },
@@ -664,21 +664,27 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Essex County, in northeastern Massachusetts",
+    "type": "birthplace",
+    "text": "Is the birthplace of Leonard Bernstein and Robert Goulet",
+    "value": "leonard bernstein",
+    "review": false
+   },
+   {
+    "type": "motto",
+    "text": "Its motto is “Industria”",
+    "value": "industria",
+    "review": true
+   },
+   {
+    "type": "countySeat",
+    "text": "Serves as the county seat of Essex County",
     "value": "essex",
     "review": false
    },
    {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 57% Democratic and 40% Republican",
-    "value": "57-40",
-    "review": false
-   },
-   {
-    "type": "birthplace",
-    "text": "Is the birthplace of Leonard Bernstein and Robert Goulet",
-    "value": "leonard bernstein",
+    "type": "county",
+    "text": "Sits in Essex County, in northeastern Massachusetts",
+    "value": "essex",
     "review": false
    },
    {
@@ -706,16 +712,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "countySeat",
-    "text": "Serves as the county seat of Essex County",
-    "value": "essex",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 57% Democratic and 40% Republican",
+    "value": "57-40",
     "review": false
-   },
-   {
-    "type": "motto",
-    "text": "Its motto is “Industria”",
-    "value": "industria",
-    "review": true
    }
   ]
  },
@@ -732,21 +732,21 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 79% Democratic and 19% Republican",
-    "value": "79-19",
-    "review": false
-   },
-   {
     "type": "popCulture",
     "text": "A famous fig-filled cookie is named after this city",
     "value": "fig newton",
+    "review": false
+   },
+   {
+    "type": "nickname",
+    "text": "Locals know it as “The Garden City”",
+    "value": "the garden city",
+    "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
     "review": false
    },
    {
@@ -774,10 +774,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "nickname",
-    "text": "Locals know it as “The Garden City”",
-    "value": "the garden city",
-    "review": true
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 79% Democratic and 19% Republican",
+    "value": "79-19",
+    "review": false
    }
   ]
  },
@@ -794,22 +794,22 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 85% Democratic and 11% Republican",
-    "value": "85-11",
-    "review": false
-   },
-   {
     "type": "homeOf",
     "text": "Is home to Tufts University",
     "value": "tufts university",
     "review": true
+   },
+   {
+    "type": "demonym",
+    "text": "People from here are called Somervillian",
+    "value": "somervillian",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
+    "review": false
    },
    {
     "type": "established",
@@ -830,9 +830,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "demonym",
-    "text": "People from here are called Somervillian",
-    "value": "somervillian",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 85% Democratic and 11% Republican",
+    "value": "85-11",
     "review": false
    }
   ]
@@ -850,21 +850,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 70% Democratic and 28% Republican",
-    "value": "70-28",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "The area's first European settler, John Stone, established a farm on the Sudbury River in 1647",
     "value": "john stone",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
     "review": false
    },
    {
@@ -890,6 +884,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 160 feet above sea level",
     "value": "160",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 70% Democratic and 28% Republican",
+    "value": "70-28",
+    "review": false
    }
   ]
  },
@@ -906,22 +906,22 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Essex County, in northeastern Massachusetts",
-    "value": "essex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 54% Democratic and 44% Republican",
-    "value": "54-44",
-    "review": false
-   },
-   {
     "type": "nickname",
     "text": "Locals know it as “The Queen Slipper City”",
     "value": "the queen slipper city",
     "review": true
+   },
+   {
+    "type": "namedFor",
+    "text": "Takes its name from a town in Suffolk, England",
+    "value": "haverhill, suffolk",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Essex County, in northeastern Massachusetts",
+    "value": "essex",
+    "review": false
    },
    {
     "type": "established",
@@ -948,9 +948,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "namedFor",
-    "text": "Takes its name from a town in Suffolk, England",
-    "value": "haverhill, suffolk",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 54% Democratic and 44% Republican",
+    "value": "54-44",
     "review": false
    }
   ]
@@ -968,15 +968,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
+    "type": "demonym",
+    "text": "People from here are called Maldonian",
+    "value": "maldonian",
     "review": false
    },
    {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 68% Democratic and 29% Republican",
-    "value": "68-29",
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
     "review": false
    },
    {
@@ -1004,9 +1004,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "demonym",
-    "text": "People from here are called Maldonian",
-    "value": "maldonian",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 68% Democratic and 29% Republican",
+    "value": "68-29",
     "review": false
    }
   ]
@@ -1024,22 +1024,34 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 68% Democratic and 30% Republican",
-    "value": "68-30",
-    "review": false
-   },
-   {
     "type": "firsts",
     "text": "Home to the first company to make watches on an assembly line",
     "value": "company to make watches on an assembly line",
     "review": true
+   },
+   {
+    "type": "nickname",
+    "text": "Locals know it as “The Watch City”",
+    "value": "the watch city",
+    "review": true
+   },
+   {
+    "type": "college",
+    "text": "Home to Brandeis University",
+    "value": "brandeis university",
+    "review": true
+   },
+   {
+    "type": "namedFor",
+    "text": "Takes its name from an abbey town in Essex, England",
+    "value": "waltham abbey, essex, england",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
+    "review": false
    },
    {
     "type": "established",
@@ -1066,22 +1078,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "namedFor",
-    "text": "Takes its name from an abbey town in Essex, England",
-    "value": "waltham abbey, essex, england",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 68% Democratic and 30% Republican",
+    "value": "68-30",
     "review": false
-   },
-   {
-    "type": "college",
-    "text": "Home to Brandeis University",
-    "value": "brandeis university",
-    "review": true
-   },
-   {
-    "type": "nickname",
-    "text": "Locals know it as “The Watch City”",
-    "value": "the watch city",
-    "review": true
    }
   ]
  },
@@ -1098,21 +1098,27 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Norfolk County, in southeastern Massachusetts",
-    "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 85% Democratic and 13% Republican",
-    "value": "85-13",
-    "review": false
-   },
-   {
     "type": "popCulture",
     "text": "Scenes from American Hustle were filmed here",
     "value": "american hustle",
+    "review": false
+   },
+   {
+    "type": "landmark",
+    "text": "John Goddard House is listed on the National Register of Historic Places",
+    "value": "john goddard house",
+    "review": false
+   },
+   {
+    "type": "birthplace",
+    "text": "Is the birthplace of John F. Kennedy",
+    "value": "john f. kennedy",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Norfolk County, in southeastern Massachusetts",
+    "value": "norfolk",
     "review": false
    },
    {
@@ -1146,15 +1152,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "landmark",
-    "text": "John Goddard House is listed on the National Register of Historic Places",
-    "value": "john goddard house",
-    "review": false
-   },
-   {
-    "type": "birthplace",
-    "text": "Is the birthplace of John F. Kennedy",
-    "value": "john f. kennedy",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 85% Democratic and 13% Republican",
+    "value": "85-13",
     "review": false
    }
   ]
@@ -1172,21 +1172,21 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Suffolk County, in northeastern Massachusetts",
-    "value": "suffolk",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 53% Democratic and 44% Republican",
-    "value": "53-44",
-    "review": false
-   },
-   {
     "type": "popCulture",
     "text": "The film Next Stop Wonderland takes its title from this city’s Wonderland station",
     "value": "next stop wonderland",
+    "review": false
+   },
+   {
+    "type": "firsts",
+    "text": "Is the site of the Battle of Chelsea Creek",
+    "value": "the battle of chelsea creek",
+    "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Suffolk County, in northeastern Massachusetts",
+    "value": "suffolk",
     "review": false
    },
    {
@@ -1220,10 +1220,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "firsts",
-    "text": "Is the site of the Battle of Chelsea Creek",
-    "value": "the battle of chelsea creek",
-    "review": true
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 53% Democratic and 44% Republican",
+    "value": "53-44",
+    "review": false
    }
   ]
  },
@@ -1240,9 +1240,21 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 54% Democratic and 44% Republican",
-    "value": "54-44",
+    "type": "firsts",
+    "text": "Is the site of the colony founded in 1620 by the Mayflower Pilgrims",
+    "value": "the colony founded in 1620 by the mayflower pilgrims",
+    "review": true
+   },
+   {
+    "type": "nickname",
+    "text": "Locals know it as “America's Hometown”",
+    "value": "america's hometown",
+    "review": true
+   },
+   {
+    "type": "namedFor",
+    "text": "Takes its name from the English port where the Mayflower sailed from",
+    "value": "plymouth, england",
     "review": false
    },
    {
@@ -1250,12 +1262,6 @@ window.TOWN_QUIZ_DATA = [
     "text": "Incorporated in 1620",
     "value": "1620",
     "review": false
-   },
-   {
-    "type": "firsts",
-    "text": "Is the site of the colony founded in 1620 by the Mayflower Pilgrims",
-    "value": "the colony founded in 1620 by the mayflower pilgrims",
-    "review": true
    },
    {
     "type": "population",
@@ -1270,16 +1276,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "namedFor",
-    "text": "Takes its name from the English port where the Mayflower sailed from",
-    "value": "plymouth, england",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 54% Democratic and 44% Republican",
+    "value": "54-44",
     "review": false
-   },
-   {
-    "type": "nickname",
-    "text": "Locals know it as “America's Hometown”",
-    "value": "america's hometown",
-    "review": true
    }
   ]
  },
@@ -1296,21 +1296,21 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 71% Democratic and 26% Republican",
-    "value": "71-26",
-    "review": false
-   },
-   {
     "type": "landmark",
     "text": "John Wade House is listed on the National Register of Historic Places",
     "value": "john wade house",
+    "review": false
+   },
+   {
+    "type": "homeOf",
+    "text": "Is home to Tufts University",
+    "value": "tufts university",
+    "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
     "review": false
    },
    {
@@ -1338,10 +1338,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "homeOf",
-    "text": "Is home to Tufts University",
-    "value": "tufts university",
-    "review": true
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 71% Democratic and 26% Republican",
+    "value": "71-26",
+    "review": false
    }
   ]
  },
@@ -1358,22 +1358,34 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Bristol County, in southeastern Massachusetts",
-    "value": "bristol",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 51% Democratic and 48% Republican",
-    "value": "51-48",
-    "review": false
-   },
-   {
     "type": "nickname",
     "text": "Locals know it as “The Silver City, The Christmas City”",
     "value": "the silver city, the christmas city",
     "review": true
+   },
+   {
+    "type": "namedFor",
+    "text": "Takes its name from a town in Somerset, England",
+    "value": "taunton, england",
+    "review": false
+   },
+   {
+    "type": "motto",
+    "text": "Its motto is “Dux Femina Facti”",
+    "value": "dux femina facti",
+    "review": true
+   },
+   {
+    "type": "countySeat",
+    "text": "Serves as the county seat of Bristol County",
+    "value": "bristol",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Bristol County, in southeastern Massachusetts",
+    "value": "bristol",
+    "review": false
    },
    {
     "type": "established",
@@ -1400,22 +1412,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "countySeat",
-    "text": "Serves as the county seat of Bristol County",
-    "value": "bristol",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 51% Democratic and 48% Republican",
+    "value": "51-48",
     "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from a town in Somerset, England",
-    "value": "taunton, england",
-    "review": false
-   },
-   {
-    "type": "motto",
-    "text": "Its motto is “Dux Femina Facti”",
-    "value": "dux femina facti",
-    "review": true
    }
   ]
  },
@@ -1432,22 +1432,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Norfolk County, in southeastern Massachusetts",
-    "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 56% Democratic and 43% Republican",
-    "value": "56-43",
-    "review": false
-   },
-   {
     "type": "motto",
     "text": "Its motto is “Laborare Est Vincere”",
     "value": "laborare est vincere",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Norfolk County, in southeastern Massachusetts",
+    "value": "norfolk",
+    "review": false
    },
    {
     "type": "established",
@@ -1478,6 +1472,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 89 feet above sea level",
     "value": "89",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 56% Democratic and 43% Republican",
+    "value": "56-43",
+    "review": false
    }
   ]
  },
@@ -1494,22 +1494,34 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Hampden County, in western Massachusetts",
-    "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 52% Democratic and 46% Republican",
-    "value": "52-46",
-    "review": false
-   },
-   {
     "type": "firsts",
     "text": "Home to the first American producer of friction matches",
     "value": "friction matches",
     "review": true
+   },
+   {
+    "type": "landmark",
+    "text": "Edward Bellamy House is listed on the National Register of Historic Places",
+    "value": "edward bellamy house",
+    "review": false
+   },
+   {
+    "type": "etymology",
+    "text": "Its Nipmuc-derived name likely means ‘chief fishing place’ or ‘big watery place’",
+    "value": "nipmuc",
+    "review": false
+   },
+   {
+    "type": "motto",
+    "text": "Its motto is “Industriæ Variæ”",
+    "value": "industriæ variæ",
+    "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Hampden County, in western Massachusetts",
+    "value": "hampden",
+    "review": false
    },
    {
     "type": "established",
@@ -1536,22 +1548,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "landmark",
-    "text": "Edward Bellamy House is listed on the National Register of Historic Places",
-    "value": "edward bellamy house",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 52% Democratic and 46% Republican",
+    "value": "52-46",
     "review": false
-   },
-   {
-    "type": "etymology",
-    "text": "Its Nipmuc-derived name likely means ‘chief fishing place’ or ‘big watery place’",
-    "value": "nipmuc",
-    "review": false
-   },
-   {
-    "type": "motto",
-    "text": "Its motto is “Industriæ Variæ”",
-    "value": "industriæ variæ",
-    "review": true
    }
   ]
  },
@@ -1568,22 +1568,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Essex County, in northeastern Massachusetts",
-    "value": "essex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 51% Democratic and 48% Republican",
-    "value": "51-48",
-    "review": false
-   },
-   {
     "type": "nickname",
     "text": "Locals know it as “Tanner City, The Leather City”",
     "value": "tanner city, the leather city",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Essex County, in northeastern Massachusetts",
+    "value": "essex",
+    "review": false
    },
    {
     "type": "established",
@@ -1608,6 +1602,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 16 feet above sea level",
     "value": "16",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 51% Democratic and 48% Republican",
+    "value": "51-48",
+    "review": false
    }
   ]
  },
@@ -1624,21 +1624,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Essex County, in northeastern Massachusetts",
-    "value": "essex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city was essentially tied — roughly 50% Democratic and 48% Republican",
-    "value": "50-48",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Is the birthplace of John Ruiz, a professional boxer",
     "value": "john ruiz",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Essex County, in northeastern Massachusetts",
+    "value": "essex",
     "review": false
    },
    {
@@ -1658,6 +1652,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 115 feet above sea level",
     "value": "115",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city was essentially tied — roughly 50% Democratic and 48% Republican",
+    "value": "50-48",
+    "review": false
    }
   ]
  },
@@ -1674,21 +1674,21 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 61% Democratic and 36% Republican",
-    "value": "61-36",
-    "review": false
-   },
-   {
     "type": "popCulture",
     "text": "Was home to the set of the 2012 TV series Boston’s Finest",
     "value": "boston’s finest",
+    "review": false
+   },
+   {
+    "type": "landmark",
+    "text": "Revere Beach Parkway is listed on the National Register of Historic Places",
+    "value": "revere beach parkway",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
     "review": false
    },
    {
@@ -1716,9 +1716,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "landmark",
-    "text": "Revere Beach Parkway is listed on the National Register of Historic Places",
-    "value": "revere beach parkway",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 61% Democratic and 36% Republican",
+    "value": "61-36",
     "review": false
    }
   ]
@@ -1736,21 +1736,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 55% Democratic and 43% Republican",
-    "value": "55-43",
+    "type": "namedFor",
+    "text": "Takes its name from Barnstaple, England",
+    "value": "barnstaple, england",
     "review": false
    },
    {
     "type": "established",
     "text": "First settled in 1638; incorporated in 1639",
     "value": "1638-1639",
-    "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from Barnstaple, England",
-    "value": "barnstaple, england",
     "review": false
    },
    {
@@ -1770,6 +1764,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 36 feet above sea level",
     "value": "36",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 55% Democratic and 43% Republican",
+    "value": "55-43",
+    "review": false
    }
   ]
  },
@@ -1786,22 +1786,28 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Bristol County, in southeastern Massachusetts",
-    "value": "bristol",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 55% Democratic and 43% Republican",
-    "value": "55-43",
-    "review": false
-   },
-   {
     "type": "nickname",
     "text": "Locals know it as “The Jewelry City, A-Town”",
     "value": "the jewelry city, a-town",
     "review": true
+   },
+   {
+    "type": "namedFor",
+    "text": "Takes its name from a town in Norfolk, England",
+    "value": "attleborough, england",
+    "review": false
+   },
+   {
+    "type": "motto",
+    "text": "Its motto is “Go Big Blue”",
+    "value": "go big blue",
+    "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Bristol County, in southeastern Massachusetts",
+    "value": "bristol",
+    "review": false
    },
    {
     "type": "established",
@@ -1828,16 +1834,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "namedFor",
-    "text": "Takes its name from a town in Norfolk, England",
-    "value": "attleborough, england",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 55% Democratic and 43% Republican",
+    "value": "55-43",
     "review": false
-   },
-   {
-    "type": "motto",
-    "text": "Its motto is “Go Big Blue”",
-    "value": "go big blue",
-    "review": true
    }
   ]
  },
@@ -1854,22 +1854,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 82% Democratic and 15% Republican",
-    "value": "82-15",
-    "review": false
-   },
-   {
     "type": "motto",
     "text": "Its motto is “Libertatis Propugnatio Hereditas Avita”",
     "value": "libertatis propugnatio hereditas avita",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
+    "review": false
    },
    {
     "type": "established",
@@ -1888,6 +1882,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 46 feet above sea level",
     "value": "46",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 82% Democratic and 15% Republican",
+    "value": "82-15",
+    "review": false
    }
   ]
  },
@@ -1904,22 +1904,34 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Essex County, in northeastern Massachusetts",
-    "value": "essex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 72% Democratic and 26% Republican",
-    "value": "72-26",
-    "review": false
-   },
-   {
     "type": "firsts",
     "text": "Is the site of the executions during the Witch Trials",
     "value": "the executions during the witch trials",
     "review": true
+   },
+   {
+    "type": "homeOf",
+    "text": "Is home to the House of Seven Gables",
+    "value": "the house of seven gables",
+    "review": true
+   },
+   {
+    "type": "motto",
+    "text": "Its motto is “Divitis Indiae usque ad ultimum sinum”",
+    "value": "divitis indiae usque ad ultimum sinum",
+    "review": true
+   },
+   {
+    "type": "countySeat",
+    "text": "Serves as the county seat of Essex County",
+    "value": "essex",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Essex County, in northeastern Massachusetts",
+    "value": "essex",
+    "review": false
    },
    {
     "type": "established",
@@ -1946,22 +1958,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "countySeat",
-    "text": "Serves as the county seat of Essex County",
-    "value": "essex",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 72% Democratic and 26% Republican",
+    "value": "72-26",
     "review": false
-   },
-   {
-    "type": "motto",
-    "text": "Its motto is “Divitis Indiae usque ad ultimum sinum”",
-    "value": "divitis indiae usque ad ultimum sinum",
-    "review": true
-   },
-   {
-    "type": "homeOf",
-    "text": "Is home to the House of Seven Gables",
-    "value": "the house of seven gables",
-    "review": true
    }
   ]
  },
@@ -1978,21 +1978,21 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Berkshire County, in western Massachusetts",
+    "type": "namedFor",
+    "text": "Takes its name from William Pitt, 1st Earl of Chatham",
+    "value": "william pitt, 1st earl of chatham",
+    "review": false
+   },
+   {
+    "type": "countySeat",
+    "text": "Serves as the county seat of Berkshire County",
     "value": "berkshire",
     "review": false
    },
    {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 71% Democratic and 27% Republican",
-    "value": "71-27",
-    "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from William Pitt, 1st Earl of Chatham",
-    "value": "william pitt, 1st earl of chatham",
+    "type": "county",
+    "text": "Sits in Berkshire County, in western Massachusetts",
+    "value": "berkshire",
     "review": false
    },
    {
@@ -2020,9 +2020,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "countySeat",
-    "text": "Serves as the county seat of Berkshire County",
-    "value": "berkshire",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 71% Democratic and 27% Republican",
+    "value": "71-27",
     "review": false
    }
   ]
@@ -2040,22 +2040,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 54% Democratic and 44% Republican",
-    "value": "54-44",
-    "review": false
-   },
-   {
     "type": "motto",
     "text": "Its motto is “We Must, We Can and We Will Be Free”",
     "value": "we must, we can and we will be free",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
+    "review": false
    },
    {
     "type": "established",
@@ -2080,6 +2074,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 404 feet above sea level",
     "value": "404",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 54% Democratic and 44% Republican",
+    "value": "54-44",
+    "review": false
    }
   ]
  },
@@ -2096,21 +2096,21 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Essex County, in northeastern Massachusetts",
-    "value": "essex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 66% Democratic and 32% Republican",
-    "value": "66-32",
-    "review": false
-   },
-   {
     "type": "namedFor",
     "text": "Takes its name from Beverley, England",
     "value": "beverley, england",
+    "review": false
+   },
+   {
+    "type": "motto",
+    "text": "Its motto is “Patri Simillima Proles was”",
+    "value": "patri simillima proles was",
+    "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Essex County, in northeastern Massachusetts",
+    "value": "essex",
     "review": false
    },
    {
@@ -2144,10 +2144,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "motto",
-    "text": "Its motto is “Patri Simillima Proles was”",
-    "value": "patri simillima proles was",
-    "review": true
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 66% Democratic and 32% Republican",
+    "value": "66-32",
+    "review": false
    }
   ]
  },
@@ -2164,21 +2164,21 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town was essentially tied — roughly 50% Democratic and 48% Republican",
-    "value": "50-48",
-    "review": false
-   },
-   {
     "type": "namedFor",
     "text": "Takes its name from a town in Essex, England",
     "value": "billericay",
+    "review": false
+   },
+   {
+    "type": "motto",
+    "text": "Its motto is “America's Yankee Doodle Town”",
+    "value": "america's yankee doodle town",
+    "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
     "review": false
    },
    {
@@ -2212,10 +2212,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "motto",
-    "text": "Its motto is “America's Yankee Doodle Town”",
-    "value": "america's yankee doodle town",
-    "review": true
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town was essentially tied — roughly 50% Democratic and 48% Republican",
+    "value": "50-48",
+    "review": false
    }
   ]
  },
@@ -2232,21 +2232,21 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 55% Democratic and 43% Republican",
-    "value": "55-43",
-    "review": false
-   },
-   {
     "type": "landmark",
     "text": "Crocker Field is listed on the National Register of Historic Places",
     "value": "crocker field",
+    "review": false
+   },
+   {
+    "type": "nickname",
+    "text": "Locals know it as “City by the River, The Burg”",
+    "value": "city by the river, the burg",
+    "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
     "review": false
    },
    {
@@ -2274,10 +2274,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "nickname",
-    "text": "Locals know it as “City by the River, The Burg”",
-    "value": "city by the river, the burg",
-    "review": true
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 55% Democratic and 43% Republican",
+    "value": "55-43",
+    "review": false
    }
   ]
  },
@@ -2294,15 +2294,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
+    "type": "demonym",
+    "text": "People from here are called Marlboronian",
+    "value": "marlboronian",
     "review": false
    },
    {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 61% Democratic and 37% Republican",
-    "value": "61-37",
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
     "review": false
    },
    {
@@ -2330,9 +2330,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "demonym",
-    "text": "People from here are called Marlboronian",
-    "value": "marlboronian",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 61% Democratic and 37% Republican",
+    "value": "61-37",
     "review": false
    }
   ]
@@ -2350,21 +2350,21 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 57% Democratic and 41% Republican",
-    "value": "57-41",
-    "review": false
-   },
-   {
     "type": "namedFor",
     "text": "Takes its name from a town in Bedfordshire, England",
     "value": "woburn, bedfordshire",
+    "review": false
+   },
+   {
+    "type": "motto",
+    "text": "Its motto is “Industria et Virtute”",
+    "value": "industria et virtute",
+    "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
     "review": false
    },
    {
@@ -2392,10 +2392,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "motto",
-    "text": "Its motto is “Industria et Virtute”",
-    "value": "industria et virtute",
-    "review": true
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 57% Democratic and 41% Republican",
+    "value": "57-41",
+    "review": false
    }
   ]
  },
@@ -2412,22 +2412,22 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Hampden County, in western Massachusetts",
-    "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 47% Democratic and 51% Republican",
-    "value": "47-51",
-    "review": false
-   },
-   {
     "type": "nickname",
     "text": "Locals know it as “The Whip City”",
     "value": "the whip city",
     "review": true
+   },
+   {
+    "type": "etymology",
+    "text": "Before settlers, the area was called Waranoke — ‘the winding land’",
+    "value": "waranoke",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Hampden County, in western Massachusetts",
+    "value": "hampden",
+    "review": false
    },
    {
     "type": "established",
@@ -2454,9 +2454,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "etymology",
-    "text": "Before settlers, the area was called Waranoke — ‘the winding land’",
-    "value": "waranoke",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 47% Democratic and 51% Republican",
+    "value": "47-51",
     "review": false
    }
   ]
@@ -2474,21 +2474,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Suffolk County, in northeastern Massachusetts",
-    "value": "suffolk",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 67% Democratic and 30% Republican",
-    "value": "67-30",
-    "review": false
-   },
-   {
     "type": "etymology",
     "text": "Its first name, Winnisimmet, meant ‘swamp hill’ in the Naumkeag language",
     "value": "winnisimmet",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Suffolk County, in northeastern Massachusetts",
+    "value": "suffolk",
     "review": false
    },
    {
@@ -2514,6 +2508,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 8 feet above sea level",
     "value": "8",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 67% Democratic and 30% Republican",
+    "value": "67-30",
+    "review": false
    }
   ]
  },
@@ -2533,12 +2533,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "county",
     "text": "Sits in Hampshire County, in western Massachusetts",
     "value": "hampshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 88% Democratic and 8% Republican",
-    "value": "88-8",
     "review": false
    },
    {
@@ -2564,6 +2558,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 300 feet above sea level",
     "value": "300",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 88% Democratic and 8% Republican",
+    "value": "88-8",
+    "review": false
    }
   ]
  },
@@ -2580,21 +2580,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Norfolk County, in southeastern Massachusetts",
-    "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 52% Democratic and 46% Republican",
-    "value": "52-46",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "Several present-day municipalities were carved out of this town's original territory",
     "value": "town splits",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Norfolk County, in southeastern Massachusetts",
+    "value": "norfolk",
     "review": false
    },
    {
@@ -2620,6 +2614,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 89 feet above sea level",
     "value": "89",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 52% Democratic and 46% Republican",
+    "value": "52-46",
+    "review": false
    }
   ]
  },
@@ -2636,22 +2636,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 60% Democratic and 37% Republican",
-    "value": "60-37",
-    "review": false
-   },
-   {
     "type": "nickname",
     "text": "Locals know it as “The Bury”",
     "value": "the bury",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
+    "review": false
    },
    {
     "type": "established",
@@ -2682,6 +2676,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 669 feet above sea level",
     "value": "669",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 60% Democratic and 37% Republican",
+    "value": "60-37",
+    "review": false
    }
   ]
  },
@@ -2698,22 +2698,22 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Hampden County, in western Massachusetts",
-    "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 64% Democratic and 33% Republican",
-    "value": "64-33",
-    "review": false
-   },
-   {
     "type": "birthplace",
     "text": "Is the birthplace of Volleyball",
     "value": "volleyball",
     "review": true
+   },
+   {
+    "type": "motto",
+    "text": "Its motto is “Industria et Copia”",
+    "value": "industria et copia",
+    "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Hampden County, in western Massachusetts",
+    "value": "hampden",
+    "review": false
    },
    {
     "type": "established",
@@ -2740,10 +2740,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "motto",
-    "text": "Its motto is “Industria et Copia”",
-    "value": "industria et copia",
-    "review": true
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 64% Democratic and 33% Republican",
+    "value": "64-33",
+    "review": false
    }
   ]
  },
@@ -2760,22 +2760,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 73% Democratic and 25% Republican",
-    "value": "73-25",
-    "review": false
-   },
-   {
     "type": "nickname",
     "text": "Locals know it as “Home of Champions”",
     "value": "home of champions",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
+    "review": false
    },
    {
     "type": "established",
@@ -2806,6 +2800,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 180 feet above sea level",
     "value": "180",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 73% Democratic and 25% Republican",
+    "value": "73-25",
+    "review": false
    }
   ]
  },
@@ -2822,21 +2822,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Essex County, in northeastern Massachusetts",
-    "value": "essex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 65% Democratic and 33% Republican",
-    "value": "65-33",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "Early settlers here purchased land from a sachem for six pounds of currency and a coat",
     "value": "land purchase",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Essex County, in northeastern Massachusetts",
+    "value": "essex",
     "review": false
    },
    {
@@ -2868,6 +2862,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 180 feet above sea level",
     "value": "180",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 65% Democratic and 33% Republican",
+    "value": "65-33",
+    "review": false
    }
   ]
  },
@@ -2884,22 +2884,22 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 61% Democratic and 37% Republican",
-    "value": "61-37",
-    "review": false
-   },
-   {
     "type": "firsts",
     "text": "Was one of the first large-scale factory towns in the United States",
     "value": "factory towns",
     "review": true
+   },
+   {
+    "type": "namedFor",
+    "text": "Takes its name from the county town of Essex, England",
+    "value": "chelmsford, essex",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
+    "review": false
    },
    {
     "type": "established",
@@ -2920,9 +2920,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "namedFor",
-    "text": "Takes its name from the county town of Essex, England",
-    "value": "chelmsford, essex",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 61% Democratic and 37% Republican",
+    "value": "61-37",
     "review": false
    }
   ]
@@ -2940,22 +2940,22 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 75% Democratic and 21% Republican",
-    "value": "75-21",
-    "review": false
-   },
-   {
     "type": "homeOf",
     "text": "Is home to the Perkins School for the Blind",
     "value": "the perkins school for the blind",
     "review": true
+   },
+   {
+    "type": "motto",
+    "text": "Its motto is “In pace condita”",
+    "value": "in pace condita",
+    "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
+    "review": false
    },
    {
     "type": "established",
@@ -2988,10 +2988,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "motto",
-    "text": "Its motto is “In pace condita”",
-    "value": "in pace condita",
-    "review": true
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 75% Democratic and 21% Republican",
+    "value": "75-21",
+    "review": false
    }
   ]
  },
@@ -3008,21 +3008,21 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Norfolk County, in southeastern Massachusetts",
-    "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 75% Democratic and 24% Republican",
-    "value": "75-24",
-    "review": false
-   },
-   {
     "type": "landmark",
     "text": "Jonathan Belcher House is listed on the National Register of Historic Places",
     "value": "jonathan belcher house",
+    "review": false
+   },
+   {
+    "type": "motto",
+    "text": "Its motto is “Fari Quae Sentiat”",
+    "value": "fari quae sentiat",
+    "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Norfolk County, in southeastern Massachusetts",
+    "value": "norfolk",
     "review": false
    },
    {
@@ -3050,10 +3050,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "motto",
-    "text": "Its motto is “Fari Quae Sentiat”",
-    "value": "fari quae sentiat",
-    "review": true
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 75% Democratic and 24% Republican",
+    "value": "75-24",
+    "review": false
    }
   ]
  },
@@ -3070,22 +3070,28 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 79% Democratic and 18% Republican",
-    "value": "79-18",
-    "review": false
-   },
-   {
     "type": "firsts",
     "text": "Is the site of the first shots of the American Revolutionary War",
     "value": "the first shots of the american revolutionary war",
     "review": true
+   },
+   {
+    "type": "nickname",
+    "text": "Locals know it as “Birthplace of American Liberty”",
+    "value": "birthplace of american liberty",
+    "review": true
+   },
+   {
+    "type": "homeOf",
+    "text": "Is home to Minute Man National Historical Park",
+    "value": "minute man national historical park",
+    "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
+    "review": false
    },
    {
     "type": "established",
@@ -3106,16 +3112,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "nickname",
-    "text": "Locals know it as “Birthplace of American Liberty”",
-    "value": "birthplace of american liberty",
-    "review": true
-   },
-   {
-    "type": "homeOf",
-    "text": "Is home to Minute Man National Historical Park",
-    "value": "minute man national historical park",
-    "review": true
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 79% Democratic and 18% Republican",
+    "value": "79-18",
+    "review": false
    }
   ]
  },
@@ -3132,22 +3132,22 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Bristol County, in southeastern Massachusetts",
-    "value": "bristol",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town was essentially tied — roughly 49% Democratic and 49% Republican",
-    "value": "49-49",
-    "review": false
-   },
-   {
     "type": "firsts",
     "text": "Home to the first area of Southeastern Massachusetts to be settled by Europeans, in 1652",
     "value": "first settled",
     "review": true
+   },
+   {
+    "type": "motto",
+    "text": "Its motto is “Utile Dulci”",
+    "value": "utile dulci",
+    "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Bristol County, in southeastern Massachusetts",
+    "value": "bristol",
+    "review": false
    },
    {
     "type": "established",
@@ -3168,10 +3168,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "motto",
-    "text": "Its motto is “Utile Dulci”",
-    "value": "utile dulci",
-    "review": true
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town was essentially tied — roughly 49% Democratic and 49% Republican",
+    "value": "49-49",
+    "review": false
    }
   ]
  },
@@ -3188,22 +3188,22 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Norfolk County, in southeastern Massachusetts",
-    "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 58% Democratic and 40% Republican",
-    "value": "58-40",
-    "review": false
-   },
-   {
     "type": "homeOf",
     "text": "Is home to the country's first public library",
     "value": "the country's first public library",
     "review": true
+   },
+   {
+    "type": "motto",
+    "text": "Its motto is “Industry Need Not Wish”",
+    "value": "industry need not wish",
+    "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Norfolk County, in southeastern Massachusetts",
+    "value": "norfolk",
+    "review": false
    },
    {
     "type": "established",
@@ -3236,10 +3236,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "motto",
-    "text": "Its motto is “Industry Need Not Wish”",
-    "value": "industry need not wish",
-    "review": true
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 58% Democratic and 40% Republican",
+    "value": "58-40",
+    "review": false
    }
   ]
  },
@@ -3256,21 +3256,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 45% Democratic and 53% Republican",
-    "value": "45-53",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Scott Grimes, an actor, is among the notable people associated with this place",
     "value": "scott grimes",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
     "review": false
    },
    {
@@ -3296,6 +3290,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 156 feet above sea level",
     "value": "156",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 45% Democratic and 53% Republican",
+    "value": "45-53",
+    "review": false
    }
   ]
  },
@@ -3312,21 +3312,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Barnstable County, in Cape Cod",
-    "value": "barnstable",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 63% Democratic and 36% Republican",
-    "value": "63-36",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This town hosts the ferry terminal to Martha's Vineyard",
     "value": "vineyard ferry",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Barnstable County, in Cape Cod",
+    "value": "barnstable",
     "review": false
    },
    {
@@ -3358,6 +3352,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 8 feet above sea level",
     "value": "8",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 63% Democratic and 36% Republican",
+    "value": "63-36",
+    "review": false
    }
   ]
  },
@@ -3374,22 +3374,22 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Norfolk County, in southeastern Massachusetts",
-    "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 76% Democratic and 22% Republican",
-    "value": "76-22",
-    "review": false
-   },
-   {
     "type": "college",
     "text": "Home to Olin College",
     "value": "olin college",
     "review": true
+   },
+   {
+    "type": "namedFor",
+    "text": "Takes its name from a village in Suffolk, England",
+    "value": "needham market",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Norfolk County, in southeastern Massachusetts",
+    "value": "norfolk",
+    "review": false
    },
    {
     "type": "established",
@@ -3422,9 +3422,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "namedFor",
-    "text": "Takes its name from a village in Suffolk, England",
-    "value": "needham market",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 76% Democratic and 22% Republican",
+    "value": "76-22",
     "review": false
    }
   ]
@@ -3442,21 +3442,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Norfolk County, in southeastern Massachusetts",
-    "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 60% Democratic and 38% Republican",
-    "value": "60-38",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Dicky Barrett, the lead singer of The Mighty Mighty Bosstones, is among the notable people associated with this place",
     "value": "dicky barrett",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Norfolk County, in southeastern Massachusetts",
+    "value": "norfolk",
     "review": false
    },
    {
@@ -3475,6 +3469,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "elevation",
     "text": "Sits about 148 feet above sea level",
     "value": "148",
+    "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 60% Democratic and 38% Republican",
+    "value": "60-38",
     "review": false
    }
   ]
@@ -3495,12 +3495,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town was essentially tied — roughly 49% Democratic and 50% Republican",
-    "value": "49-50",
     "review": false
    },
    {
@@ -3532,6 +3526,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 125 feet above sea level",
     "value": "125",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town was essentially tied — roughly 49% Democratic and 50% Republican",
+    "value": "49-50",
+    "review": false
    }
   ]
  },
@@ -3548,22 +3548,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Essex County, in northeastern Massachusetts",
-    "value": "essex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 59% Democratic and 39% Republican",
-    "value": "59-39",
-    "review": false
-   },
-   {
     "type": "motto",
     "text": "Its motto is “A Town for All Seasons”",
     "value": "a town for all seasons",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Essex County, in northeastern Massachusetts",
+    "value": "essex",
+    "review": false
    },
    {
     "type": "established",
@@ -3594,6 +3588,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 75 feet above sea level",
     "value": "75",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 59% Democratic and 39% Republican",
+    "value": "59-39",
+    "review": false
    }
   ]
  },
@@ -3610,21 +3610,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Bristol County, in southeastern Massachusetts",
-    "value": "bristol",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 53% Democratic and 45% Republican",
-    "value": "53-45",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "A French settler established a brass forge here around 1780, launching the local industrial era",
     "value": "brass forge",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Bristol County, in southeastern Massachusetts",
+    "value": "bristol",
     "review": false
    },
    {
@@ -3656,6 +3650,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 200 feet above sea level",
     "value": "200",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 53% Democratic and 45% Republican",
+    "value": "53-45",
+    "review": false
    }
   ]
  },
@@ -3672,21 +3672,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 55% Democratic and 43% Republican",
-    "value": "55-43",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Norm Abram, a carpenter and co-host of This Old House, is among the notable people associated with this place",
     "value": "norm abram",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
     "review": false
    },
    {
@@ -3718,6 +3712,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 308 feet above sea level",
     "value": "308",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 55% Democratic and 43% Republican",
+    "value": "55-43",
+    "review": false
    }
   ]
  },
@@ -3734,22 +3734,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 71% Democratic and 27% Republican",
-    "value": "71-27",
-    "review": false
-   },
-   {
     "type": "motto",
     "text": "Its motto is “One Community Open to All”",
     "value": "one community open to all",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
+    "review": false
    },
    {
     "type": "established",
@@ -3774,6 +3768,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 135 feet above sea level",
     "value": "135",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 71% Democratic and 27% Republican",
+    "value": "71-27",
+    "review": false
    }
   ]
  },
@@ -3790,22 +3790,22 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Essex County, in northeastern Massachusetts",
-    "value": "essex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 63% Democratic and 35% Republican",
-    "value": "63-35",
-    "review": false
-   },
-   {
     "type": "nickname",
     "text": "Locals know it as “The Place To Be In The Summer”",
     "value": "the place to be in the summer",
     "review": true
+   },
+   {
+    "type": "namedFor",
+    "text": "Takes its name from a cathedral city famous for its historic docks",
+    "value": "gloucester, england",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Essex County, in northeastern Massachusetts",
+    "value": "essex",
+    "review": false
    },
    {
     "type": "established",
@@ -3832,9 +3832,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "namedFor",
-    "text": "Takes its name from a cathedral city famous for its historic docks",
-    "value": "gloucester, england",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 63% Democratic and 35% Republican",
+    "value": "63-35",
     "review": false
    }
   ]
@@ -3852,21 +3852,33 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Hampshire County, in western Massachusetts",
+    "type": "popCulture",
+    "text": "Who’s Afraid of Virginia Woolf? was filmed here",
+    "value": "virginia woolf",
+    "review": false
+   },
+   {
+    "type": "nickname",
+    "text": "Locals know it as “The Meadow City”",
+    "value": "the meadow city",
+    "review": true
+   },
+   {
+    "type": "motto",
+    "text": "Its motto is “Caritas, educatio, justitia”",
+    "value": "caritas, educatio, justitia",
+    "review": true
+   },
+   {
+    "type": "countySeat",
+    "text": "Serves as the county seat of Hampshire County",
     "value": "hampshire",
     "review": false
    },
    {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 85% Democratic and 11% Republican",
-    "value": "85-11",
-    "review": false
-   },
-   {
-    "type": "popCulture",
-    "text": "Who’s Afraid of Virginia Woolf? was filmed here",
-    "value": "virginia woolf",
+    "type": "county",
+    "text": "Sits in Hampshire County, in western Massachusetts",
+    "value": "hampshire",
     "review": false
    },
    {
@@ -3894,22 +3906,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "countySeat",
-    "text": "Serves as the county seat of Hampshire County",
-    "value": "hampshire",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 85% Democratic and 11% Republican",
+    "value": "85-11",
     "review": false
-   },
-   {
-    "type": "nickname",
-    "text": "Locals know it as “The Meadow City”",
-    "value": "the meadow city",
-    "review": true
-   },
-   {
-    "type": "motto",
-    "text": "Its motto is “Caritas, educatio, justitia”",
-    "value": "caritas, educatio, justitia",
-    "review": true
    }
   ]
  },
@@ -3926,21 +3926,21 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Norfolk County, in southeastern Massachusetts",
-    "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 75% Democratic and 23% Republican",
-    "value": "75-23",
+    "type": "notable",
+    "text": "Nicole Freedman, an Olympic cyclist, is among the notable people associated with this place",
+    "value": "nicole freedman",
     "review": false
    },
    {
     "type": "notable",
-    "text": "Nicole Freedman, an Olympic cyclist, is among the notable people associated with this place",
-    "value": "nicole freedman",
+    "text": "Nate Freiman, an MLB first baseman, is among the notable people associated with this place",
+    "value": "nate freiman",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Norfolk County, in southeastern Massachusetts",
+    "value": "norfolk",
     "review": false
    },
    {
@@ -3974,9 +3974,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "notable",
-    "text": "Nate Freiman, an MLB first baseman, is among the notable people associated with this place",
-    "value": "nate freiman",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 75% Democratic and 23% Republican",
+    "value": "75-23",
     "review": false
    }
   ]
@@ -3994,21 +3994,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Norfolk County, in southeastern Massachusetts",
-    "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 62% Democratic and 36% Republican",
-    "value": "62-36",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Fred Richard, an American artistic gymnast, is from here",
     "value": "fred richard",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Norfolk County, in southeastern Massachusetts",
+    "value": "norfolk",
     "review": false
    },
    {
@@ -4034,6 +4028,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 236 feet above sea level",
     "value": "236",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 62% Democratic and 36% Republican",
+    "value": "62-36",
+    "review": false
    }
   ]
  },
@@ -4050,22 +4050,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Hampden County, in western Massachusetts",
-    "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city was essentially tied — roughly 49% Democratic and 49% Republican",
-    "value": "49-49",
-    "review": false
-   },
-   {
     "type": "nickname",
     "text": "Locals know it as “West Side, Crossroads of New England”",
     "value": "west side, crossroads of new england",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Hampden County, in western Massachusetts",
+    "value": "hampden",
+    "review": false
    },
    {
     "type": "established",
@@ -4096,6 +4090,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 66 feet above sea level",
     "value": "66",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city was essentially tied — roughly 49% Democratic and 49% Republican",
+    "value": "49-49",
+    "review": false
    }
   ]
  },
@@ -4112,21 +4112,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Hampden County, in western Massachusetts",
-    "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 44% Democratic and 54% Republican",
-    "value": "44-54",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Creighton Abrams, a Vietnam War commander, is among the notable people associated with this place",
     "value": "creighton abrams",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Hampden County, in western Massachusetts",
+    "value": "hampden",
     "review": false
    },
    {
@@ -4158,6 +4152,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 89 feet above sea level",
     "value": "89",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 44% Democratic and 54% Republican",
+    "value": "44-54",
+    "review": false
    }
   ]
  },
@@ -4174,21 +4174,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Plymouth County, in southeastern Massachusetts",
-    "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city was essentially tied — roughly 49% Democratic and 49% Republican",
-    "value": "49-49",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Is the birthplace of Nathaniel Ames, publisher of the first annual almanac",
     "value": "nathaniel ames",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Plymouth County, in southeastern Massachusetts",
+    "value": "plymouth",
     "review": false
    },
    {
@@ -4220,6 +4214,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 105 feet above sea level",
     "value": "105",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city was essentially tied — roughly 49% Democratic and 49% Republican",
+    "value": "49-49",
+    "review": false
    }
   ]
  },
@@ -4236,21 +4236,21 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Norfolk County, in southeastern Massachusetts",
-    "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 71% Democratic and 27% Republican",
-    "value": "71-27",
+    "type": "notable",
+    "text": "Is the birthplace of George H. W. Bush, the 41st president of the United States",
+    "value": "george h. w. bush",
     "review": false
    },
    {
     "type": "notable",
-    "text": "Is the birthplace of George H. W. Bush, the 41st president of the United States",
-    "value": "george h. w. bush",
+    "text": "Is the birthplace of Tim Bulman, an NFL player",
+    "value": "tim bulman",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Norfolk County, in southeastern Massachusetts",
+    "value": "norfolk",
     "review": false
    },
    {
@@ -4278,9 +4278,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "notable",
-    "text": "Is the birthplace of Tim Bulman, an NFL player",
-    "value": "tim bulman",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 71% Democratic and 27% Republican",
+    "value": "71-27",
     "review": false
    }
   ]
@@ -4298,22 +4298,22 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Essex County, in northeastern Massachusetts",
-    "value": "essex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 44% Democratic and 54% Republican",
-    "value": "44-54",
-    "review": false
-   },
-   {
     "type": "firsts",
     "text": "Is the site of the first integrated iron works in North America",
     "value": "the first integrated iron works in north america",
     "review": true
+   },
+   {
+    "type": "motto",
+    "text": "Its motto is “Sachems”",
+    "value": "sachems",
+    "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Essex County, in northeastern Massachusetts",
+    "value": "essex",
+    "review": false
    },
    {
     "type": "established",
@@ -4346,10 +4346,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "motto",
-    "text": "Its motto is “Sachems”",
-    "value": "sachems",
-    "review": true
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 44% Democratic and 54% Republican",
+    "value": "44-54",
+    "review": false
    }
   ]
  },
@@ -4366,22 +4366,22 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Essex County, in northeastern Massachusetts",
-    "value": "essex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 54% Democratic and 44% Republican",
-    "value": "54-44",
-    "review": false
-   },
-   {
     "type": "nickname",
     "text": "Locals know it as “Oniontown”",
     "value": "oniontown",
     "review": true
+   },
+   {
+    "type": "motto",
+    "text": "Its motto is “The King Unwilling”",
+    "value": "the king unwilling",
+    "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Essex County, in northeastern Massachusetts",
+    "value": "essex",
+    "review": false
    },
    {
     "type": "established",
@@ -4414,10 +4414,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "motto",
-    "text": "Its motto is “The King Unwilling”",
-    "value": "the king unwilling",
-    "review": true
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 54% Democratic and 44% Republican",
+    "value": "54-44",
+    "review": false
    }
   ]
  },
@@ -4434,21 +4434,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 77% Democratic and 20% Republican",
-    "value": "77-20",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Sebastian Junger, an author and journalist, is among the notable people associated with this place",
     "value": "sebastian junger",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
     "review": false
    },
    {
@@ -4474,6 +4468,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 43 feet above sea level",
     "value": "43",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 77% Democratic and 20% Republican",
+    "value": "77-20",
+    "review": false
    }
   ]
  },
@@ -4490,22 +4490,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 59% Democratic and 39% Republican",
-    "value": "59-39",
-    "review": false
-   },
-   {
     "type": "homeOf",
     "text": "Is home to Lake Quannapowitt",
     "value": "lake quannapowitt",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
+    "review": false
    },
    {
     "type": "established",
@@ -4523,6 +4517,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "elevation",
     "text": "Sits about 98 feet above sea level",
     "value": "98",
+    "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 59% Democratic and 39% Republican",
+    "value": "59-39",
     "review": false
    }
   ]
@@ -4546,12 +4546,6 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 55% Democratic and 42% Republican",
-    "value": "55-42",
-    "review": false
-   },
-   {
     "type": "established",
     "text": "First settled in 1659; incorporated in 1724",
     "value": "1659-1724",
@@ -4567,6 +4561,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "elevation",
     "text": "Sits about 151 feet above sea level",
     "value": "151",
+    "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 55% Democratic and 42% Republican",
+    "value": "55-42",
     "review": false
    }
   ]
@@ -4584,22 +4584,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 58% Democratic and 39% Republican",
-    "value": "58-39",
-    "review": false
-   },
-   {
     "type": "nickname",
     "text": "Locals know it as “Burly, B-Town”",
     "value": "burly, b-town",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
+    "review": false
    },
    {
     "type": "established",
@@ -4630,6 +4624,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 217 feet above sea level",
     "value": "217",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 58% Democratic and 39% Republican",
+    "value": "58-39",
+    "review": false
    }
   ]
  },
@@ -4646,21 +4646,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Plymouth County, in southeastern Massachusetts",
-    "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 52% Democratic and 47% Republican",
-    "value": "52-47",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "David Warsofsky, an NHL player, is among the notable people associated with this place",
     "value": "david warsofsky",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Plymouth County, in southeastern Massachusetts",
+    "value": "plymouth",
     "review": false
    },
    {
@@ -4692,6 +4686,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 16 feet above sea level",
     "value": "16",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 52% Democratic and 47% Republican",
+    "value": "52-47",
+    "review": false
    }
   ]
  },
@@ -4708,21 +4708,21 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 64% Democratic and 34% Republican",
-    "value": "64-34",
-    "review": false
-   },
-   {
     "type": "landmark",
     "text": "Nathaniel Parker Red House is listed on the National Register of Historic Places",
     "value": "nathaniel parker red house",
+    "review": false
+   },
+   {
+    "type": "namedFor",
+    "text": "Takes its name from a large town in Berkshire, England",
+    "value": "reading, england",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
     "review": false
    },
    {
@@ -4756,9 +4756,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "namedFor",
-    "text": "Takes its name from a large town in Berkshire, England",
-    "value": "reading, england",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 64% Democratic and 34% Republican",
+    "value": "64-34",
     "review": false
    }
   ]
@@ -4776,22 +4776,34 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Norfolk County, in southeastern Massachusetts",
-    "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 64% Democratic and 34% Republican",
-    "value": "64-34",
-    "review": false
-   },
-   {
     "type": "homeOf",
     "text": "Is home to the Fairbanks House",
     "value": "the fairbanks house",
     "review": true
+   },
+   {
+    "type": "namedFor",
+    "text": "Takes its name from a village in Essex, England",
+    "value": "dedham, essex",
+    "review": false
+   },
+   {
+    "type": "motto",
+    "text": "Its motto is “Contentment”",
+    "value": "contentment",
+    "review": true
+   },
+   {
+    "type": "countySeat",
+    "text": "Serves as the county seat of Norfolk County",
+    "value": "norfolk",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Norfolk County, in southeastern Massachusetts",
+    "value": "norfolk",
+    "review": false
    },
    {
     "type": "established",
@@ -4824,22 +4836,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "countySeat",
-    "text": "Serves as the county seat of Norfolk County",
-    "value": "norfolk",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 64% Democratic and 34% Republican",
+    "value": "64-34",
     "review": false
-   },
-   {
-    "type": "namedFor",
-    "text": "Takes its name from a village in Essex, England",
-    "value": "dedham, essex",
-    "review": false
-   },
-   {
-    "type": "motto",
-    "text": "Its motto is “Contentment”",
-    "value": "contentment",
-    "review": true
    }
   ]
  },
@@ -4856,22 +4856,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Bristol County, in southeastern Massachusetts",
-    "value": "bristol",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 57% Democratic and 41% Republican",
-    "value": "57-41",
-    "review": false
-   },
-   {
     "type": "nickname",
     "text": "Locals know it as “Shoveltown”",
     "value": "shoveltown",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Bristol County, in southeastern Massachusetts",
+    "value": "bristol",
+    "review": false
    },
    {
     "type": "established",
@@ -4902,6 +4896,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 112 feet above sea level",
     "value": "112",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 57% Democratic and 41% Republican",
+    "value": "57-41",
+    "review": false
    }
   ]
  },
@@ -4918,21 +4918,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Barnstable County, in Cape Cod",
-    "value": "barnstable",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 57% Democratic and 41% Republican",
-    "value": "57-41",
-    "review": false
-   },
-   {
     "type": "namedFor",
     "text": "Takes its name from a seaside town in Norfolk, England",
     "value": "great yarmouth, norfolk",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Barnstable County, in Cape Cod",
+    "value": "barnstable",
     "review": false
    },
    {
@@ -4964,6 +4958,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 30 feet above sea level",
     "value": "30",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 57% Democratic and 41% Republican",
+    "value": "57-41",
+    "review": false
    }
   ]
  },
@@ -4980,21 +4980,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 65% Democratic and 32% Republican",
-    "value": "65-32",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Is the birthplace of Joel Abbot, a noted naval officer",
     "value": "joel abbot",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
     "review": false
    },
    {
@@ -5026,6 +5020,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 407 feet above sea level",
     "value": "407",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 65% Democratic and 32% Republican",
+    "value": "65-32",
+    "review": false
    }
   ]
  },
@@ -5042,22 +5042,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Norfolk County, in southeastern Massachusetts",
-    "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 60% Democratic and 38% Republican",
-    "value": "60-38",
-    "review": false
-   },
-   {
     "type": "motto",
     "text": "Its motto is “Ense Petit Placidam Sub Libertate Quietem”",
     "value": "ense petit placidam sub libertate quietem",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Norfolk County, in southeastern Massachusetts",
+    "value": "norfolk",
+    "review": false
    },
    {
     "type": "established",
@@ -5088,6 +5082,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 98 feet above sea level",
     "value": "98",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 60% Democratic and 38% Republican",
+    "value": "60-38",
+    "review": false
    }
   ]
  },
@@ -5104,22 +5104,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Plymouth County, in southeastern Massachusetts",
-    "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 65% Democratic and 33% Republican",
-    "value": "65-33",
-    "review": false
-   },
-   {
     "type": "nickname",
     "text": "Locals know it as “Bucket Town”",
     "value": "bucket town",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Plymouth County, in southeastern Massachusetts",
+    "value": "plymouth",
+    "review": false
    },
    {
     "type": "established",
@@ -5150,6 +5144,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 59 feet above sea level",
     "value": "59",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 65% Democratic and 33% Republican",
+    "value": "65-33",
+    "review": false
    }
   ]
  },
@@ -5166,22 +5166,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Plymouth County, in southeastern Massachusetts",
-    "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 42% Democratic and 56% Republican",
-    "value": "42-56",
-    "review": false
-   },
-   {
     "type": "motto",
     "text": "Its motto is “Cranberry Capital of the World”",
     "value": "cranberry capital of the world",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Plymouth County, in southeastern Massachusetts",
+    "value": "plymouth",
+    "review": false
    },
    {
     "type": "established",
@@ -5212,6 +5206,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 141 feet above sea level",
     "value": "141",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 42% Democratic and 56% Republican",
+    "value": "42-56",
+    "review": false
    }
   ]
  },
@@ -5228,22 +5228,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 78% Democratic and 19% Republican",
-    "value": "78-19",
-    "review": false
-   },
-   {
     "type": "nickname",
     "text": "Locals know it as “The Ton”",
     "value": "the ton",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
+    "review": false
    },
    {
     "type": "established",
@@ -5274,6 +5268,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 259 feet above sea level",
     "value": "259",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 78% Democratic and 19% Republican",
+    "value": "78-19",
+    "review": false
    }
   ]
  },
@@ -5290,21 +5290,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Bristol County, in southeastern Massachusetts",
-    "value": "bristol",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 57% Democratic and 40% Republican",
-    "value": "57-40",
-    "review": false
-   },
-   {
     "type": "landmark",
     "text": "Fisher–Richardson House is listed on the National Register of Historic Places",
     "value": "fisher–richardson house",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Bristol County, in southeastern Massachusetts",
+    "value": "bristol",
     "review": false
    },
    {
@@ -5336,6 +5330,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 161 feet above sea level",
     "value": "161",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 57% Democratic and 40% Republican",
+    "value": "57-40",
+    "review": false
    }
   ]
  },
@@ -5352,22 +5352,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 51% Democratic and 47% Republican",
-    "value": "51-47",
-    "review": false
-   },
-   {
     "type": "nickname",
     "text": "Locals know it as “Wilmy”",
     "value": "wilmy",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
+    "review": false
    },
    {
     "type": "established",
@@ -5398,6 +5392,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 95 feet above sea level",
     "value": "95",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 51% Democratic and 47% Republican",
+    "value": "51-47",
+    "review": false
    }
   ]
  },
@@ -5414,21 +5414,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Plymouth County, in southeastern Massachusetts",
-    "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town was essentially tied — roughly 50% Democratic and 48% Republican",
-    "value": "50-48",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This town is home to the oldest nail manufacturer in the United States",
     "value": "tremont nail",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Plymouth County, in southeastern Massachusetts",
+    "value": "plymouth",
     "review": false
    },
    {
@@ -5460,6 +5454,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 20 feet above sea level",
     "value": "20",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town was essentially tied — roughly 50% Democratic and 48% Republican",
+    "value": "50-48",
+    "review": false
    }
   ]
  },
@@ -5476,21 +5476,21 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 57% Democratic and 41% Republican",
-    "value": "57-41",
-    "review": false
-   },
-   {
     "type": "landmark",
     "text": "Old Burying Ground is listed on the National Register of Historic Places",
     "value": "old burying ground",
+    "review": false
+   },
+   {
+    "type": "birthplace",
+    "text": "Is the birthplace of Olympic figure-skating medalist Nancy Kerrigan",
+    "value": "nancy kerrigan",
+    "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
     "review": false
    },
    {
@@ -5524,10 +5524,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "birthplace",
-    "text": "Is the birthplace of Olympic figure-skating medalist Nancy Kerrigan",
-    "value": "nancy kerrigan",
-    "review": true
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 57% Democratic and 41% Republican",
+    "value": "57-41",
+    "review": false
    }
   ]
  },
@@ -5544,21 +5544,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 70% Democratic and 28% Republican",
-    "value": "70-28",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This is one of the wealthiest municipalities in Massachusetts",
     "value": "wealthy",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
     "review": false
    },
    {
@@ -5590,6 +5584,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 62 feet above sea level",
     "value": "62",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 70% Democratic and 28% Republican",
+    "value": "70-28",
+    "review": false
    }
   ]
  },
@@ -5606,15 +5606,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
+    "type": "demonym",
+    "text": "People from here are called Westboronian",
+    "value": "westboronian",
     "review": false
    },
    {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 68% Democratic and 29% Republican",
-    "value": "68-29",
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
     "review": false
    },
    {
@@ -5642,9 +5642,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "demonym",
-    "text": "People from here are called Westboronian",
-    "value": "westboronian",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 68% Democratic and 29% Republican",
+    "value": "68-29",
     "review": false
    }
   ]
@@ -5662,22 +5662,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 52% Democratic and 46% Republican",
-    "value": "52-46",
-    "review": false
-   },
-   {
     "type": "nickname",
     "text": "Locals know it as “The Chair City, G-Vegas”",
     "value": "the chair city, g-vegas",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
+    "review": false
    },
    {
     "type": "established",
@@ -5702,6 +5696,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,063 feet above sea level",
     "value": "1063",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 52% Democratic and 46% Republican",
+    "value": "52-46",
+    "review": false
    }
   ]
  },
@@ -5718,21 +5718,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Hampden County, in western Massachusetts",
-    "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 45% Democratic and 53% Republican",
-    "value": "45-53",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This town began as Stony Hill Parish before incorporating separately in 1774",
     "value": "stony hill parish",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Hampden County, in western Massachusetts",
+    "value": "hampden",
     "review": false
    },
    {
@@ -5752,6 +5746,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 551 feet above sea level",
     "value": "551",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 45% Democratic and 53% Republican",
+    "value": "45-53",
+    "review": false
    }
   ]
  },
@@ -5768,21 +5768,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Barnstable County, in Cape Cod",
-    "value": "barnstable",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 52% Democratic and 47% Republican",
-    "value": "52-47",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Peter Gammons, a sportswriter, is among the notable people associated with this place",
     "value": "peter gammons",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Barnstable County, in Cape Cod",
+    "value": "barnstable",
     "review": false
    },
    {
@@ -5814,6 +5808,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 43 feet above sea level",
     "value": "43",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 52% Democratic and 47% Republican",
+    "value": "52-47",
+    "review": false
    }
   ]
  },
@@ -5830,21 +5830,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Essex County, in northeastern Massachusetts",
-    "value": "essex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 69% Democratic and 29% Republican",
-    "value": "69-29",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Elbridge Gerry, the fifth Vice President of the United States, is among the notable people associated with this place",
     "value": "elbridge gerry",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Essex County, in northeastern Massachusetts",
+    "value": "essex",
     "review": false
    },
    {
@@ -5876,6 +5870,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 66 feet above sea level",
     "value": "66",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 69% Democratic and 29% Republican",
+    "value": "69-29",
+    "review": false
    }
   ]
  },
@@ -5892,22 +5892,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Barnstable County, in Cape Cod",
-    "value": "barnstable",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 53% Democratic and 45% Republican",
-    "value": "53-45",
-    "review": false
-   },
-   {
     "type": "motto",
     "text": "Its motto is “Post Tot Naufracia Portus”",
     "value": "post tot naufracia portus",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Barnstable County, in Cape Cod",
+    "value": "barnstable",
+    "review": false
    },
    {
     "type": "established",
@@ -5938,6 +5932,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 20 feet above sea level",
     "value": "20",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 53% Democratic and 45% Republican",
+    "value": "53-45",
+    "review": false
    }
   ]
  },
@@ -5957,12 +5957,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 61% Democratic and 37% Republican",
-    "value": "61-37",
     "review": false
    },
    {
@@ -5994,6 +5988,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 260 feet above sea level",
     "value": "260",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 61% Democratic and 37% Republican",
+    "value": "61-37",
+    "review": false
    }
   ]
  },
@@ -6010,21 +6010,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 56% Democratic and 42% Republican",
-    "value": "56-42",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "Founded on All Hallows' Eve in 1741, its town common was donated by John Hancock",
     "value": "john hancock",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
     "review": false
    },
    {
@@ -6056,6 +6050,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 860 feet above sea level",
     "value": "860",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 56% Democratic and 42% Republican",
+    "value": "56-42",
+    "review": false
    }
   ]
  },
@@ -6072,22 +6072,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 60% Democratic and 38% Republican",
-    "value": "60-38",
-    "review": false
-   },
-   {
     "type": "homeOf",
     "text": "Is home to a Nipmuc village known as Hassanamisco Reservation",
     "value": "a nipmuc village known as hassanamisco reservation",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
+    "review": false
    },
    {
     "type": "established",
@@ -6118,6 +6112,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 430 feet above sea level",
     "value": "430",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 60% Democratic and 38% Republican",
+    "value": "60-38",
+    "review": false
    }
   ]
  },
@@ -6134,21 +6134,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Suffolk County, in northeastern Massachusetts",
-    "value": "suffolk",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 56% Democratic and 43% Republican",
-    "value": "56-43",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Mark Bavaro, a former National Football League player, is among the notable people associated with this place",
     "value": "mark bavaro",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Suffolk County, in northeastern Massachusetts",
+    "value": "suffolk",
     "review": false
    },
    {
@@ -6180,6 +6174,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 36 feet above sea level",
     "value": "36",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 56% Democratic and 43% Republican",
+    "value": "56-43",
+    "review": false
    }
   ]
  },
@@ -6196,22 +6196,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Bristol County, in southeastern Massachusetts",
-    "value": "bristol",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town was essentially tied — roughly 50% Democratic and 48% Republican",
-    "value": "50-48",
-    "review": false
-   },
-   {
     "type": "college",
     "text": "Home to Wheaton College",
     "value": "wheaton college",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Bristol County, in southeastern Massachusetts",
+    "value": "bristol",
+    "review": false
    },
    {
     "type": "established",
@@ -6242,6 +6236,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 105 feet above sea level",
     "value": "105",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town was essentially tied — roughly 50% Democratic and 48% Republican",
+    "value": "50-48",
+    "review": false
    }
   ]
  },
@@ -6261,12 +6261,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "county",
     "text": "Sits in Plymouth County, in southeastern Massachusetts",
     "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 62% Democratic and 36% Republican",
-    "value": "62-36",
     "review": false
    },
    {
@@ -6298,6 +6292,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 30 feet above sea level",
     "value": "30",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 62% Democratic and 36% Republican",
+    "value": "62-36",
+    "review": false
    }
   ]
  },
@@ -6314,21 +6314,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 75% Democratic and 23% Republican",
-    "value": "75-23",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This town contributed the most militia during King Philip's War",
     "value": "king philip's war",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
     "review": false
    },
    {
@@ -6354,6 +6348,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 190 feet above sea level",
     "value": "190",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 75% Democratic and 23% Republican",
+    "value": "75-23",
+    "review": false
    }
   ]
  },
@@ -6370,22 +6370,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 68% Democratic and 30% Republican",
-    "value": "68-30",
-    "review": false
-   },
-   {
     "type": "nickname",
     "text": "Locals know it as “Clock Town”",
     "value": "clock town",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
+    "review": false
    },
    {
     "type": "established",
@@ -6416,6 +6410,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 187 feet above sea level",
     "value": "187",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 68% Democratic and 30% Republican",
+    "value": "68-30",
+    "review": false
    }
   ]
  },
@@ -6432,21 +6432,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 67% Democratic and 31% Republican",
-    "value": "67-31",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This town is the starting point of the Boston Marathon",
     "value": "boston marathon",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
     "review": false
    },
    {
@@ -6472,6 +6466,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 410 feet above sea level",
     "value": "410",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 67% Democratic and 31% Republican",
+    "value": "67-31",
+    "review": false
    }
   ]
  },
@@ -6488,22 +6488,22 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Norfolk County, in southeastern Massachusetts",
-    "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 54% Democratic and 43% Republican",
-    "value": "54-43",
-    "review": false
-   },
-   {
     "type": "nickname",
     "text": "Locals know it as “The Gem of Norfolk County”",
     "value": "the gem of norfolk county",
     "review": true
+   },
+   {
+    "type": "namedFor",
+    "text": "Takes its name from Charles James Fox",
+    "value": "charles james fox",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Norfolk County, in southeastern Massachusetts",
+    "value": "norfolk",
+    "review": false
    },
    {
     "type": "established",
@@ -6536,9 +6536,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "namedFor",
-    "text": "Takes its name from Charles James Fox",
-    "value": "charles james fox",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 54% Democratic and 43% Republican",
+    "value": "54-43",
     "review": false
    }
   ]
@@ -6556,21 +6556,21 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Norfolk County, in southeastern Massachusetts",
-    "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 71% Democratic and 26% Republican",
-    "value": "71-26",
+    "type": "notable",
+    "text": "John Brebbia, an MLB pitcher for the Chicago White Sox, is among the notable people associated with this place",
+    "value": "john brebbia",
     "review": false
    },
    {
     "type": "notable",
-    "text": "John Brebbia, an MLB pitcher for the Chicago White Sox, is among the notable people associated with this place",
-    "value": "john brebbia",
+    "text": "Jake Fishman, an MLB and Team Israel baseball player, is among the notable people associated with this place",
+    "value": "jake fishman",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Norfolk County, in southeastern Massachusetts",
+    "value": "norfolk",
     "review": false
    },
    {
@@ -6604,9 +6604,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "notable",
-    "text": "Jake Fishman, an MLB and Team Israel baseball player, is among the notable people associated with this place",
-    "value": "jake fishman",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 71% Democratic and 26% Republican",
+    "value": "71-26",
     "review": false
    }
   ]
@@ -6624,21 +6624,21 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 82% Democratic and 16% Republican",
-    "value": "82-16",
-    "review": false
-   },
-   {
     "type": "popCulture",
     "text": "Assassin’s Creed III and Assassin’s Creed Valhalla both feature this town",
     "value": "assassin’s creed",
+    "review": false
+   },
+   {
+    "type": "firsts",
+    "text": "Home to the first inland colonial settlement in New England",
+    "value": "inland colonial settlement in new england",
+    "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
     "review": false
    },
    {
@@ -6672,10 +6672,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "firsts",
-    "text": "Home to the first inland colonial settlement in New England",
-    "value": "inland colonial settlement in new england",
-    "review": true
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 82% Democratic and 16% Republican",
+    "value": "82-16",
+    "review": false
    }
   ]
  },
@@ -6692,21 +6692,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Plymouth County, in southeastern Massachusetts",
-    "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 47% Democratic and 51% Republican",
-    "value": "47-51",
-    "review": false
-   },
-   {
     "type": "namedFor",
     "text": "Takes its name from a Welsh town famous for its castle",
     "value": "pembroke, wales",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Plymouth County, in southeastern Massachusetts",
+    "value": "plymouth",
     "review": false
    },
    {
@@ -6738,6 +6732,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 69 feet above sea level",
     "value": "69",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 47% Democratic and 51% Republican",
+    "value": "47-51",
+    "review": false
    }
   ]
  },
@@ -6754,21 +6754,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Bristol County, in southeastern Massachusetts",
-    "value": "bristol",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 47% Democratic and 51% Republican",
-    "value": "47-51",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Pamela Bustin, a 1996 Olympic field hockey player, is among the notable people associated with this place",
     "value": "pamela bustin",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Bristol County, in southeastern Massachusetts",
+    "value": "bristol",
     "review": false
    },
    {
@@ -6800,6 +6794,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 49 feet above sea level",
     "value": "49",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 47% Democratic and 51% Republican",
+    "value": "47-51",
+    "review": false
    }
   ]
  },
@@ -6816,21 +6816,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Essex County, in northeastern Massachusetts",
-    "value": "essex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 72% Democratic and 27% Republican",
-    "value": "72-27",
-    "review": false
-   },
-   {
     "type": "popCulture",
     "text": "It inspired H. P. Lovecraft’s fictional town of Innsmouth",
     "value": "innsmouth",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Essex County, in northeastern Massachusetts",
+    "value": "essex",
     "review": false
    },
    {
@@ -6856,6 +6850,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 36 feet above sea level",
     "value": "36",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 72% Democratic and 27% Republican",
+    "value": "72-27",
+    "review": false
    }
   ]
  },
@@ -6872,22 +6872,22 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Hampshire County, in western Massachusetts",
-    "value": "hampshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 63% Democratic and 34% Republican",
-    "value": "63-34",
-    "review": false
-   },
-   {
     "type": "homeOf",
     "text": "Is home to Mount Holyoke College",
     "value": "mount holyoke college",
     "review": true
+   },
+   {
+    "type": "motto",
+    "text": "Its motto is “Agriculture, Education, Manufactures”",
+    "value": "agriculture, education, manufactures",
+    "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Hampshire County, in western Massachusetts",
+    "value": "hampshire",
+    "review": false
    },
    {
     "type": "established",
@@ -6920,10 +6920,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "motto",
-    "text": "Its motto is “Agriculture, Education, Manufactures”",
-    "value": "agriculture, education, manufactures",
-    "review": true
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 63% Democratic and 34% Republican",
+    "value": "63-34",
+    "review": false
    }
   ]
  },
@@ -6940,21 +6940,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Plymouth County, in southeastern Massachusetts",
-    "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town was essentially tied — roughly 49% Democratic and 49% Republican",
-    "value": "49-49",
-    "review": false
-   },
-   {
     "type": "landmark",
     "text": "Grand Army of the Republic Hall is listed on the National Register of Historic Places",
     "value": "grand army of the republic hall",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Plymouth County, in southeastern Massachusetts",
+    "value": "plymouth",
     "review": false
    },
    {
@@ -6986,6 +6980,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 141 feet above sea level",
     "value": "141",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town was essentially tied — roughly 49% Democratic and 49% Republican",
+    "value": "49-49",
+    "review": false
    }
   ]
  },
@@ -7002,21 +7002,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 45% Democratic and 53% Republican",
-    "value": "45-53",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "Textile pioneer Samuel Slater founded this town and built mills here",
     "value": "samuel slater",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
     "review": false
    },
    {
@@ -7042,6 +7036,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 460 feet above sea level",
     "value": "460",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 45% Democratic and 53% Republican",
+    "value": "45-53",
+    "review": false
    }
   ]
  },
@@ -7058,15 +7058,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Franklin County, in western Massachusetts",
+    "type": "countySeat",
+    "text": "Serves as the county seat of Franklin County",
     "value": "franklin",
     "review": false
    },
    {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 70% Democratic and 26% Republican",
-    "value": "70-26",
+    "type": "county",
+    "text": "Sits in Franklin County, in western Massachusetts",
+    "value": "franklin",
     "review": false
    },
    {
@@ -7094,9 +7094,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "countySeat",
-    "text": "Serves as the county seat of Franklin County",
-    "value": "franklin",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 70% Democratic and 26% Republican",
+    "value": "70-26",
     "review": false
    }
   ]
@@ -7114,22 +7114,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city was essentially tied — roughly 50% Democratic and 48% Republican",
-    "value": "50-48",
-    "review": false
-   },
-   {
     "type": "nickname",
     "text": "Locals know it as “The Eye of the Commonwealth”",
     "value": "the eye of the commonwealth",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
+    "review": false
    },
    {
     "type": "established",
@@ -7160,6 +7154,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 489 feet above sea level",
     "value": "489",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city was essentially tied — roughly 50% Democratic and 48% Republican",
+    "value": "50-48",
+    "review": false
    }
   ]
  },
@@ -7176,22 +7176,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Essex County, in northeastern Massachusetts",
-    "value": "essex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 64% Democratic and 34% Republican",
-    "value": "64-34",
-    "review": false
-   },
-   {
     "type": "nickname",
     "text": "Locals know it as “Carriagetown”",
     "value": "carriagetown",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Essex County, in northeastern Massachusetts",
+    "value": "essex",
+    "review": false
    },
    {
     "type": "established",
@@ -7222,6 +7216,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 49 feet above sea level",
     "value": "49",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 64% Democratic and 34% Republican",
+    "value": "64-34",
+    "review": false
    }
   ]
  },
@@ -7238,21 +7238,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Bristol County, in southeastern Massachusetts",
-    "value": "bristol",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 43% Democratic and 56% Republican",
-    "value": "43-56",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "In 1667, a Baptist church fleeing religious intolerance relocated here",
     "value": "baptist church",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Bristol County, in southeastern Massachusetts",
+    "value": "bristol",
     "review": false
    },
    {
@@ -7284,6 +7278,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 23 feet above sea level",
     "value": "23",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 43% Democratic and 56% Republican",
+    "value": "43-56",
+    "review": false
    }
   ]
  },
@@ -7300,21 +7300,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Plymouth County, in southeastern Massachusetts",
-    "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town was essentially tied — roughly 49% Democratic and 49% Republican",
-    "value": "49-49",
-    "review": false
-   },
-   {
     "type": "namedFor",
     "text": "Takes its name from Abingdon-on-Thames, UK",
     "value": "abingdon-on-thames, uk",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Plymouth County, in southeastern Massachusetts",
+    "value": "plymouth",
     "review": false
    },
    {
@@ -7340,6 +7334,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 108 feet above sea level",
     "value": "108",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town was essentially tied — roughly 49% Democratic and 49% Republican",
+    "value": "49-49",
+    "review": false
    }
   ]
  },
@@ -7356,21 +7356,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Norfolk County, in southeastern Massachusetts",
-    "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town was essentially tied — roughly 49% Democratic and 49% Republican",
-    "value": "49-49",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Geoff Bodine, a NASCAR driver, is among the notable people associated with this place",
     "value": "geoff bodine",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Norfolk County, in southeastern Massachusetts",
+    "value": "norfolk",
     "review": false
    },
    {
@@ -7390,6 +7384,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 292 feet above sea level",
     "value": "292",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town was essentially tied — roughly 49% Democratic and 49% Republican",
+    "value": "49-49",
+    "review": false
    }
   ]
  },
@@ -7406,21 +7406,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 52% Democratic and 45% Republican",
-    "value": "52-45",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Tyler Beede, a baseball pitcher for the Pittsburgh Pirates, is among the notable people associated with this place",
     "value": "tyler beede",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
     "review": false
    },
    {
@@ -7446,6 +7440,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 604 feet above sea level",
     "value": "604",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 52% Democratic and 45% Republican",
+    "value": "52-45",
+    "review": false
    }
   ]
  },
@@ -7462,21 +7462,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Hampden County, in western Massachusetts",
-    "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city was essentially tied — roughly 50% Democratic and 49% Republican",
-    "value": "50-49",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Is the hometown of Erik P. Kraft, a writer whose novel Miracle Wimp is set here",
     "value": "erik p. kraft",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Hampden County, in western Massachusetts",
+    "value": "hampden",
     "review": false
    },
    {
@@ -7508,6 +7502,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 226 feet above sea level",
     "value": "226",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city was essentially tied — roughly 50% Democratic and 49% Republican",
+    "value": "50-49",
+    "review": false
    }
   ]
  },
@@ -7524,21 +7524,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Bristol County, in southeastern Massachusetts",
-    "value": "bristol",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 46% Democratic and 53% Republican",
-    "value": "46-53",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This was the westernmost port in the early Massachusetts Bay Colony",
     "value": "westernmost port",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Bristol County, in southeastern Massachusetts",
+    "value": "bristol",
     "review": false
    },
    {
@@ -7570,6 +7564,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 49 feet above sea level",
     "value": "49",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 46% Democratic and 53% Republican",
+    "value": "46-53",
+    "review": false
    }
   ]
  },
@@ -7586,21 +7586,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town was essentially tied — roughly 48% Democratic and 50% Republican",
-    "value": "48-50",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Is the birthplace of Royal C. Taft, a governor of Rhode Island",
     "value": "royal c. taft",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
     "review": false
    },
    {
@@ -7626,6 +7620,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 299 feet above sea level",
     "value": "299",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town was essentially tied — roughly 48% Democratic and 50% Republican",
+    "value": "48-50",
+    "review": false
    }
   ]
  },
@@ -7642,21 +7642,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Norfolk County, in southeastern Massachusetts",
-    "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 62% Democratic and 35% Republican",
-    "value": "62-35",
-    "review": false
-   },
-   {
     "type": "landmark",
     "text": "Colburn School is listed on the National Register of Historic Places",
     "value": "colburn school",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Norfolk County, in southeastern Massachusetts",
+    "value": "norfolk",
     "review": false
    },
    {
@@ -7682,6 +7676,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 220 feet above sea level",
     "value": "220",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 62% Democratic and 35% Republican",
+    "value": "62-35",
+    "review": false
    }
   ]
  },
@@ -7698,21 +7698,21 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Hampshire County, in western Massachusetts",
-    "value": "hampshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 71% Democratic and 25% Republican",
-    "value": "71-25",
-    "review": false
-   },
-   {
     "type": "landmark",
     "text": "Emily Williston Memorial Library is listed on the National Register of Historic Places",
     "value": "emily williston memorial library",
+    "review": false
+   },
+   {
+    "type": "motto",
+    "text": "Its motto is “Artes et Literæ cum Virtute Conjunctæ”",
+    "value": "artes et literæ cum virtute conjunctæ",
+    "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Hampshire County, in western Massachusetts",
+    "value": "hampshire",
     "review": false
    },
    {
@@ -7746,10 +7746,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "motto",
-    "text": "Its motto is “Artes et Literæ cum Virtute Conjunctæ”",
-    "value": "artes et literæ cum virtute conjunctæ",
-    "review": true
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 71% Democratic and 25% Republican",
+    "value": "71-25",
+    "review": false
    }
   ]
  },
@@ -7766,21 +7766,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Plymouth County, in southeastern Massachusetts",
-    "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 60% Democratic and 38% Republican",
-    "value": "60-38",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This town may be named after Myles Standish's ancestral home in England",
     "value": "myles standish",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Plymouth County, in southeastern Massachusetts",
+    "value": "plymouth",
     "review": false
    },
    {
@@ -7812,6 +7806,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 36 feet above sea level",
     "value": "36",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 60% Democratic and 38% Republican",
+    "value": "60-38",
+    "review": false
    }
   ]
  },
@@ -7828,21 +7828,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Bristol County, in southeastern Massachusetts",
-    "value": "bristol",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town was essentially tied — roughly 50% Democratic and 48% Republican",
-    "value": "50-48",
-    "review": false
-   },
-   {
     "type": "landmark",
     "text": "Oxford School is listed on the National Register of Historic Places",
     "value": "oxford school",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Bristol County, in southeastern Massachusetts",
+    "value": "bristol",
     "review": false
    },
    {
@@ -7874,6 +7868,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 16 feet above sea level",
     "value": "16",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town was essentially tied — roughly 50% Democratic and 48% Republican",
+    "value": "50-48",
+    "review": false
    }
   ]
  },
@@ -7890,21 +7890,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Hampden County, in western Massachusetts",
-    "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 62% Democratic and 36% Republican",
-    "value": "62-36",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "Princeton University's neo-Gothic library is made of brownstone quarried here",
     "value": "brownstone",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Hampden County, in western Massachusetts",
+    "value": "hampden",
     "review": false
    },
    {
@@ -7936,6 +7930,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 161 feet above sea level",
     "value": "161",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 62% Democratic and 36% Republican",
+    "value": "62-36",
+    "review": false
    }
   ]
  },
@@ -7952,15 +7952,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
+    "type": "demonym",
+    "text": "People from here are called Northboroners",
+    "value": "northboroners",
     "review": false
    },
    {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 64% Democratic and 33% Republican",
-    "value": "64-33",
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
     "review": false
    },
    {
@@ -7994,9 +7994,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "demonym",
-    "text": "People from here are called Northboroners",
-    "value": "northboroners",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 64% Democratic and 33% Republican",
+    "value": "64-33",
     "review": false
    }
   ]
@@ -8017,12 +8017,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 53% Democratic and 45% Republican",
-    "value": "53-45",
     "review": false
    },
    {
@@ -8054,6 +8048,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 98 feet above sea level",
     "value": "98",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 53% Democratic and 45% Republican",
+    "value": "53-45",
+    "review": false
    }
   ]
  },
@@ -8073,12 +8073,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "county",
     "text": "Sits in Bristol County, in southeastern Massachusetts",
     "value": "bristol",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town was essentially tied — roughly 49% Democratic and 50% Republican",
-    "value": "49-50",
     "review": false
    },
    {
@@ -8110,6 +8104,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 49 feet above sea level",
     "value": "49",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town was essentially tied — roughly 49% Democratic and 50% Republican",
+    "value": "49-50",
+    "review": false
    }
   ]
  },
@@ -8126,21 +8126,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 56% Democratic and 42% Republican",
-    "value": "56-42",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Clarence Brown, a film director, is among the notable people associated with this place",
     "value": "clarence brown",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
     "review": false
    },
    {
@@ -8166,6 +8160,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 367 feet above sea level",
     "value": "367",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 56% Democratic and 42% Republican",
+    "value": "56-42",
+    "review": false
    }
   ]
  },
@@ -8182,22 +8182,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Hampshire County, in western Massachusetts",
-    "value": "hampshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 59% Democratic and 39% Republican",
-    "value": "59-39",
-    "review": false
-   },
-   {
     "type": "nickname",
     "text": "Locals know it as “B-town, Cold Spring”",
     "value": "b-town, cold spring",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Hampshire County, in western Massachusetts",
+    "value": "hampshire",
+    "review": false
    },
    {
     "type": "established",
@@ -8228,6 +8222,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 614 feet above sea level",
     "value": "614",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 59% Democratic and 39% Republican",
+    "value": "59-39",
+    "review": false
    }
   ]
  },
@@ -8244,21 +8244,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Bristol County, in southeastern Massachusetts",
-    "value": "bristol",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 45% Democratic and 53% Republican",
-    "value": "45-53",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This town was founded by the first woman to found a town in America",
     "value": "elizabeth pole",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Bristol County, in southeastern Massachusetts",
+    "value": "bristol",
     "review": false
    },
    {
@@ -8290,6 +8284,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 82 feet above sea level",
     "value": "82",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 45% Democratic and 53% Republican",
+    "value": "45-53",
+    "review": false
    }
   ]
  },
@@ -8306,21 +8306,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Plymouth County, in southeastern Massachusetts",
-    "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town was essentially tied — roughly 48% Democratic and 50% Republican",
-    "value": "48-50",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Sean Conover, a former defensive end for the St. Louis Rams, is among the notable people associated with this place",
     "value": "sean conover",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Plymouth County, in southeastern Massachusetts",
+    "value": "plymouth",
     "review": false
    },
    {
@@ -8352,6 +8346,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 112 feet above sea level",
     "value": "112",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town was essentially tied — roughly 48% Democratic and 50% Republican",
+    "value": "48-50",
+    "review": false
    }
   ]
  },
@@ -8368,21 +8368,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Essex County, in northeastern Massachusetts",
-    "value": "essex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 69% Democratic and 30% Republican",
-    "value": "69-30",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Harold Alfond, the founder of Dexter Shoe, is among the notable people associated with this place",
     "value": "harold alfond",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Essex County, in northeastern Massachusetts",
+    "value": "essex",
     "review": false
    },
    {
@@ -8414,6 +8408,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 46 feet above sea level",
     "value": "46",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 69% Democratic and 30% Republican",
+    "value": "69-30",
+    "review": false
    }
   ]
  },
@@ -8430,21 +8430,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Barnstable County, in Cape Cod",
-    "value": "barnstable",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 57% Democratic and 42% Republican",
-    "value": "57-42",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Is the birthplace of Adrian Haynes, a chief of the Wampanoag Nation",
     "value": "adrian haynes",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Barnstable County, in Cape Cod",
+    "value": "barnstable",
     "review": false
    },
    {
@@ -8470,6 +8464,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 56 feet above sea level",
     "value": "56",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 57% Democratic and 42% Republican",
+    "value": "57-42",
+    "review": false
    }
   ]
  },
@@ -8486,21 +8486,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 69% Democratic and 29% Republican",
-    "value": "69-29",
-    "review": false
-   },
-   {
     "type": "namedFor",
     "text": "Takes its name from Thomas Hollis",
     "value": "thomas hollis",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
     "review": false
    },
    {
@@ -8526,6 +8520,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 187 feet above sea level",
     "value": "187",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 69% Democratic and 29% Republican",
+    "value": "69-29",
+    "review": false
    }
   ]
  },
@@ -8545,12 +8545,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "county",
     "text": "Sits in Plymouth County, in southeastern Massachusetts",
     "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 47% Democratic and 51% Republican",
-    "value": "47-51",
     "review": false
    },
    {
@@ -8582,6 +8576,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 59 feet above sea level",
     "value": "59",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 47% Democratic and 51% Republican",
+    "value": "47-51",
+    "review": false
    }
   ]
  },
@@ -8598,21 +8598,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Barnstable County, in Cape Cod",
-    "value": "barnstable",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 57% Democratic and 41% Republican",
-    "value": "57-41",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Higgins Clark, an author, is among the notable people associated with this place",
     "value": "higgins clark",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Barnstable County, in Cape Cod",
+    "value": "barnstable",
     "review": false
    },
    {
@@ -8644,6 +8638,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 23 feet above sea level",
     "value": "23",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 57% Democratic and 41% Republican",
+    "value": "57-41",
+    "review": false
    }
   ]
  },
@@ -8660,21 +8660,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Hampden County, in western Massachusetts",
-    "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 51% Democratic and 47% Republican",
-    "value": "51-47",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Bill Guerin, a former hockey player and general manager, is among the notable people associated with this place",
     "value": "bill guerin",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Hampden County, in western Massachusetts",
+    "value": "hampden",
     "review": false
    },
    {
@@ -8706,6 +8700,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 289 feet above sea level",
     "value": "289",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 51% Democratic and 47% Republican",
+    "value": "51-47",
+    "review": false
    }
   ]
  },
@@ -8722,22 +8722,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Plymouth County, in southeastern Massachusetts",
-    "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 44% Democratic and 54% Republican",
-    "value": "44-54",
-    "review": false
-   },
-   {
     "type": "nickname",
     "text": "Locals know it as “The Bridge”",
     "value": "the bridge",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Plymouth County, in southeastern Massachusetts",
+    "value": "plymouth",
+    "review": false
    },
    {
     "type": "established",
@@ -8768,6 +8762,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 85 feet above sea level",
     "value": "85",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 44% Democratic and 54% Republican",
+    "value": "44-54",
+    "review": false
    }
   ]
  },
@@ -8784,21 +8784,21 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 71% Democratic and 27% Republican",
-    "value": "71-27",
-    "review": false
-   },
-   {
     "type": "landmark",
     "text": "Two Brothers Rocks–Dudley Road Historic District is listed on the National Register of Historic Places",
     "value": "two brothers rocks–dudley road historic district",
+    "review": false
+   },
+   {
+    "type": "namedFor",
+    "text": "Takes its name from a county town on the River Ouse in England",
+    "value": "bedford, england",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
     "review": false
    },
    {
@@ -8832,9 +8832,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "namedFor",
-    "text": "Takes its name from a county town on the River Ouse in England",
-    "value": "bedford, england",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 71% Democratic and 27% Republican",
+    "value": "71-27",
     "review": false
    }
   ]
@@ -8852,22 +8852,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 68% Democratic and 31% Republican",
-    "value": "68-31",
-    "review": false
+    "type": "firsts",
+    "text": "Home to the first quarter of 2018",
+    "value": "quarter of 2018",
+    "review": true
    },
    {
     "type": "established",
     "text": "First settled in 1641; incorporated in 1671",
     "value": "1641-1671",
     "review": false
-   },
-   {
-    "type": "firsts",
-    "text": "Home to the first quarter of 2018",
-    "value": "quarter of 2018",
-    "review": true
    },
    {
     "type": "population",
@@ -8879,6 +8873,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "elevation",
     "text": "Sits about 30 feet above sea level",
     "value": "30",
+    "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 68% Democratic and 31% Republican",
+    "value": "68-31",
     "review": false
    }
   ]
@@ -8896,21 +8896,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 47% Democratic and 51% Republican",
-    "value": "47-51",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "The uncle of President John Adams was the first local minister of the Great Awakening",
     "value": "john adams uncle",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
     "review": false
    },
    {
@@ -8930,6 +8924,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 269 feet above sea level",
     "value": "269",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 47% Democratic and 51% Republican",
+    "value": "47-51",
+    "review": false
    }
   ]
  },
@@ -8946,21 +8946,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 78% Democratic and 20% Republican",
-    "value": "78-20",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "The public library here is arguably the first free public library in the state",
     "value": "first free library",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
     "review": false
    },
    {
@@ -8992,6 +8986,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 128 feet above sea level",
     "value": "128",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 78% Democratic and 20% Republican",
+    "value": "78-20",
+    "review": false
    }
   ]
  },
@@ -9008,21 +9008,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town was essentially tied — roughly 48% Democratic and 50% Republican",
-    "value": "48-50",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Ron Darling, a Major League Baseball player, is among the notable people associated with this place",
     "value": "ron darling",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
     "review": false
    },
    {
@@ -9054,6 +9048,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 417 feet above sea level",
     "value": "417",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town was essentially tied — roughly 48% Democratic and 50% Republican",
+    "value": "48-50",
+    "review": false
    }
   ]
  },
@@ -9070,21 +9070,27 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Essex County, in northeastern Massachusetts",
-    "value": "essex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 64% Democratic and 34% Republican",
-    "value": "64-34",
-    "review": false
-   },
-   {
     "type": "landmark",
     "text": "John Whipple House is listed on the National Register of Historic Places",
     "value": "john whipple house",
+    "review": false
+   },
+   {
+    "type": "nickname",
+    "text": "Locals know it as “Birthplace of American Independence”",
+    "value": "birthplace of american independence",
+    "review": true
+   },
+   {
+    "type": "namedFor",
+    "text": "Takes its name from a port town in Suffolk, England",
+    "value": "ipswich, england",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Essex County, in northeastern Massachusetts",
+    "value": "essex",
     "review": false
    },
    {
@@ -9112,16 +9118,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "namedFor",
-    "text": "Takes its name from a port town in Suffolk, England",
-    "value": "ipswich, england",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 64% Democratic and 34% Republican",
+    "value": "64-34",
     "review": false
-   },
-   {
-    "type": "nickname",
-    "text": "Locals know it as “Birthplace of American Independence”",
-    "value": "birthplace of american independence",
-    "review": true
    }
   ]
  },
@@ -9138,21 +9138,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Plymouth County, in southeastern Massachusetts",
-    "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town was essentially tied — roughly 49% Democratic and 49% Republican",
-    "value": "49-49",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "One of the oldest houses in Massachusetts stands here",
     "value": "oldest house",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Plymouth County, in southeastern Massachusetts",
+    "value": "plymouth",
     "review": false
    },
    {
@@ -9184,6 +9178,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 112 feet above sea level",
     "value": "112",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town was essentially tied — roughly 49% Democratic and 49% Republican",
+    "value": "49-49",
+    "review": false
    }
   ]
  },
@@ -9200,21 +9200,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Barnstable County, in Cape Cod",
-    "value": "barnstable",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 61% Democratic and 38% Republican",
-    "value": "61-38",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Ruby Braff, a jazz trumpeter, is among the notable people associated with this place",
     "value": "ruby braff",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Barnstable County, in Cape Cod",
+    "value": "barnstable",
     "review": false
    },
    {
@@ -9246,6 +9240,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 56 feet above sea level",
     "value": "56",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 61% Democratic and 38% Republican",
+    "value": "61-38",
+    "review": false
    }
   ]
  },
@@ -9262,21 +9262,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 44% Democratic and 54% Republican",
-    "value": "44-54",
-    "review": false
-   },
-   {
     "type": "birthplace",
     "text": "Is the birthplace of Clara Barton, founder of the American Red Cross",
     "value": "clara barton",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
     "review": false
    },
    {
@@ -9308,6 +9302,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 509 feet above sea level",
     "value": "509",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 44% Democratic and 54% Republican",
+    "value": "44-54",
+    "review": false
    }
   ]
  },
@@ -9327,12 +9327,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 43% Democratic and 55% Republican",
-    "value": "43-55",
     "review": false
    },
    {
@@ -9364,6 +9358,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 896 feet above sea level",
     "value": "896",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 43% Democratic and 55% Republican",
+    "value": "43-55",
+    "review": false
    }
   ]
  },
@@ -9380,15 +9380,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Norfolk County, in southeastern Massachusetts",
-    "value": "norfolk",
+    "type": "demonym",
+    "text": "People from here are called Medwanian",
+    "value": "medwanian",
     "review": false
    },
    {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 60% Democratic and 38% Republican",
-    "value": "60-38",
+    "type": "county",
+    "text": "Sits in Norfolk County, in southeastern Massachusetts",
+    "value": "norfolk",
     "review": false
    },
    {
@@ -9422,9 +9422,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "demonym",
-    "text": "People from here are called Medwanian",
-    "value": "medwanian",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 60% Democratic and 38% Republican",
+    "value": "60-38",
     "review": false
    }
   ]
@@ -9445,12 +9445,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "county",
     "text": "Sits in Essex County, in northeastern Massachusetts",
     "value": "essex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 48% Democratic and 51% Republican",
-    "value": "48-51",
     "review": false
    },
    {
@@ -9482,6 +9476,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 98 feet above sea level",
     "value": "98",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 48% Democratic and 51% Republican",
+    "value": "48-51",
+    "review": false
    }
   ]
  },
@@ -9498,22 +9498,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Berkshire County, in western Massachusetts",
-    "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 67% Democratic and 31% Republican",
-    "value": "67-31",
-    "review": false
-   },
-   {
     "type": "nickname",
     "text": "Locals know it as “Tunnel City and Steeple City”",
     "value": "tunnel city and steeple city",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Berkshire County, in western Massachusetts",
+    "value": "berkshire",
+    "review": false
    },
    {
     "type": "established",
@@ -9538,6 +9532,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 705 feet above sea level",
     "value": "705",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 67% Democratic and 31% Republican",
+    "value": "67-31",
+    "review": false
    }
   ]
  },
@@ -9554,21 +9554,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Norfolk County, in southeastern Massachusetts",
-    "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 66% Democratic and 32% Republican",
-    "value": "66-32",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Josh D'Amaro, the CEO of The Walt Disney Company, is from here",
     "value": "josh d'amaro",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Norfolk County, in southeastern Massachusetts",
+    "value": "norfolk",
     "review": false
    },
    {
@@ -9600,6 +9594,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 177 feet above sea level",
     "value": "177",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 66% Democratic and 32% Republican",
+    "value": "66-32",
+    "review": false
    }
   ]
  },
@@ -9616,21 +9616,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Bristol County, in southeastern Massachusetts",
-    "value": "bristol",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 43% Democratic and 56% Republican",
-    "value": "43-56",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This rural community preserves 53 historic sites",
     "value": "53 historic sites",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Bristol County, in southeastern Massachusetts",
+    "value": "bristol",
     "review": false
    },
    {
@@ -9662,6 +9656,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 49 feet above sea level",
     "value": "49",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 43% Democratic and 56% Republican",
+    "value": "43-56",
+    "review": false
    }
   ]
  },
@@ -9678,22 +9678,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Hampden County, in western Massachusetts",
-    "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this city voted roughly 43% Democratic and 55% Republican",
-    "value": "43-55",
-    "review": false
-   },
-   {
     "type": "nickname",
     "text": "Locals know it as “Town of Seven Railroads”",
     "value": "town of seven railroads",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Hampden County, in western Massachusetts",
+    "value": "hampden",
+    "review": false
    },
    {
     "type": "established",
@@ -9724,6 +9718,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 331 feet above sea level",
     "value": "331",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this city voted roughly 43% Democratic and 55% Republican",
+    "value": "43-55",
+    "review": false
    }
   ]
  },
@@ -9743,12 +9743,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town was essentially tied — roughly 50% Democratic and 48% Republican",
-    "value": "50-48",
     "review": false
    },
    {
@@ -9780,6 +9774,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 154 feet above sea level",
     "value": "154",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town was essentially tied — roughly 50% Democratic and 48% Republican",
+    "value": "50-48",
+    "review": false
    }
   ]
  },
@@ -9796,21 +9796,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Norfolk County, in southeastern Massachusetts",
-    "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 51% Democratic and 47% Republican",
-    "value": "51-47",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Scott Brown, a former U.S. Senator from Massachusetts, is among the notable people associated with this place",
     "value": "scott brown",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Norfolk County, in southeastern Massachusetts",
+    "value": "norfolk",
     "review": false
    },
    {
@@ -9842,6 +9836,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 253 feet above sea level",
     "value": "253",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 51% Democratic and 47% Republican",
+    "value": "51-47",
+    "review": false
    }
   ]
  },
@@ -9858,22 +9858,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 44% Democratic and 55% Republican",
-    "value": "44-55",
-    "review": false
-   },
-   {
     "type": "motto",
     "text": "Its motto is “Look to the Future”",
     "value": "look to the future",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
+    "review": false
    },
    {
     "type": "established",
@@ -9904,6 +9898,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 925 feet above sea level",
     "value": "925",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 44% Democratic and 55% Republican",
+    "value": "44-55",
+    "review": false
    }
   ]
  },
@@ -9920,22 +9920,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 46% Democratic and 52% Republican",
-    "value": "46-52",
-    "review": false
-   },
-   {
     "type": "nickname",
     "text": "Locals know it as “Tool Town”",
     "value": "tool town",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
+    "review": false
    },
    {
     "type": "established",
@@ -9966,6 +9960,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 545 feet above sea level",
     "value": "545",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 46% Democratic and 52% Republican",
+    "value": "46-52",
+    "review": false
    }
   ]
  },
@@ -9985,12 +9985,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 42% Democratic and 56% Republican",
-    "value": "42-56",
     "review": false
    },
    {
@@ -10022,6 +10016,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 669 feet above sea level",
     "value": "669",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 42% Democratic and 56% Republican",
+    "value": "42-56",
+    "review": false
    }
   ]
  },
@@ -10041,12 +10041,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 70% Democratic and 27% Republican",
-    "value": "70-27",
     "review": false
    },
    {
@@ -10078,6 +10072,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 180 feet above sea level",
     "value": "180",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 70% Democratic and 27% Republican",
+    "value": "70-27",
+    "review": false
    }
   ]
  },
@@ -10094,21 +10094,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 53% Democratic and 44% Republican",
-    "value": "53-44",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "George S. Boutwell, a former Governor of Massachusetts, is among the notable people associated with this place",
     "value": "george s. boutwell",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
     "review": false
    },
    {
@@ -10140,6 +10134,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 509 feet above sea level",
     "value": "509",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 53% Democratic and 44% Republican",
+    "value": "53-44",
+    "review": false
    }
   ]
  },
@@ -10155,12 +10155,6 @@ window.TOWN_QUIZ_DATA = [
   "countySeat": false,
   "weak": true,
   "clues": [
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 58% Democratic and 41% Republican",
-    "value": "58-41",
-    "review": false
-   },
    {
     "type": "established",
     "text": "First settled in 1695; incorporated in 1870",
@@ -10190,6 +10184,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 213 feet above sea level",
     "value": "213",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 58% Democratic and 41% Republican",
+    "value": "58-41",
+    "review": false
    }
   ]
  },
@@ -10206,21 +10206,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Plymouth County, in southeastern Massachusetts",
-    "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 43% Democratic and 56% Republican",
-    "value": "43-56",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This town is named for the first governor of Plymouth Colony",
     "value": "john carver",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Plymouth County, in southeastern Massachusetts",
+    "value": "plymouth",
     "review": false
    },
    {
@@ -10252,6 +10246,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 92 feet above sea level",
     "value": "92",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 43% Democratic and 56% Republican",
+    "value": "43-56",
+    "review": false
    }
   ]
  },
@@ -10268,21 +10268,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 51% Democratic and 46% Republican",
-    "value": "51-46",
-    "review": false
-   },
-   {
     "type": "namedFor",
     "text": "Takes its name from Sir William Pepperrell",
     "value": "sir william pepperrell",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
     "review": false
    },
    {
@@ -10314,6 +10308,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 243 feet above sea level",
     "value": "243",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 51% Democratic and 46% Republican",
+    "value": "51-46",
+    "review": false
    }
   ]
  },
@@ -10336,12 +10336,6 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 42% Democratic and 56% Republican",
-    "value": "42-56",
-    "review": false
-   },
-   {
     "type": "established",
     "text": "First settled in 1717; incorporated in 1853",
     "value": "1717-1853",
@@ -10357,6 +10351,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "elevation",
     "text": "Sits about 89 feet above sea level",
     "value": "89",
+    "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 42% Democratic and 56% Republican",
+    "value": "42-56",
     "review": false
    }
   ]
@@ -10374,21 +10374,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Norfolk County, in southeastern Massachusetts",
-    "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 55% Democratic and 43% Republican",
-    "value": "55-43",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Andrew Card, a former White House Chief of Staff, is among the notable people associated with this place",
     "value": "andrew card",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Norfolk County, in southeastern Massachusetts",
+    "value": "norfolk",
     "review": false
    },
    {
@@ -10414,6 +10408,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 213 feet above sea level",
     "value": "213",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 55% Democratic and 43% Republican",
+    "value": "55-43",
+    "review": false
    }
   ]
  },
@@ -10430,21 +10430,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Plymouth County, in southeastern Massachusetts",
-    "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 56% Democratic and 42% Republican",
-    "value": "56-42",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Is the birthplace of John R. Stilgoe, an American historian",
     "value": "john r. stilgoe",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Plymouth County, in southeastern Massachusetts",
+    "value": "plymouth",
     "review": false
    },
    {
@@ -10476,6 +10470,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 82 feet above sea level",
     "value": "82",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 56% Democratic and 42% Republican",
+    "value": "56-42",
+    "review": false
    }
   ]
  },
@@ -10492,21 +10492,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 67% Democratic and 31% Republican",
-    "value": "67-31",
-    "review": false
-   },
-   {
     "type": "namedFor",
     "text": "Takes its name from a village in Suffolk, England",
     "value": "groton, suffolk, england",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
     "review": false
    },
    {
@@ -10532,6 +10526,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 322 feet above sea level",
     "value": "322",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 67% Democratic and 31% Republican",
+    "value": "67-31",
+    "review": false
    }
   ]
  },
@@ -10548,21 +10548,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 45% Democratic and 53% Republican",
-    "value": "45-53",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "Before colonization, the Nipmuc people knew this area as Towtaid",
     "value": "towtaid",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
     "review": false
    },
    {
@@ -10594,6 +10588,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,010 feet above sea level",
     "value": "1010",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 45% Democratic and 53% Republican",
+    "value": "45-53",
+    "review": false
    }
   ]
  },
@@ -10610,22 +10610,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 71% Democratic and 27% Republican",
-    "value": "71-27",
-    "review": false
-   },
-   {
     "type": "motto",
     "text": "Its motto is “Progressus cum Stabilitate”",
     "value": "progressus cum stabilitate",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
+    "review": false
    },
    {
     "type": "established",
@@ -10656,6 +10650,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 187 feet above sea level",
     "value": "187",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 71% Democratic and 27% Republican",
+    "value": "71-27",
+    "review": false
    }
   ]
  },
@@ -10672,22 +10672,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Plymouth County, in southeastern Massachusetts",
-    "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 43% Democratic and 55% Republican",
-    "value": "43-55",
-    "review": false
-   },
-   {
     "type": "nickname",
     "text": "Locals know it as “Cranberry City”",
     "value": "cranberry city",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Plymouth County, in southeastern Massachusetts",
+    "value": "plymouth",
+    "review": false
    },
    {
     "type": "established",
@@ -10718,6 +10712,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 89 feet above sea level",
     "value": "89",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 43% Democratic and 55% Republican",
+    "value": "43-55",
+    "review": false
    }
   ]
  },
@@ -10737,12 +10737,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "county",
     "text": "Sits in Bristol County, in southeastern Massachusetts",
     "value": "bristol",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 37% Democratic and 61% Republican",
-    "value": "37-61",
     "review": false
    },
    {
@@ -10768,6 +10762,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 72 feet above sea level",
     "value": "72",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 37% Democratic and 61% Republican",
+    "value": "37-61",
+    "review": false
    }
   ]
  },
@@ -10784,15 +10784,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
+    "type": "demonym",
+    "text": "People from here are called Southboronian",
+    "value": "southboronian",
     "review": false
    },
    {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 68% Democratic and 30% Republican",
-    "value": "68-30",
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
     "review": false
    },
    {
@@ -10826,9 +10826,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "demonym",
-    "text": "People from here are called Southboronian",
-    "value": "southboronian",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 68% Democratic and 30% Republican",
+    "value": "68-30",
     "review": false
    }
   ]
@@ -10846,22 +10846,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 42% Democratic and 56% Republican",
-    "value": "42-56",
-    "review": false
-   },
-   {
     "type": "nickname",
     "text": "Locals know it as “Toy Town”",
     "value": "toy town",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
+    "review": false
    },
    {
     "type": "established",
@@ -10892,6 +10886,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,001 feet above sea level",
     "value": "1001",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 42% Democratic and 56% Republican",
+    "value": "42-56",
+    "review": false
    }
   ]
  },
@@ -10908,21 +10908,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Barnstable County, in Cape Cod",
-    "value": "barnstable",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 66% Democratic and 32% Republican",
-    "value": "66-32",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This town is named after a Mayflower Pilgrim elder",
     "value": "mayflower elder",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Barnstable County, in Cape Cod",
+    "value": "barnstable",
     "review": false
    },
    {
@@ -10954,6 +10948,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 39 feet above sea level",
     "value": "39",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 66% Democratic and 32% Republican",
+    "value": "66-32",
+    "review": false
    }
   ]
  },
@@ -10970,21 +10970,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 67% Democratic and 31% Republican",
-    "value": "67-31",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Steve Carell, an actor, is among the notable people associated with this place",
     "value": "steve carell",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
     "review": false
    },
    {
@@ -11016,6 +11010,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 230 feet above sea level",
     "value": "230",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 67% Democratic and 31% Republican",
+    "value": "67-31",
+    "review": false
    }
   ]
  },
@@ -11032,21 +11032,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Plymouth County, in southeastern Massachusetts",
-    "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 61% Democratic and 37% Republican",
-    "value": "61-37",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Is the birthplace of Joseph P. Kennedy Jr., brother of President John F. Kennedy",
     "value": "joseph p. kennedy jr.",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Plymouth County, in southeastern Massachusetts",
+    "value": "plymouth",
     "review": false
    },
    {
@@ -11078,6 +11072,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 49 feet above sea level",
     "value": "49",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 61% Democratic and 37% Republican",
+    "value": "61-37",
+    "review": false
    }
   ]
  },
@@ -11094,21 +11094,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Hampshire County, in western Massachusetts",
-    "value": "hampshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 45% Democratic and 53% Republican",
-    "value": "45-53",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This area was once called 'Manor of Peace'",
     "value": "manor of peace",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Hampshire County, in western Massachusetts",
+    "value": "hampshire",
     "review": false
    },
    {
@@ -11140,6 +11134,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 476 feet above sea level",
     "value": "476",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 45% Democratic and 53% Republican",
+    "value": "45-53",
+    "review": false
    }
   ]
  },
@@ -11156,21 +11156,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Norfolk County, in southeastern Massachusetts",
-    "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 50% Democratic and 47% Republican",
-    "value": "50-47",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Jeff Kinney, an author, is among the notable people associated with this place",
     "value": "jeff kinney",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Norfolk County, in southeastern Massachusetts",
+    "value": "norfolk",
     "review": false
    },
    {
@@ -11202,6 +11196,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 249 feet above sea level",
     "value": "249",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 50% Democratic and 47% Republican",
+    "value": "50-47",
+    "review": false
    }
   ]
  },
@@ -11218,21 +11218,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 53% Democratic and 45% Republican",
-    "value": "53-45",
-    "review": false
-   },
-   {
     "type": "homeOf",
     "text": "Is home to a famous living history museum",
     "value": "old sturbridge village living history museum and other sites",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
     "review": false
    },
    {
@@ -11264,6 +11258,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 620 feet above sea level",
     "value": "620",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 53% Democratic and 45% Republican",
+    "value": "53-45",
+    "review": false
    }
   ]
  },
@@ -11280,21 +11280,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Essex County, in northeastern Massachusetts",
-    "value": "essex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 45% Democratic and 54% Republican",
-    "value": "45-54",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Coco Crisp, a Boston Red Sox outfielder, is among the notable people associated with this place",
     "value": "coco crisp",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Essex County, in northeastern Massachusetts",
+    "value": "essex",
     "review": false
    },
    {
@@ -11320,6 +11314,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 95 feet above sea level",
     "value": "95",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 45% Democratic and 54% Republican",
+    "value": "45-54",
+    "review": false
    }
   ]
  },
@@ -11336,21 +11336,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 46% Democratic and 52% Republican",
-    "value": "46-52",
-    "review": false
-   },
-   {
     "type": "landmark",
     "text": "Blackstone Canal Historic District is listed on the National Register of Historic Places",
     "value": "blackstone canal historic district",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
     "review": false
    },
    {
@@ -11382,6 +11376,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 705 feet above sea level",
     "value": "705",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 46% Democratic and 52% Republican",
+    "value": "46-52",
+    "review": false
    }
   ]
  },
@@ -11398,21 +11398,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Essex County, in northeastern Massachusetts",
-    "value": "essex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town was essentially tied — roughly 49% Democratic and 50% Republican",
-    "value": "49-50",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This beach town was laid out defensively, with a garrison house and night watch",
     "value": "defensive layout",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Essex County, in northeastern Massachusetts",
+    "value": "essex",
     "review": false
    },
    {
@@ -11444,6 +11438,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 26 feet above sea level",
     "value": "26",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town was essentially tied — roughly 49% Democratic and 50% Republican",
+    "value": "49-50",
+    "review": false
    }
   ]
  },
@@ -11460,21 +11460,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Hampden County, in western Massachusetts",
-    "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 39% Democratic and 59% Republican",
-    "value": "39-59",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "Early settlers nicknamed this area 'Poverty Plains' because the land seemed infertile",
     "value": "poverty plains",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Hampden County, in western Massachusetts",
+    "value": "hampden",
     "review": false
    },
    {
@@ -11506,6 +11500,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 243 feet above sea level",
     "value": "243",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 39% Democratic and 59% Republican",
+    "value": "39-59",
+    "review": false
    }
   ]
  },
@@ -11522,21 +11522,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 44% Democratic and 54% Republican",
-    "value": "44-54",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "Named after William Blaxton, the first European settler of Boston and Rhode Island",
     "value": "william blaxton",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
     "review": false
    },
    {
@@ -11568,6 +11562,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 187 feet above sea level",
     "value": "187",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 44% Democratic and 54% Republican",
+    "value": "44-54",
+    "review": false
    }
   ]
  },
@@ -11584,21 +11584,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Bristol County, in southeastern Massachusetts",
-    "value": "bristol",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 41% Democratic and 58% Republican",
-    "value": "41-58",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This land was purchased from the Wampanoag for 20 coats, 2 rugs, and two yards of broadcloth",
     "value": "wampanoag purchase",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Bristol County, in southeastern Massachusetts",
+    "value": "bristol",
     "review": false
    },
    {
@@ -11630,6 +11624,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 160 feet above sea level",
     "value": "160",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 41% Democratic and 58% Republican",
+    "value": "41-58",
+    "review": false
    }
   ]
  },
@@ -11646,21 +11646,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 46% Democratic and 52% Republican",
-    "value": "46-52",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "Named after Charles Townshend, an English statesman who opposed the Tories",
     "value": "charles townshend",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
     "review": false
    },
    {
@@ -11692,6 +11686,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 315 feet above sea level",
     "value": "315",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 46% Democratic and 52% Republican",
+    "value": "46-52",
+    "review": false
    }
   ]
  },
@@ -11708,22 +11708,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 46% Democratic and 52% Republican",
-    "value": "46-52",
-    "review": false
-   },
-   {
     "type": "nickname",
     "text": "Locals know it as “Geographical Center of Massachusetts”",
     "value": "geographical center of massachusetts",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
+    "review": false
    },
    {
     "type": "established",
@@ -11754,6 +11748,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,112 feet above sea level",
     "value": "1112",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 46% Democratic and 52% Republican",
+    "value": "46-52",
+    "review": false
    }
   ]
  },
@@ -11770,22 +11770,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 42% Democratic and 57% Republican",
-    "value": "42-57",
-    "review": false
-   },
-   {
     "type": "nickname",
     "text": "Locals know it as “D-town, The Big D”",
     "value": "d-town, the big d",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
+    "review": false
    },
    {
     "type": "established",
@@ -11816,6 +11810,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 581 feet above sea level",
     "value": "581",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 42% Democratic and 57% Republican",
+    "value": "42-57",
+    "review": false
    }
   ]
  },
@@ -11832,22 +11832,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Franklin County, in western Massachusetts",
-    "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 68% Democratic and 28% Republican",
-    "value": "68-28",
-    "review": false
-   },
-   {
     "type": "motto",
     "text": "Its motto is “Five fingers on one hand”",
     "value": "five fingers on one hand",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Franklin County, in western Massachusetts",
+    "value": "franklin",
+    "review": false
    },
    {
     "type": "established",
@@ -11878,6 +11872,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 259 feet above sea level",
     "value": "259",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 68% Democratic and 28% Republican",
+    "value": "68-28",
+    "review": false
    }
   ]
  },
@@ -11894,21 +11894,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 62% Democratic and 35% Republican",
-    "value": "62-35",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Bill Aucoin, the band manager of Kiss, is among the notable people associated with this place",
     "value": "bill aucoin",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
     "review": false
    },
    {
@@ -11940,6 +11934,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 226 feet above sea level",
     "value": "226",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 62% Democratic and 35% Republican",
+    "value": "62-35",
+    "review": false
    }
   ]
  },
@@ -11956,21 +11956,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Essex County, in northeastern Massachusetts",
-    "value": "essex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 52% Democratic and 46% Republican",
-    "value": "52-46",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Is the birthplace of Fred Tenney, a baseball player and manager",
     "value": "fred tenney",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Essex County, in northeastern Massachusetts",
+    "value": "essex",
     "review": false
    },
    {
@@ -12002,6 +11996,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 79 feet above sea level",
     "value": "79",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 52% Democratic and 46% Republican",
+    "value": "52-46",
+    "review": false
    }
   ]
  },
@@ -12018,22 +12018,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Norfolk County, in southeastern Massachusetts",
-    "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 60% Democratic and 38% Republican",
-    "value": "60-38",
-    "review": false
-   },
-   {
     "type": "motto",
     "text": "Its motto is “In unitate vis”",
     "value": "in unitate vis",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Norfolk County, in southeastern Massachusetts",
+    "value": "norfolk",
+    "review": false
    },
    {
     "type": "established",
@@ -12058,6 +12052,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 160 feet above sea level",
     "value": "160",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 60% Democratic and 38% Republican",
+    "value": "60-38",
+    "review": false
    }
   ]
  },
@@ -12074,21 +12074,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 55% Democratic and 43% Republican",
-    "value": "55-43",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "Incorporated in 1653, this is the oldest town in Worcester County",
     "value": "oldest worcester county town",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
     "review": false
    },
    {
@@ -12120,6 +12114,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 299 feet above sea level",
     "value": "299",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 55% Democratic and 43% Republican",
+    "value": "55-43",
+    "review": false
    }
   ]
  },
@@ -12136,21 +12136,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Norfolk County, in southeastern Massachusetts",
-    "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 65% Democratic and 32% Republican",
-    "value": "65-32",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This town's name comes from the Massachusett word 'Conahasset'",
     "value": "conahasset",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Norfolk County, in southeastern Massachusetts",
+    "value": "norfolk",
     "review": false
    },
    {
@@ -12176,6 +12170,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 49 feet above sea level",
     "value": "49",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 65% Democratic and 32% Republican",
+    "value": "65-32",
+    "review": false
    }
   ]
  },
@@ -12192,21 +12192,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town was essentially tied — roughly 48% Democratic and 49% Republican",
-    "value": "48-49",
-    "review": false
-   },
-   {
     "type": "landmark",
     "text": "Ahijah Wood House is listed on the National Register of Historic Places",
     "value": "ahijah wood house",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
     "review": false
    },
    {
@@ -12238,6 +12232,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,079 feet above sea level",
     "value": "1079",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town was essentially tied — roughly 48% Democratic and 49% Republican",
+    "value": "48-49",
+    "review": false
    }
   ]
  },
@@ -12254,21 +12254,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Essex County, in northeastern Massachusetts",
-    "value": "essex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 56% Democratic and 42% Republican",
-    "value": "56-42",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Chris Kreider, an NHL player, is among the notable people associated with this place",
     "value": "chris kreider",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Essex County, in northeastern Massachusetts",
+    "value": "essex",
     "review": false
    },
    {
@@ -12300,6 +12294,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 95 feet above sea level",
     "value": "95",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 56% Democratic and 42% Republican",
+    "value": "56-42",
+    "review": false
    }
   ]
  },
@@ -12316,21 +12316,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Berkshire County, in western Massachusetts",
-    "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 60% Democratic and 38% Republican",
-    "value": "60-38",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Stacy Schiff, an author, is among the notable people associated with this place",
     "value": "stacy schiff",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Berkshire County, in western Massachusetts",
+    "value": "berkshire",
     "review": false
    },
    {
@@ -12356,6 +12350,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 801 feet above sea level",
     "value": "801",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 60% Democratic and 38% Republican",
+    "value": "60-38",
+    "review": false
    }
   ]
  },
@@ -12372,21 +12372,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Hampden County, in western Massachusetts",
-    "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 44% Democratic and 54% Republican",
-    "value": "44-54",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This was the site of the first house built between Springfield and Brookfield",
     "value": "first house",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Hampden County, in western Massachusetts",
+    "value": "hampden",
     "review": false
    },
    {
@@ -12418,6 +12412,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 407 feet above sea level",
     "value": "407",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 44% Democratic and 54% Republican",
+    "value": "44-54",
+    "review": false
    }
   ]
  },
@@ -12437,12 +12437,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 41% Democratic and 56% Republican",
-    "value": "41-56",
     "review": false
    },
    {
@@ -12474,6 +12468,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,142 feet above sea level",
     "value": "1142",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 41% Democratic and 56% Republican",
+    "value": "41-56",
+    "review": false
    }
   ]
  },
@@ -12490,21 +12490,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Bristol County, in southeastern Massachusetts",
-    "value": "bristol",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 40% Democratic and 59% Republican",
-    "value": "40-59",
-    "review": false
-   },
-   {
     "type": "landmark",
     "text": "Coram Shipyard Historic District is listed on the National Register of Historic Places",
     "value": "coram shipyard historic district",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Bristol County, in southeastern Massachusetts",
+    "value": "bristol",
     "review": false
    },
    {
@@ -12536,6 +12530,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 20 feet above sea level",
     "value": "20",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 40% Democratic and 59% Republican",
+    "value": "40-59",
+    "review": false
    }
   ]
  },
@@ -12552,21 +12552,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 57% Democratic and 41% Republican",
-    "value": "57-41",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Is the birthplace of Samuel Taft, a Revolutionary War soldier who hosted George Washington",
     "value": "samuel taft",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
     "review": false
    },
    {
@@ -12598,6 +12592,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 302 feet above sea level",
     "value": "302",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 57% Democratic and 41% Republican",
+    "value": "57-41",
+    "review": false
    }
   ]
  },
@@ -12614,21 +12614,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 52% Democratic and 46% Republican",
-    "value": "52-46",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Is the birthplace of Prentice Rugg, chief justice of the Massachusetts Supreme Court",
     "value": "prentice rugg",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
     "review": false
    },
    {
@@ -12654,6 +12648,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 502 feet above sea level",
     "value": "502",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 52% Democratic and 46% Republican",
+    "value": "52-46",
+    "review": false
    }
   ]
  },
@@ -12670,21 +12670,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 57% Democratic and 40% Republican",
-    "value": "57-40",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Is the birthplace of Erastus Brigham Bigelow, an inventor and businessman",
     "value": "erastus brigham bigelow",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
     "review": false
    },
    {
@@ -12710,6 +12704,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 482 feet above sea level",
     "value": "482",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 57% Democratic and 40% Republican",
+    "value": "57-40",
+    "review": false
    }
   ]
  },
@@ -12729,12 +12729,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "county",
     "text": "Sits in Plymouth County, in southeastern Massachusetts",
     "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 43% Democratic and 56% Republican",
-    "value": "43-56",
     "review": false
    },
    {
@@ -12766,6 +12760,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 89 feet above sea level",
     "value": "89",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 43% Democratic and 56% Republican",
+    "value": "43-56",
+    "review": false
    }
   ]
  },
@@ -12785,12 +12785,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "county",
     "text": "Sits in Plymouth County, in southeastern Massachusetts",
     "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 44% Democratic and 54% Republican",
-    "value": "44-54",
     "review": false
    },
    {
@@ -12822,6 +12816,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 66 feet above sea level",
     "value": "66",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 44% Democratic and 54% Republican",
+    "value": "44-54",
+    "review": false
    }
   ]
  },
@@ -12841,12 +12841,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "county",
     "text": "Sits in Franklin County, in western Massachusetts",
     "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town was essentially tied — roughly 48% Democratic and 50% Republican",
-    "value": "48-50",
     "review": false
    },
    {
@@ -12878,6 +12872,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 732 feet above sea level",
     "value": "732",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town was essentially tied — roughly 48% Democratic and 50% Republican",
+    "value": "48-50",
+    "review": false
    }
   ]
  },
@@ -12894,21 +12894,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Essex County, in northeastern Massachusetts",
-    "value": "essex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 67% Democratic and 31% Republican",
-    "value": "67-31",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "George S. Patton, a U.S. Army general, is among the notable people associated with this place",
     "value": "george s. patton",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Essex County, in northeastern Massachusetts",
+    "value": "essex",
     "review": false
    },
    {
@@ -12940,6 +12934,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 49 feet above sea level",
     "value": "49",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 67% Democratic and 31% Republican",
+    "value": "67-31",
+    "review": false
    }
   ]
  },
@@ -12956,22 +12956,22 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Berkshire County, in western Massachusetts",
-    "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 84% Democratic and 14% Republican",
-    "value": "84-14",
-    "review": false
-   },
-   {
     "type": "homeOf",
     "text": "Is home to Williams College",
     "value": "williams college",
     "review": true
+   },
+   {
+    "type": "namedFor",
+    "text": "Takes its name from Ephraim Williams",
+    "value": "ephraim williams",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Berkshire County, in western Massachusetts",
+    "value": "berkshire",
+    "review": false
    },
    {
     "type": "established",
@@ -12992,9 +12992,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "namedFor",
-    "text": "Takes its name from Ephraim Williams",
-    "value": "ephraim williams",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 84% Democratic and 14% Republican",
+    "value": "84-14",
     "review": false
    }
   ]
@@ -13012,21 +13012,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 56% Democratic and 42% Republican",
-    "value": "56-42",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Benton MacKaye, who proposed the Appalachian Trail, is among the notable people associated with this place",
     "value": "benton mackaye",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
     "review": false
    },
    {
@@ -13058,6 +13052,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 279 feet above sea level",
     "value": "279",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 56% Democratic and 42% Republican",
+    "value": "56-42",
+    "review": false
    }
   ]
  },
@@ -13074,21 +13074,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 72% Democratic and 25% Republican",
-    "value": "72-25",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Tom Barrasso, a former NHL goaltender, is from here",
     "value": "tom barrasso",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
     "review": false
    },
    {
@@ -13120,6 +13114,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 230 feet above sea level",
     "value": "230",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 72% Democratic and 25% Republican",
+    "value": "72-25",
+    "review": false
    }
   ]
  },
@@ -13136,21 +13136,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Berkshire County, in western Massachusetts",
-    "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 79% Democratic and 18% Republican",
-    "value": "79-18",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Karen Allen, an actress known for Raiders of the Lost Ark, is among the notable people associated with this place",
     "value": "karen allen",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Berkshire County, in western Massachusetts",
+    "value": "berkshire",
     "review": false
    },
    {
@@ -13170,6 +13164,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "The median resident is about 42 years old",
     "value": "42",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 79% Democratic and 18% Republican",
+    "value": "79-18",
+    "review": false
    }
   ]
  },
@@ -13186,21 +13186,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 82% Democratic and 16% Republican",
-    "value": "82-16",
-    "review": false
-   },
-   {
     "type": "popCulture",
     "text": "They Might Be Giants named their 1988 album after this town",
     "value": "they might be giants",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
     "review": false
    },
    {
@@ -13220,6 +13214,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 259 feet above sea level",
     "value": "259",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 82% Democratic and 16% Republican",
+    "value": "82-16",
+    "review": false
    }
   ]
  },
@@ -13236,21 +13236,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Essex County, in northeastern Massachusetts",
-    "value": "essex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 73% Democratic and 26% Republican",
-    "value": "73-26",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Paula Cole, a Grammy Award-winning singer, is among the notable people associated with this place",
     "value": "paula cole",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Essex County, in northeastern Massachusetts",
+    "value": "essex",
     "review": false
    },
    {
@@ -13276,6 +13270,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 75 feet above sea level",
     "value": "75",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 73% Democratic and 26% Republican",
+    "value": "73-26",
+    "review": false
    }
   ]
  },
@@ -13292,21 +13292,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 75% Democratic and 23% Republican",
-    "value": "75-23",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "The land here was purchased from Nashaway sachems Sholan and his nephew Tahanto",
     "value": "sholan and tahanto",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
     "review": false
    },
    {
@@ -13338,6 +13332,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 420 feet above sea level",
     "value": "420",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 75% Democratic and 23% Republican",
+    "value": "75-23",
+    "review": false
    }
   ]
  },
@@ -13354,21 +13354,21 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Bristol County, in southeastern Massachusetts",
-    "value": "bristol",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 38% Democratic and 61% Republican",
-    "value": "38-61",
+    "type": "notable",
+    "text": "Is the birthplace of Tony Gaffney, a former professional basketball player",
+    "value": "tony gaffney",
     "review": false
    },
    {
     "type": "notable",
-    "text": "Is the birthplace of Tony Gaffney, a former professional basketball player",
-    "value": "tony gaffney",
+    "text": "Is the birthplace of C. G. W. French, a jurist and politician",
+    "value": "c. g. w. french",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Bristol County, in southeastern Massachusetts",
+    "value": "bristol",
     "review": false
    },
    {
@@ -13402,9 +13402,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "notable",
-    "text": "Is the birthplace of C. G. W. French, a jurist and politician",
-    "value": "c. g. w. french",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 38% Democratic and 61% Republican",
+    "value": "38-61",
     "review": false
    }
   ]
@@ -13425,12 +13425,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "county",
     "text": "Sits in Essex County, in northeastern Massachusetts",
     "value": "essex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 51% Democratic and 47% Republican",
-    "value": "51-47",
     "review": false
    },
    {
@@ -13462,6 +13456,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 49 feet above sea level",
     "value": "49",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 51% Democratic and 47% Republican",
+    "value": "51-47",
+    "review": false
    }
   ]
  },
@@ -13481,12 +13481,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "county",
     "text": "Sits in Essex County, in northeastern Massachusetts",
     "value": "essex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 56% Democratic and 42% Republican",
-    "value": "56-42",
     "review": false
    },
    {
@@ -13512,6 +13506,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 108 feet above sea level",
     "value": "108",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 56% Democratic and 42% Republican",
+    "value": "56-42",
+    "review": false
    }
   ]
  },
@@ -13528,21 +13528,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Essex County, in northeastern Massachusetts",
-    "value": "essex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 61% Democratic and 37% Republican",
-    "value": "61-37",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Andre Dubus III, an author and short story writer, is among the notable people associated with this place",
     "value": "andre dubus iii",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Essex County, in northeastern Massachusetts",
+    "value": "essex",
     "review": false
    },
    {
@@ -13568,6 +13562,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 36 feet above sea level",
     "value": "36",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 61% Democratic and 37% Republican",
+    "value": "61-37",
+    "review": false
    }
   ]
  },
@@ -13584,21 +13584,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Barnstable County, in Cape Cod",
-    "value": "barnstable",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 62% Democratic and 36% Republican",
-    "value": "62-36",
-    "review": false
-   },
-   {
     "type": "namedFor",
     "text": "Takes its name from a historic dockyard town in Kent, England",
     "value": "chatham, kent",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Barnstable County, in Cape Cod",
+    "value": "barnstable",
     "review": false
    },
    {
@@ -13618,6 +13612,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 46 feet above sea level",
     "value": "46",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 62% Democratic and 36% Republican",
+    "value": "62-36",
+    "review": false
    }
   ]
  },
@@ -13634,21 +13634,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Essex County, in northeastern Massachusetts",
-    "value": "essex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 59% Democratic and 40% Republican",
-    "value": "59-40",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Donna Murphy, a stage and film actress, is among the notable people associated with this place",
     "value": "donna murphy",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Essex County, in northeastern Massachusetts",
+    "value": "essex",
     "review": false
    },
    {
@@ -13680,6 +13674,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 62 feet above sea level",
     "value": "62",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 59% Democratic and 40% Republican",
+    "value": "59-40",
+    "review": false
    }
   ]
  },
@@ -13696,21 +13696,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Plymouth County, in southeastern Massachusetts",
-    "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 56% Democratic and 43% Republican",
-    "value": "56-43",
-    "review": false
-   },
-   {
     "type": "landmark",
     "text": "Ned Point Light is listed on the National Register of Historic Places",
     "value": "ned point light",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Plymouth County, in southeastern Massachusetts",
+    "value": "plymouth",
     "review": false
    },
    {
@@ -13742,6 +13736,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 26 feet above sea level",
     "value": "26",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 56% Democratic and 43% Republican",
+    "value": "56-43",
+    "review": false
    }
   ]
  },
@@ -13758,21 +13758,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Berkshire County, in western Massachusetts",
-    "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 65% Democratic and 33% Republican",
-    "value": "65-33",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Dan Duquette, a former Boston Red Sox general manager, is among the notable people associated with this place",
     "value": "dan duquette",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Berkshire County, in western Massachusetts",
+    "value": "berkshire",
     "review": false
    },
    {
@@ -13804,6 +13798,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,198 feet above sea level",
     "value": "1198",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 65% Democratic and 33% Republican",
+    "value": "65-33",
+    "review": false
    }
   ]
  },
@@ -13820,22 +13820,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 51% Democratic and 47% Republican",
-    "value": "51-47",
-    "review": false
-   },
-   {
     "type": "homeOf",
     "text": "Is home to Cushing Academy",
     "value": "cushing academy",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
+    "review": false
    },
    {
     "type": "established",
@@ -13866,6 +13860,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,027 feet above sea level",
     "value": "1027",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 51% Democratic and 47% Republican",
+    "value": "51-47",
+    "review": false
    }
   ]
  },
@@ -13882,21 +13882,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Barnstable County, in Cape Cod",
-    "value": "barnstable",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 68% Democratic and 30% Republican",
-    "value": "68-30",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This town was named in honor of France's support during the American Revolution",
     "value": "french alliance",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Barnstable County, in Cape Cod",
+    "value": "barnstable",
     "review": false
    },
    {
@@ -13928,6 +13922,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 59 feet above sea level",
     "value": "59",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 68% Democratic and 30% Republican",
+    "value": "68-30",
+    "review": false
    }
   ]
  },
@@ -13944,21 +13944,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town was essentially tied — roughly 50% Democratic and 48% Republican",
-    "value": "50-48",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This town is part of the Blackstone River Valley, an early center of the Industrial Revolution",
     "value": "industrial revolution corridor",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
     "review": false
    },
    {
@@ -13990,6 +13984,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 331 feet above sea level",
     "value": "331",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town was essentially tied — roughly 50% Democratic and 48% Republican",
+    "value": "50-48",
+    "review": false
    }
   ]
  },
@@ -14009,12 +14009,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "county",
     "text": "Sits in Hampshire County, in western Massachusetts",
     "value": "hampshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 53% Democratic and 45% Republican",
-    "value": "53-45",
     "review": false
    },
    {
@@ -14046,6 +14040,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 230 feet above sea level",
     "value": "230",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 53% Democratic and 45% Republican",
+    "value": "53-45",
+    "review": false
    }
   ]
  },
@@ -14062,21 +14062,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Essex County, in northeastern Massachusetts",
-    "value": "essex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 51% Democratic and 47% Republican",
-    "value": "51-47",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This town was first known as Rogers Plantation",
     "value": "rogers plantation",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Essex County, in northeastern Massachusetts",
+    "value": "essex",
     "review": false
    },
    {
@@ -14108,6 +14102,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 49 feet above sea level",
     "value": "49",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 51% Democratic and 47% Republican",
+    "value": "51-47",
+    "review": false
    }
   ]
  },
@@ -14127,12 +14127,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "county",
     "text": "Sits in Hampshire County, in western Massachusetts",
     "value": "hampshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town was essentially tied — roughly 49% Democratic and 49% Republican",
-    "value": "49-49",
     "review": false
    },
    {
@@ -14164,6 +14158,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 269 feet above sea level",
     "value": "269",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town was essentially tied — roughly 49% Democratic and 49% Republican",
+    "value": "49-49",
+    "review": false
    }
   ]
  },
@@ -14180,21 +14180,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 58% Democratic and 40% Republican",
-    "value": "58-40",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This town originated as a Christian utopian community",
     "value": "utopian community",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
     "review": false
    },
    {
@@ -14226,6 +14220,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 279 feet above sea level",
     "value": "279",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 58% Democratic and 40% Republican",
+    "value": "58-40",
+    "review": false
    }
   ]
  },
@@ -14242,21 +14242,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Norfolk County, in southeastern Massachusetts",
-    "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 67% Democratic and 31% Republican",
-    "value": "67-31",
-    "review": false
-   },
-   {
     "type": "popCulture",
     "text": "A famous cryptid is named after this town",
     "value": "dover demon",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Norfolk County, in southeastern Massachusetts",
+    "value": "norfolk",
     "review": false
    },
    {
@@ -14288,6 +14282,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 151 feet above sea level",
     "value": "151",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 67% Democratic and 31% Republican",
+    "value": "67-31",
+    "review": false
    }
   ]
  },
@@ -14304,21 +14304,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Berkshire County, in western Massachusetts",
-    "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 67% Democratic and 31% Republican",
-    "value": "67-31",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "Before it was renamed, the area here was known as Dodgetown",
     "value": "dodgetown",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Berkshire County, in western Massachusetts",
+    "value": "berkshire",
     "review": false
    },
    {
@@ -14344,6 +14338,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,001 feet above sea level",
     "value": "1001",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 67% Democratic and 31% Republican",
+    "value": "67-31",
+    "review": false
    }
   ]
  },
@@ -14360,21 +14360,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Barnstable County, in Cape Cod",
-    "value": "barnstable",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 70% Democratic and 28% Republican",
-    "value": "70-28",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This was the site of the Pilgrims' first encounter with the Nauset people",
     "value": "first encounter beach",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Barnstable County, in Cape Cod",
+    "value": "barnstable",
     "review": false
    },
    {
@@ -14406,6 +14400,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 49 feet above sea level",
     "value": "49",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 70% Democratic and 28% Republican",
+    "value": "70-28",
+    "review": false
    }
   ]
  },
@@ -14422,21 +14422,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Plymouth County, in southeastern Massachusetts",
-    "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 42% Democratic and 56% Republican",
-    "value": "42-56",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Is the birthplace of Joseph Bates, a founder of the Seventh-Day Adventist Church",
     "value": "joseph bates",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Plymouth County, in southeastern Massachusetts",
+    "value": "plymouth",
     "review": false
    },
    {
@@ -14468,6 +14462,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 30 feet above sea level",
     "value": "30",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 42% Democratic and 56% Republican",
+    "value": "42-56",
+    "review": false
    }
   ]
  },
@@ -14484,21 +14484,21 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 67% Democratic and 30% Republican",
-    "value": "67-30",
+    "type": "notable",
+    "text": "Hal Gill, a former NHL player, is among the notable people associated with this place",
+    "value": "hal gill",
     "review": false
    },
    {
     "type": "notable",
-    "text": "Hal Gill, a former NHL player, is among the notable people associated with this place",
-    "value": "hal gill",
+    "text": "Heather K. Gerken, a Yale Law School dean, is among the notable people associated with this place",
+    "value": "heather k. gerken",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
     "review": false
    },
    {
@@ -14532,9 +14532,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "notable",
-    "text": "Heather K. Gerken, a Yale Law School dean, is among the notable people associated with this place",
-    "value": "heather k. gerken",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 67% Democratic and 30% Republican",
+    "value": "67-30",
     "review": false
    }
   ]
@@ -14552,21 +14552,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 46% Democratic and 53% Republican",
-    "value": "46-53",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This town was incorporated as Hutchinson in 1774 before taking its current name",
     "value": "hutchinson",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
     "review": false
    },
    {
@@ -14598,6 +14592,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 890 feet above sea level",
     "value": "890",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 46% Democratic and 53% Republican",
+    "value": "46-53",
+    "review": false
    }
   ]
  },
@@ -14614,21 +14614,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 73% Democratic and 24% Republican",
-    "value": "73-24",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Ted Crowley, an NHL hockey player, grew up here",
     "value": "ted crowley",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
     "review": false
    },
    {
@@ -14660,6 +14654,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 335 feet above sea level",
     "value": "335",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 73% Democratic and 24% Republican",
+    "value": "73-24",
+    "review": false
    }
   ]
  },
@@ -14676,21 +14676,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Essex County, in northeastern Massachusetts",
-    "value": "essex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 71% Democratic and 26% Republican",
-    "value": "71-26",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Nat Faxon, a comedian and Oscar winner, is among the notable people associated with this place",
     "value": "nat faxon",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Essex County, in northeastern Massachusetts",
+    "value": "essex",
     "review": false
    },
    {
@@ -14716,6 +14710,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 30 feet above sea level",
     "value": "30",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 71% Democratic and 26% Republican",
+    "value": "71-26",
+    "review": false
    }
   ]
  },
@@ -14732,21 +14732,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Plymouth County, in southeastern Massachusetts",
-    "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 62% Democratic and 36% Republican",
-    "value": "62-36",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This coastal town was once known for its many sea captains and sailors",
     "value": "sea captains",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Plymouth County, in southeastern Massachusetts",
+    "value": "plymouth",
     "review": false
    },
    {
@@ -14778,6 +14772,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 20 feet above sea level",
     "value": "20",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 62% Democratic and 36% Republican",
+    "value": "62-36",
+    "review": false
    }
   ]
  },
@@ -14794,21 +14794,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Dukes County, in the Islands",
-    "value": "dukes",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 73% Democratic and 26% Republican",
-    "value": "73-26",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Stephen L. Carter, a Yale Law professor and writer, is among the notable people associated with this place",
     "value": "stephen l. carter",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Dukes County, in the Islands",
+    "value": "dukes",
     "review": false
    },
    {
@@ -14828,6 +14822,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 30 feet above sea level",
     "value": "30",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 73% Democratic and 26% Republican",
+    "value": "73-26",
+    "review": false
    }
   ]
  },
@@ -14844,21 +14844,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Hampshire County, in western Massachusetts",
-    "value": "hampshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 68% Democratic and 29% Republican",
-    "value": "68-29",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "Before it was renamed, this area was known as Norwottuck",
     "value": "norwottuck",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Hampshire County, in western Massachusetts",
+    "value": "hampshire",
     "review": false
    },
    {
@@ -14890,6 +14884,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 128 feet above sea level",
     "value": "128",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 68% Democratic and 29% Republican",
+    "value": "68-29",
+    "review": false
    }
   ]
  },
@@ -14906,21 +14906,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 78% Democratic and 20% Republican",
-    "value": "78-20",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "John Berman, a journalist and CNN anchor, is among the notable people associated with this place",
     "value": "john berman",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
     "review": false
    },
    {
@@ -14952,6 +14946,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 203 feet above sea level",
     "value": "203",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 78% Democratic and 20% Republican",
+    "value": "78-20",
+    "review": false
    }
   ]
  },
@@ -14968,15 +14968,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Dukes County, in the Islands",
+    "type": "countySeat",
+    "text": "Serves as the county seat of Dukes County",
     "value": "dukes",
     "review": false
    },
    {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 68% Democratic and 30% Republican",
-    "value": "68-30",
+    "type": "county",
+    "text": "Sits in Dukes County, in the Islands",
+    "value": "dukes",
     "review": false
    },
    {
@@ -14998,9 +14998,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "countySeat",
-    "text": "Serves as the county seat of Dukes County",
-    "value": "dukes",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 68% Democratic and 30% Republican",
+    "value": "68-30",
     "review": false
    }
   ]
@@ -15018,22 +15018,22 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Berkshire County, in western Massachusetts",
-    "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 79% Democratic and 19% Republican",
-    "value": "79-19",
-    "review": false
-   },
-   {
     "type": "firsts",
     "text": "Is the site of Shakespeare & Company and Tanglewood",
     "value": "shakespeare & company and tanglewood",
     "review": true
+   },
+   {
+    "type": "motto",
+    "text": "Its motto is “En La Rose, Je Fleurie”",
+    "value": "en la rose, je fleurie",
+    "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Berkshire County, in western Massachusetts",
+    "value": "berkshire",
+    "review": false
    },
    {
     "type": "established",
@@ -15060,10 +15060,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "motto",
-    "text": "Its motto is “En La Rose, Je Fleurie”",
-    "value": "en la rose, je fleurie",
-    "review": true
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 79% Democratic and 19% Republican",
+    "value": "79-19",
+    "review": false
    }
   ]
  },
@@ -15080,21 +15080,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Franklin County, in western Massachusetts",
-    "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 71% Democratic and 26% Republican",
-    "value": "71-26",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Is the birthplace of John Williams, an Episcopal bishop",
     "value": "john williams",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Franklin County, in western Massachusetts",
+    "value": "franklin",
     "review": false
    },
    {
@@ -15120,6 +15114,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 151 feet above sea level",
     "value": "151",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 71% Democratic and 26% Republican",
+    "value": "71-26",
+    "review": false
    }
   ]
  },
@@ -15136,21 +15136,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 53% Democratic and 46% Republican",
-    "value": "53-46",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "David Goodman, a U.S. Army Medal of Honor recipient, is among the notable people associated with this place",
     "value": "david goodman",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
     "review": false
    },
    {
@@ -15182,6 +15176,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,158 feet above sea level",
     "value": "1158",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 53% Democratic and 46% Republican",
+    "value": "53-46",
+    "review": false
    }
   ]
  },
@@ -15198,21 +15198,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Essex County, in northeastern Massachusetts",
-    "value": "essex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 67% Democratic and 31% Republican",
-    "value": "67-31",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Paul Harding, the Pulitzer Prize-winning author of Tinkers, is among the notable people associated with this place",
     "value": "paul harding",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Essex County, in northeastern Massachusetts",
+    "value": "essex",
     "review": false
    },
    {
@@ -15244,6 +15238,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 105 feet above sea level",
     "value": "105",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 67% Democratic and 31% Republican",
+    "value": "67-31",
+    "review": false
    }
   ]
  },
@@ -15260,21 +15260,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 41% Democratic and 57% Republican",
-    "value": "41-57",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "Named for a Revolutionary War general who fell at Bunker Hill",
     "value": "bunker hill general",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
     "review": false
    },
    {
@@ -15306,6 +15300,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 604 feet above sea level",
     "value": "604",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 41% Democratic and 57% Republican",
+    "value": "41-57",
+    "review": false
    }
   ]
  },
@@ -15322,21 +15322,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 44% Democratic and 55% Republican",
-    "value": "44-55",
+    "type": "essence",
+    "text": "This area was once known as Springfield Mountain",
+    "value": "springfield mountain",
     "review": false
    },
    {
     "type": "established",
     "text": "First settled in 1741; incorporated in 1878",
     "value": "1741-1878",
-    "review": false
-   },
-   {
-    "type": "essence",
-    "text": "This area was once known as Springfield Mountain",
-    "value": "springfield mountain",
     "review": false
    },
    {
@@ -15362,6 +15356,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 289 feet above sea level",
     "value": "289",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 44% Democratic and 55% Republican",
+    "value": "44-55",
+    "review": false
    }
   ]
  },
@@ -15381,12 +15381,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 56% Democratic and 41% Republican",
-    "value": "56-41",
     "review": false
    },
    {
@@ -15418,6 +15412,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 443 feet above sea level",
     "value": "443",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 56% Democratic and 41% Republican",
+    "value": "56-41",
+    "review": false
    }
   ]
  },
@@ -15434,21 +15434,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Dukes County, in the Islands",
-    "value": "dukes",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 77% Democratic and 21% Republican",
-    "value": "77-21",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Katharine Cornell, an actress, is among the notable people associated with this place",
     "value": "katharine cornell",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Dukes County, in the Islands",
+    "value": "dukes",
     "review": false
    },
    {
@@ -15474,6 +15468,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 89 feet above sea level",
     "value": "89",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 77% Democratic and 21% Republican",
+    "value": "77-21",
+    "review": false
    }
   ]
  },
@@ -15490,21 +15490,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Norfolk County, in southeastern Massachusetts",
-    "value": "norfolk",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 54% Democratic and 44% Republican",
-    "value": "54-44",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This land was once part of the largest town in New England",
     "value": "dorchester new grant",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Norfolk County, in southeastern Massachusetts",
+    "value": "norfolk",
     "review": false
    },
    {
@@ -15536,6 +15530,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 220 feet above sea level",
     "value": "220",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 54% Democratic and 44% Republican",
+    "value": "54-44",
+    "review": false
    }
   ]
  },
@@ -15555,12 +15555,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 41% Democratic and 58% Republican",
-    "value": "41-58",
     "review": false
    },
    {
@@ -15592,6 +15586,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 915 feet above sea level",
     "value": "915",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 41% Democratic and 58% Republican",
+    "value": "41-58",
+    "review": false
    }
   ]
  },
@@ -15608,15 +15608,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Essex County, in northeastern Massachusetts",
-    "value": "essex",
+    "type": "demonym",
+    "text": "People from here are called West Newburian",
+    "value": "west newburian",
     "review": false
    },
    {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 64% Democratic and 34% Republican",
-    "value": "64-34",
+    "type": "county",
+    "text": "Sits in Essex County, in northeastern Massachusetts",
+    "value": "essex",
     "review": false
    },
    {
@@ -15650,9 +15650,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "demonym",
-    "text": "People from here are called West Newburian",
-    "value": "west newburian",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 64% Democratic and 34% Republican",
+    "value": "64-34",
     "review": false
    }
   ]
@@ -15673,12 +15673,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 76% Democratic and 21% Republican",
-    "value": "76-21",
     "review": false
    },
    {
@@ -15710,6 +15704,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 174 feet above sea level",
     "value": "174",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 76% Democratic and 21% Republican",
+    "value": "76-21",
+    "review": false
    }
   ]
  },
@@ -15726,21 +15726,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 43% Democratic and 55% Republican",
-    "value": "43-55",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "A colonial official promised to supply the glass for this town's meetinghouse",
     "value": "meetinghouse glass",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
     "review": false
    },
    {
@@ -15772,6 +15766,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 994 feet above sea level",
     "value": "994",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 43% Democratic and 55% Republican",
+    "value": "43-55",
+    "review": false
    }
   ]
  },
@@ -15788,22 +15788,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town was essentially tied — roughly 48% Democratic and 50% Republican",
-    "value": "48-50",
-    "review": false
-   },
-   {
     "type": "birthplace",
     "text": "Is the birthplace of Lucy Stone",
     "value": "lucy stone",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
+    "review": false
    },
    {
     "type": "established",
@@ -15834,6 +15828,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 633 feet above sea level",
     "value": "633",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town was essentially tied — roughly 48% Democratic and 50% Republican",
+    "value": "48-50",
+    "review": false
    }
   ]
  },
@@ -15853,12 +15853,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "county",
     "text": "Sits in Hampden County, in western Massachusetts",
     "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 43% Democratic and 54% Republican",
-    "value": "43-54",
     "review": false
    },
    {
@@ -15890,6 +15884,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 669 feet above sea level",
     "value": "669",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 43% Democratic and 54% Republican",
+    "value": "43-54",
+    "review": false
    }
   ]
  },
@@ -15906,21 +15906,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 64% Democratic and 34% Republican",
-    "value": "64-34",
+    "type": "notable",
+    "text": "Is the birthplace of Benn Ferriero, an NHL player",
+    "value": "benn ferriero",
     "review": false
    },
    {
     "type": "established",
     "text": "First settled in 1634; incorporated in 1819",
     "value": "1634-1819",
-    "review": false
-   },
-   {
-    "type": "notable",
-    "text": "Is the birthplace of Benn Ferriero, an NHL player",
-    "value": "benn ferriero",
     "review": false
    },
    {
@@ -15946,6 +15940,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 26 feet above sea level",
     "value": "26",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 64% Democratic and 34% Republican",
+    "value": "64-34",
+    "review": false
    }
   ]
  },
@@ -15962,21 +15962,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Barnstable County, in Cape Cod",
-    "value": "barnstable",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 91% Democratic and 7% Republican",
-    "value": "91-7",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Barry Clifford, who discovered the Whydah shipwreck, is among the notable people associated with this place",
     "value": "barry clifford",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Barnstable County, in Cape Cod",
+    "value": "barnstable",
     "review": false
    },
    {
@@ -15989,6 +15983,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "population",
     "text": "Around 3,700 people call this place home",
     "value": "3700",
+    "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 91% Democratic and 7% Republican",
+    "value": "91-7",
     "review": false
    }
   ]
@@ -16009,12 +16009,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "county",
     "text": "Sits in Franklin County, in western Massachusetts",
     "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 75% Democratic and 21% Republican",
-    "value": "75-21",
     "review": false
    },
    {
@@ -16040,6 +16034,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 748 feet above sea level",
     "value": "748",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 75% Democratic and 21% Republican",
+    "value": "75-21",
+    "review": false
    }
   ]
  },
@@ -16056,21 +16056,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Barnstable County, in Cape Cod",
-    "value": "barnstable",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 76% Democratic and 21% Republican",
-    "value": "76-21",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Samuel Bellamy, a pirate, is among the notable people associated with this place",
     "value": "samuel bellamy",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Barnstable County, in Cape Cod",
+    "value": "barnstable",
     "review": false
    },
    {
@@ -16102,6 +16096,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 49 feet above sea level",
     "value": "49",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 76% Democratic and 21% Republican",
+    "value": "76-21",
+    "review": false
    }
   ]
  },
@@ -16118,21 +16118,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Dukes County, in the Islands",
-    "value": "dukes",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 81% Democratic and 17% Republican",
-    "value": "81-17",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "John Belushi, a comedian and actor, is among the notable people associated with this place",
     "value": "john belushi",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Dukes County, in the Islands",
+    "value": "dukes",
     "review": false
    },
    {
@@ -16164,6 +16158,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 36 feet above sea level",
     "value": "36",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 81% Democratic and 17% Republican",
+    "value": "81-17",
+    "review": false
    }
   ]
  },
@@ -16183,12 +16183,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 58% Democratic and 40% Republican",
-    "value": "58-40",
     "review": false
    },
    {
@@ -16220,6 +16214,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,175 feet above sea level",
     "value": "1175",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 58% Democratic and 40% Republican",
+    "value": "58-40",
+    "review": false
    }
   ]
  },
@@ -16239,12 +16239,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "county",
     "text": "Sits in Worcester County, in central Massachusetts",
     "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 45% Democratic and 53% Republican",
-    "value": "45-53",
     "review": false
    },
    {
@@ -16270,6 +16264,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 715 feet above sea level",
     "value": "715",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 45% Democratic and 53% Republican",
+    "value": "45-53",
+    "review": false
    }
   ]
  },
@@ -16289,12 +16289,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "county",
     "text": "Sits in Middlesex County, in northeastern Massachusetts",
     "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 55% Democratic and 44% Republican",
-    "value": "55-44",
     "review": false
    },
    {
@@ -16326,6 +16320,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 223 feet above sea level",
     "value": "223",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 55% Democratic and 44% Republican",
+    "value": "55-44",
+    "review": false
    }
   ]
  },
@@ -16342,22 +16342,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Hampshire County, in western Massachusetts",
-    "value": "hampshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 66% Democratic and 32% Republican",
-    "value": "66-32",
-    "review": false
-   },
-   {
     "type": "motto",
     "text": "Its motto is “Industry, Prosperity”",
     "value": "industry, prosperity",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Hampshire County, in western Massachusetts",
+    "value": "hampshire",
+    "review": false
    },
    {
     "type": "established",
@@ -16388,6 +16382,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 128 feet above sea level",
     "value": "128",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 66% Democratic and 32% Republican",
+    "value": "66-32",
+    "review": false
    }
   ]
  },
@@ -16404,21 +16404,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Essex County, in northeastern Massachusetts",
-    "value": "essex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 63% Democratic and 36% Republican",
-    "value": "63-36",
-    "review": false
-   },
-   {
     "type": "popCulture",
     "text": "This town appears in the video game Fallout 4",
     "value": "fallout 4",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Essex County, in northeastern Massachusetts",
+    "value": "essex",
     "review": false
    },
    {
@@ -16450,6 +16444,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 49 feet above sea level",
     "value": "49",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 63% Democratic and 36% Republican",
+    "value": "63-36",
+    "review": false
    }
   ]
  },
@@ -16466,22 +16466,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Berkshire County, in western Massachusetts",
-    "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 69% Democratic and 29% Republican",
-    "value": "69-29",
-    "review": false
-   },
-   {
     "type": "homeOf",
     "text": "Is home to Berkshire School",
     "value": "berkshire school",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Berkshire County, in western Massachusetts",
+    "value": "berkshire",
+    "review": false
    },
    {
     "type": "established",
@@ -16512,6 +16506,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 676 feet above sea level",
     "value": "676",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 69% Democratic and 29% Republican",
+    "value": "69-29",
+    "review": false
    }
   ]
  },
@@ -16528,21 +16528,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Berkshire County, in western Massachusetts",
-    "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 54% Democratic and 46% Republican",
-    "value": "54-46",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Is the birthplace of Horace Smith, co-founder of Smith & Wesson",
     "value": "horace smith",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Berkshire County, in western Massachusetts",
+    "value": "berkshire",
     "review": false
    },
    {
@@ -16574,6 +16568,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 965 feet above sea level",
     "value": "965",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 54% Democratic and 46% Republican",
+    "value": "54-46",
+    "review": false
    }
   ]
  },
@@ -16590,21 +16590,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Middlesex County, in northeastern Massachusetts",
-    "value": "middlesex",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 47% Democratic and 51% Republican",
-    "value": "47-51",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This is the least populous municipality in Middlesex County",
     "value": "least populous middlesex",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Middlesex County, in northeastern Massachusetts",
+    "value": "middlesex",
     "review": false
    },
    {
@@ -16636,6 +16630,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 906 feet above sea level",
     "value": "906",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 47% Democratic and 51% Republican",
+    "value": "47-51",
+    "review": false
    }
   ]
  },
@@ -16652,22 +16652,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 40% Democratic and 59% Republican",
-    "value": "40-59",
-    "review": false
-   },
-   {
     "type": "motto",
     "text": "Its motto is “Diligentia et Concordia”",
     "value": "diligentia et concordia",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
+    "review": false
    },
    {
     "type": "established",
@@ -16698,6 +16692,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 230 feet above sea level",
     "value": "230",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 40% Democratic and 59% Republican",
+    "value": "40-59",
+    "review": false
    }
   ]
  },
@@ -16714,21 +16714,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 58% Democratic and 39% Republican",
-    "value": "58-39",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This town is named for a German city but stresses the first syllable",
     "value": "pronunciation",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
     "review": false
    },
    {
@@ -16760,6 +16754,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 299 feet above sea level",
     "value": "299",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 58% Democratic and 39% Republican",
+    "value": "58-39",
+    "review": false
    }
   ]
  },
@@ -16776,22 +16776,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Berkshire County, in western Massachusetts",
-    "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 63% Democratic and 35% Republican",
-    "value": "63-35",
-    "review": false
-   },
-   {
     "type": "motto",
     "text": "Its motto is “Liberté Toute Entière”",
     "value": "liberté toute entière",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Berkshire County, in western Massachusetts",
+    "value": "berkshire",
+    "review": false
    },
    {
     "type": "established",
@@ -16822,6 +16816,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,129 feet above sea level",
     "value": "1129",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 63% Democratic and 35% Republican",
+    "value": "63-35",
+    "review": false
    }
   ]
  },
@@ -16838,21 +16838,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Plymouth County, in southeastern Massachusetts",
-    "value": "plymouth",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 44% Democratic and 54% Republican",
-    "value": "44-54",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "Deborah Sampson, who fought in the Revolution disguised as a man, was born here",
     "value": "deborah sampson",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Plymouth County, in southeastern Massachusetts",
+    "value": "plymouth",
     "review": false
    },
    {
@@ -16884,6 +16878,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 105 feet above sea level",
     "value": "105",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 44% Democratic and 54% Republican",
+    "value": "44-54",
+    "review": false
    }
   ]
  },
@@ -16900,21 +16900,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Franklin County, in western Massachusetts",
-    "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 61% Democratic and 36% Republican",
-    "value": "61-36",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "Before colonization, this area was home to the Nashaway Nipmuc and Sokoki Abenaki",
     "value": "nashaway and sokoki",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Franklin County, in western Massachusetts",
+    "value": "franklin",
     "review": false
    },
    {
@@ -16946,6 +16940,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 381 feet above sea level",
     "value": "381",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 61% Democratic and 36% Republican",
+    "value": "61-36",
+    "review": false
    }
   ]
  },
@@ -16962,21 +16962,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 45% Democratic and 53% Republican",
-    "value": "45-53",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Is the birthplace of Adeliza Perry, a Civil War nurse and educator",
     "value": "adeliza perry",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
     "review": false
    },
    {
@@ -17008,6 +17002,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 879 feet above sea level",
     "value": "879",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 45% Democratic and 53% Republican",
+    "value": "45-53",
+    "review": false
    }
   ]
  },
@@ -17024,21 +17024,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Hampden County, in western Massachusetts",
-    "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 42% Democratic and 56% Republican",
-    "value": "42-56",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This town is named for a British statesman who backed American independence",
     "value": "lord holland",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Hampden County, in western Massachusetts",
+    "value": "hampden",
     "review": false
    },
    {
@@ -17070,6 +17064,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 741 feet above sea level",
     "value": "741",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 42% Democratic and 56% Republican",
+    "value": "42-56",
+    "review": false
    }
   ]
  },
@@ -17086,22 +17086,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Hampshire County, in western Massachusetts",
-    "value": "hampshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 76% Democratic and 20% Republican",
-    "value": "76-20",
-    "review": false
-   },
-   {
     "type": "nickname",
     "text": "Locals know it as “Burgy”",
     "value": "burgy",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Hampshire County, in western Massachusetts",
+    "value": "hampshire",
+    "review": false
    },
    {
     "type": "established",
@@ -17132,6 +17126,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 531 feet above sea level",
     "value": "531",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 76% Democratic and 20% Republican",
+    "value": "76-20",
+    "review": false
    }
   ]
  },
@@ -17148,21 +17148,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Barnstable County, in Cape Cod",
-    "value": "barnstable",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 79% Democratic and 20% Republican",
-    "value": "79-20",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Edward Hopper, an artist, is among the notable people associated with this place",
     "value": "edward hopper",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Barnstable County, in Cape Cod",
+    "value": "barnstable",
     "review": false
    },
    {
@@ -17194,6 +17188,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 26 feet above sea level",
     "value": "26",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 79% Democratic and 20% Republican",
+    "value": "79-20",
+    "review": false
    }
   ]
  },
@@ -17210,21 +17210,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 41% Democratic and 57% Republican",
-    "value": "41-57",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Connie Mack, a baseball player, manager, and long-time owner, is among the notable people associated with this place",
     "value": "connie mack",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
     "review": false
    },
    {
@@ -17256,6 +17250,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 620 feet above sea level",
     "value": "620",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 41% Democratic and 57% Republican",
+    "value": "41-57",
+    "review": false
    }
   ]
  },
@@ -17272,22 +17272,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Franklin County, in western Massachusetts",
-    "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 63% Democratic and 35% Republican",
-    "value": "63-35",
-    "review": false
-   },
-   {
     "type": "nickname",
     "text": "Locals know it as “Falltown”",
     "value": "falltown",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Franklin County, in western Massachusetts",
+    "value": "franklin",
+    "review": false
    },
    {
     "type": "established",
@@ -17318,6 +17312,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 374 feet above sea level",
     "value": "374",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 63% Democratic and 35% Republican",
+    "value": "63-35",
+    "review": false
    }
   ]
  },
@@ -17337,12 +17337,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "county",
     "text": "Sits in Hampshire County, in western Massachusetts",
     "value": "hampshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 45% Democratic and 53% Republican",
-    "value": "45-53",
     "review": false
    },
    {
@@ -17368,6 +17362,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 381 feet above sea level",
     "value": "381",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 45% Democratic and 53% Republican",
+    "value": "45-53",
+    "review": false
    }
   ]
  },
@@ -17384,21 +17384,21 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Berkshire County, in western Massachusetts",
-    "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 82% Democratic and 16% Republican",
-    "value": "82-16",
-    "review": false
-   },
-   {
     "type": "popCulture",
     "text": "Arlo Guthrie’s ‘Alice’s Restaurant’ describes a real spot here",
     "value": "alice’s restaurant",
+    "review": false
+   },
+   {
+    "type": "homeOf",
+    "text": "Is home to the Norman Rockwell Museum",
+    "value": "the norman rockwell museum",
+    "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Berkshire County, in western Massachusetts",
+    "value": "berkshire",
     "review": false
    },
    {
@@ -17426,10 +17426,10 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "homeOf",
-    "text": "Is home to the Norman Rockwell Museum",
-    "value": "the norman rockwell museum",
-    "review": true
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 82% Democratic and 16% Republican",
+    "value": "82-16",
+    "review": false
    }
   ]
  },
@@ -17446,21 +17446,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Berkshire County, in western Massachusetts",
-    "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 61% Democratic and 37% Republican",
-    "value": "61-37",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Is the birthplace of Joseph Plumb Martin, a Revolutionary War soldier",
     "value": "joseph plumb martin",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Berkshire County, in western Massachusetts",
+    "value": "berkshire",
     "review": false
    },
    {
@@ -17492,6 +17486,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,201 feet above sea level",
     "value": "1201",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 61% Democratic and 37% Republican",
+    "value": "61-37",
+    "review": false
    }
   ]
  },
@@ -17508,21 +17508,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Berkshire County, in western Massachusetts",
-    "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 59% Democratic and 39% Republican",
-    "value": "59-39",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This town was first incorporated under the name Partridgefield",
     "value": "partridgefield",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Berkshire County, in western Massachusetts",
+    "value": "berkshire",
     "review": false
    },
    {
@@ -17554,6 +17548,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,440 feet above sea level",
     "value": "1440",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 59% Democratic and 39% Republican",
+    "value": "59-39",
+    "review": false
    }
   ]
  },
@@ -17570,21 +17570,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Franklin County, in western Massachusetts",
-    "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 75% Democratic and 21% Republican",
-    "value": "75-21",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This town honors an Irish-born British politician who became prime minister",
     "value": "prime minister namesake",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Franklin County, in western Massachusetts",
+    "value": "franklin",
     "review": false
    },
    {
@@ -17616,6 +17610,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 935 feet above sea level",
     "value": "935",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 75% Democratic and 21% Republican",
+    "value": "75-21",
+    "review": false
    }
   ]
  },
@@ -17632,21 +17632,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Franklin County, in western Massachusetts",
-    "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 83% Democratic and 12% Republican",
-    "value": "83-12",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "The New England Peace Pagoda, a Buddhist stupa, stands in this town",
     "value": "peace pagoda",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Franklin County, in western Massachusetts",
+    "value": "franklin",
     "review": false
    },
    {
@@ -17678,6 +17672,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 883 feet above sea level",
     "value": "883",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 83% Democratic and 12% Republican",
+    "value": "83-12",
+    "review": false
    }
   ]
  },
@@ -17694,21 +17694,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 41% Democratic and 57% Republican",
-    "value": "41-57",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "One village here developed around a natural iron spring",
     "value": "coldbrook iron spring",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
     "review": false
    },
    {
@@ -17740,6 +17734,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,050 feet above sea level",
     "value": "1050",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 41% Democratic and 57% Republican",
+    "value": "41-57",
+    "review": false
    }
   ]
  },
@@ -17756,22 +17756,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Hampden County, in western Massachusetts",
-    "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 38% Democratic and 60% Republican",
-    "value": "38-60",
-    "review": false
-   },
-   {
     "type": "motto",
     "text": "Its motto is “The Past Our Heritage, The Future Our Legacy”",
     "value": "the past our heritage, the future our legacy",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Hampden County, in western Massachusetts",
+    "value": "hampden",
+    "review": false
    },
    {
     "type": "established",
@@ -17796,6 +17790,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 948 feet above sea level",
     "value": "948",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 38% Democratic and 60% Republican",
+    "value": "38-60",
+    "review": false
    }
   ]
  },
@@ -17812,21 +17812,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Franklin County, in western Massachusetts",
-    "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 71% Democratic and 26% Republican",
-    "value": "71-26",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "Mary Lyon, founder of Mount Holyoke, was born in this town",
     "value": "mary lyon",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Franklin County, in western Massachusetts",
+    "value": "franklin",
     "review": false
    },
    {
@@ -17858,6 +17852,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 607 feet above sea level",
     "value": "607",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 71% Democratic and 26% Republican",
+    "value": "71-26",
+    "review": false
    }
   ]
  },
@@ -17874,21 +17874,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Franklin County, in western Massachusetts",
-    "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 73% Democratic and 24% Republican",
-    "value": "73-24",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Jack Chesbro, a Hall of Fame pitcher, is among the notable people associated with this place",
     "value": "jack chesbro",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Franklin County, in western Massachusetts",
+    "value": "franklin",
     "review": false
    },
    {
@@ -17920,6 +17914,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 673 feet above sea level",
     "value": "673",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 73% Democratic and 24% Republican",
+    "value": "73-24",
+    "review": false
    }
   ]
  },
@@ -17936,21 +17936,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 38% Democratic and 60% Republican",
-    "value": "38-60",
-    "review": false
-   },
-   {
     "type": "landmark",
     "text": "Searles Hill Cemetery is listed on the National Register of Historic Places",
     "value": "searles hill cemetery",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
     "review": false
    },
    {
@@ -17982,6 +17976,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,165 feet above sea level",
     "value": "1165",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 38% Democratic and 60% Republican",
+    "value": "38-60",
+    "review": false
    }
   ]
  },
@@ -17998,21 +17998,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Franklin County, in western Massachusetts",
-    "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 83% Democratic and 14% Republican",
-    "value": "83-14",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This town was once known as 'Road Town' before taking its current name",
     "value": "road town",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Franklin County, in western Massachusetts",
+    "value": "franklin",
     "review": false
    },
    {
@@ -18044,6 +18038,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,096 feet above sea level",
     "value": "1096",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 83% Democratic and 14% Republican",
+    "value": "83-14",
+    "review": false
    }
   ]
  },
@@ -18060,21 +18060,21 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Franklin County, in western Massachusetts",
-    "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 76% Democratic and 20% Republican",
-    "value": "76-20",
+    "type": "notable",
+    "text": "Is the birthplace of Alon Bement, an artist, author, and educator",
+    "value": "alon bement",
     "review": false
    },
    {
     "type": "notable",
-    "text": "Is the birthplace of Alon Bement, an artist, author, and educator",
-    "value": "alon bement",
+    "text": "Cecil B. DeMille, a film director, is among the notable people associated with this place",
+    "value": "cecil b. demille",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Franklin County, in western Massachusetts",
+    "value": "franklin",
     "review": false
    },
    {
@@ -18108,9 +18108,9 @@ window.TOWN_QUIZ_DATA = [
     "review": false
    },
    {
-    "type": "notable",
-    "text": "Cecil B. DeMille, a film director, is among the notable people associated with this place",
-    "value": "cecil b. demille",
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 76% Democratic and 20% Republican",
+    "value": "76-20",
     "review": false
    }
   ]
@@ -18128,21 +18128,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Franklin County, in western Massachusetts",
-    "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 52% Democratic and 45% Republican",
-    "value": "52-45",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This town was nearly the last unincorporated land in Massachusetts",
     "value": "last unincorporated",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Franklin County, in western Massachusetts",
+    "value": "franklin",
     "review": false
    },
    {
@@ -18174,6 +18168,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 515 feet above sea level",
     "value": "515",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 52% Democratic and 45% Republican",
+    "value": "52-45",
+    "review": false
    }
   ]
  },
@@ -18193,12 +18193,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "county",
     "text": "Sits in Berkshire County, in western Massachusetts",
     "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 57% Democratic and 41% Republican",
-    "value": "57-41",
     "review": false
    },
    {
@@ -18230,6 +18224,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,138 feet above sea level",
     "value": "1138",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 57% Democratic and 41% Republican",
+    "value": "57-41",
+    "review": false
    }
   ]
  },
@@ -18246,21 +18246,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Hampden County, in western Massachusetts",
-    "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 39% Democratic and 58% Republican",
-    "value": "39-58",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Is the birthplace of Reuben Atwater Chapman, chief justice of the Massachusetts Supreme Court",
     "value": "reuben atwater chapman",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Hampden County, in western Massachusetts",
+    "value": "hampden",
     "review": false
    },
    {
@@ -18292,6 +18286,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 299 feet above sea level",
     "value": "299",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 39% Democratic and 58% Republican",
+    "value": "39-58",
+    "review": false
    }
   ]
  },
@@ -18311,12 +18311,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "county",
     "text": "Sits in Berkshire County, in western Massachusetts",
     "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 52% Democratic and 46% Republican",
-    "value": "52-46",
     "review": false
    },
    {
@@ -18348,6 +18342,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,220 feet above sea level",
     "value": "1220",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 52% Democratic and 46% Republican",
+    "value": "52-46",
+    "review": false
    }
   ]
  },
@@ -18364,21 +18364,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Hampshire County, in western Massachusetts",
-    "value": "hampshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 62% Democratic and 35% Republican",
-    "value": "62-35",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "The first minister here was the brother of American spy Nathan Hale",
     "value": "nathan hale brother",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Hampshire County, in western Massachusetts",
+    "value": "hampshire",
     "review": false
    },
    {
@@ -18410,6 +18404,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 732 feet above sea level",
     "value": "732",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 62% Democratic and 35% Republican",
+    "value": "62-35",
+    "review": false
    }
   ]
  },
@@ -18429,12 +18429,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "county",
     "text": "Sits in Franklin County, in western Massachusetts",
     "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 66% Democratic and 32% Republican",
-    "value": "66-32",
     "review": false
    },
    {
@@ -18466,6 +18460,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 381 feet above sea level",
     "value": "381",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 66% Democratic and 32% Republican",
+    "value": "66-32",
+    "review": false
    }
   ]
  },
@@ -18482,21 +18482,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Franklin County, in western Massachusetts",
-    "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 62% Democratic and 35% Republican",
-    "value": "62-35",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "For over a century, official maps spelled this town's name with an extra 'e'",
     "value": "extra-e spelling",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Franklin County, in western Massachusetts",
+    "value": "franklin",
     "review": false
    },
    {
@@ -18528,6 +18522,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 902 feet above sea level",
     "value": "902",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 62% Democratic and 35% Republican",
+    "value": "62-35",
+    "review": false
    }
   ]
  },
@@ -18544,21 +18544,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Franklin County, in western Massachusetts",
-    "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 69% Democratic and 29% Republican",
-    "value": "69-29",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Bryan Callen, a stand-up comedian and actor, is among the notable people associated with this place",
     "value": "bryan callen",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Franklin County, in western Massachusetts",
+    "value": "franklin",
     "review": false
    },
    {
@@ -18590,6 +18584,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 377 feet above sea level",
     "value": "377",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 69% Democratic and 29% Republican",
+    "value": "69-29",
+    "review": false
    }
   ]
  },
@@ -18606,21 +18606,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Hampden County, in western Massachusetts",
-    "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 37% Democratic and 61% Republican",
-    "value": "37-61",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "A famous resident, Oliver Phelps, purchased 6 million acres in western New York",
     "value": "oliver phelps",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Hampden County, in western Massachusetts",
+    "value": "hampden",
     "review": false
    },
    {
@@ -18652,6 +18646,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 686 feet above sea level",
     "value": "686",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 37% Democratic and 61% Republican",
+    "value": "37-61",
+    "review": false
    }
   ]
  },
@@ -18671,12 +18671,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "county",
     "text": "Sits in Berkshire County, in western Massachusetts",
     "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 69% Democratic and 29% Republican",
-    "value": "69-29",
     "review": false
    },
    {
@@ -18708,6 +18702,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,352 feet above sea level",
     "value": "1352",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 69% Democratic and 29% Republican",
+    "value": "69-29",
+    "review": false
    }
   ]
  },
@@ -18724,21 +18724,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Berkshire County, in western Massachusetts",
-    "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 77% Democratic and 21% Republican",
-    "value": "77-21",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Deval Patrick, a former governor of Massachusetts, is among the notable people associated with this place",
     "value": "deval patrick",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Berkshire County, in western Massachusetts",
+    "value": "berkshire",
     "review": false
    },
    {
@@ -18770,6 +18764,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,056 feet above sea level",
     "value": "1056",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 77% Democratic and 21% Republican",
+    "value": "77-21",
+    "review": false
    }
   ]
  },
@@ -18786,21 +18786,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Berkshire County, in western Massachusetts",
-    "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 79% Democratic and 19% Republican",
-    "value": "79-19",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This town was first settled in 1722 by Dutch settlers from New York",
     "value": "dutch settlers",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Berkshire County, in western Massachusetts",
+    "value": "berkshire",
     "review": false
    },
    {
@@ -18832,6 +18826,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 748 feet above sea level",
     "value": "748",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 79% Democratic and 19% Republican",
+    "value": "79-19",
+    "review": false
    }
   ]
  },
@@ -18851,12 +18851,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "county",
     "text": "Sits in Berkshire County, in western Massachusetts",
     "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 79% Democratic and 18% Republican",
-    "value": "79-18",
     "review": false
    },
    {
@@ -18888,6 +18882,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 902 feet above sea level",
     "value": "902",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 79% Democratic and 18% Republican",
+    "value": "79-18",
+    "review": false
    }
   ]
  },
@@ -18904,22 +18904,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Hampshire County, in western Massachusetts",
-    "value": "hampshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 87% Democratic and 10% Republican",
-    "value": "87-10",
-    "review": false
-   },
-   {
     "type": "nickname",
     "text": "Locals know it as “The Town of Trees”",
     "value": "the town of trees",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Hampshire County, in western Massachusetts",
+    "value": "hampshire",
+    "review": false
    },
    {
     "type": "established",
@@ -18950,6 +18944,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,145 feet above sea level",
     "value": "1145",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 87% Democratic and 10% Republican",
+    "value": "87-10",
+    "review": false
    }
   ]
  },
@@ -18966,22 +18966,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town was essentially tied — roughly 49% Democratic and 49% Republican",
-    "value": "49-49",
-    "review": false
-   },
-   {
     "type": "nickname",
     "text": "Locals know it as “Where Many Waters Fall”",
     "value": "where many waters fall",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
+    "review": false
    },
    {
     "type": "established",
@@ -19012,6 +19006,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,014 feet above sea level",
     "value": "1014",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town was essentially tied — roughly 49% Democratic and 49% Republican",
+    "value": "49-49",
+    "review": false
    }
   ]
  },
@@ -19028,21 +19028,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Hampden County, in western Massachusetts",
-    "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 39% Democratic and 58% Republican",
-    "value": "39-58",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This town was first incorporated under the name Murrayfield",
     "value": "murrayfield",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Hampden County, in western Massachusetts",
+    "value": "hampden",
     "review": false
    },
    {
@@ -19074,6 +19068,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 600 feet above sea level",
     "value": "600",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 39% Democratic and 58% Republican",
+    "value": "39-58",
+    "review": false
    }
   ]
  },
@@ -19090,21 +19090,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Hampden County, in western Massachusetts",
-    "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 38% Democratic and 61% Republican",
-    "value": "38-61",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Is the birthplace of George Ashmun, a U.S. congressman from Massachusetts",
     "value": "george ashmun",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Hampden County, in western Massachusetts",
+    "value": "hampden",
     "review": false
    },
    {
@@ -19136,6 +19130,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,453 feet above sea level",
     "value": "1453",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 38% Democratic and 61% Republican",
+    "value": "38-61",
+    "review": false
    }
   ]
  },
@@ -19152,21 +19152,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Dukes County, in the Islands",
-    "value": "dukes",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 84% Democratic and 13% Republican",
-    "value": "84-13",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This was the first town to separate from the island's two original towns",
     "value": "first separate town",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Dukes County, in the Islands",
+    "value": "dukes",
     "review": false
    },
    {
@@ -19186,6 +19180,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 92 feet above sea level",
     "value": "92",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 84% Democratic and 13% Republican",
+    "value": "84-13",
+    "review": false
    }
   ]
  },
@@ -19202,21 +19202,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 58% Democratic and 39% Republican",
-    "value": "58-39",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This town was the site of the second battle of Shays' Rebellion",
     "value": "shays' rebellion battle",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
     "review": false
    },
    {
@@ -19248,6 +19242,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,079 feet above sea level",
     "value": "1079",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 58% Democratic and 39% Republican",
+    "value": "58-39",
+    "review": false
    }
   ]
  },
@@ -19267,12 +19267,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "county",
     "text": "Sits in Hampshire County, in western Massachusetts",
     "value": "hampshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 62% Democratic and 34% Republican",
-    "value": "62-34",
     "review": false
    },
    {
@@ -19304,6 +19298,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,434 feet above sea level",
     "value": "1434",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 62% Democratic and 34% Republican",
+    "value": "62-34",
+    "review": false
    }
   ]
  },
@@ -19323,12 +19323,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "county",
     "text": "Sits in Hampshire County, in western Massachusetts",
     "value": "hampshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 61% Democratic and 35% Republican",
-    "value": "61-35",
     "review": false
    },
    {
@@ -19360,6 +19354,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,394 feet above sea level",
     "value": "1394",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 61% Democratic and 35% Republican",
+    "value": "61-35",
+    "review": false
    }
   ]
  },
@@ -19376,22 +19376,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Franklin County, in western Massachusetts",
-    "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 66% Democratic and 29% Republican",
-    "value": "66-29",
-    "review": false
-   },
-   {
     "type": "motto",
     "text": "Its motto is “Deo duce, ferro comitante”",
     "value": "deo duce, ferro comitante",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Franklin County, in western Massachusetts",
+    "value": "franklin",
+    "review": false
    },
    {
     "type": "established",
@@ -19422,6 +19416,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 965 feet above sea level",
     "value": "965",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 66% Democratic and 29% Republican",
+    "value": "66-29",
+    "review": false
    }
   ]
  },
@@ -19438,21 +19438,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Berkshire County, in western Massachusetts",
-    "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 81% Democratic and 16% Republican",
-    "value": "81-16",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This town was named to commemorate a battle in the Mexican-American War",
     "value": "mexican-american war namesake",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Berkshire County, in western Massachusetts",
+    "value": "berkshire",
     "review": false
    },
    {
@@ -19484,6 +19478,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,243 feet above sea level",
     "value": "1243",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 81% Democratic and 16% Republican",
+    "value": "81-16",
+    "review": false
    }
   ]
  },
@@ -19500,21 +19500,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Worcester County, in central Massachusetts",
-    "value": "worcester",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 46% Democratic and 52% Republican",
-    "value": "46-52",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "People lived here for at least 9,000 years before European settlement",
     "value": "9,000 years",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Worcester County, in central Massachusetts",
+    "value": "worcester",
     "review": false
    },
    {
@@ -19546,6 +19540,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 945 feet above sea level",
     "value": "945",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 46% Democratic and 52% Republican",
+    "value": "46-52",
+    "review": false
    }
   ]
  },
@@ -19562,21 +19562,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Berkshire County, in western Massachusetts",
-    "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 56% Democratic and 42% Republican",
-    "value": "56-42",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Simon Winchester, a British author and journalist, is among the notable people associated with this place",
     "value": "simon winchester",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Berkshire County, in western Massachusetts",
+    "value": "berkshire",
     "review": false
    },
    {
@@ -19602,6 +19596,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,578 feet above sea level",
     "value": "1578",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 56% Democratic and 42% Republican",
+    "value": "56-42",
+    "review": false
    }
   ]
  },
@@ -19621,12 +19621,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "county",
     "text": "Sits in Franklin County, in western Massachusetts",
     "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 59% Democratic and 37% Republican",
-    "value": "59-37",
     "review": false
    },
    {
@@ -19658,6 +19652,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,048 feet above sea level",
     "value": "1048",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 59% Democratic and 37% Republican",
+    "value": "59-37",
+    "review": false
    }
   ]
  },
@@ -19674,22 +19674,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Hampshire County, in western Massachusetts",
-    "value": "hampshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 59% Democratic and 39% Republican",
-    "value": "59-39",
-    "review": false
-   },
-   {
     "type": "nickname",
     "text": "Locals know it as “G-Town”",
     "value": "g-town",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Hampshire County, in western Massachusetts",
+    "value": "hampshire",
+    "review": false
    },
    {
     "type": "established",
@@ -19720,6 +19714,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,368 feet above sea level",
     "value": "1368",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 59% Democratic and 39% Republican",
+    "value": "59-39",
+    "review": false
    }
   ]
  },
@@ -19739,12 +19739,6 @@ window.TOWN_QUIZ_DATA = [
     "type": "county",
     "text": "Sits in Franklin County, in western Massachusetts",
     "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 74% Democratic and 21% Republican",
-    "value": "74-21",
     "review": false
    },
    {
@@ -19776,6 +19770,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,037 feet above sea level",
     "value": "1037",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 74% Democratic and 21% Republican",
+    "value": "74-21",
+    "review": false
    }
   ]
  },
@@ -19792,21 +19792,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Berkshire County, in western Massachusetts",
-    "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 61% Democratic and 37% Republican",
-    "value": "61-37",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This town was first named 'Gageborough' for a British general, then renamed",
     "value": "gageborough",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Berkshire County, in western Massachusetts",
+    "value": "berkshire",
     "review": false
    },
    {
@@ -19838,6 +19832,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 2,031 feet above sea level",
     "value": "2031",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 61% Democratic and 37% Republican",
+    "value": "61-37",
+    "review": false
    }
   ]
  },
@@ -19854,21 +19854,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Hampshire County, in western Massachusetts",
-    "value": "hampshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 69% Democratic and 27% Republican",
-    "value": "69-27",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "William Cullen Bryant, a poet, is among the notable people associated with this place",
     "value": "william cullen bryant",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Hampshire County, in western Massachusetts",
+    "value": "hampshire",
     "review": false
    },
    {
@@ -19900,6 +19894,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,519 feet above sea level",
     "value": "1519",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 69% Democratic and 27% Republican",
+    "value": "69-27",
+    "review": false
    }
   ]
  },
@@ -19916,21 +19916,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Hampden County, in western Massachusetts",
-    "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 43% Democratic and 55% Republican",
-    "value": "43-55",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This town honors a general who fell trying to capture Quebec City",
     "value": "general richard montgomery",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Hampden County, in western Massachusetts",
+    "value": "hampden",
     "review": false
    },
    {
@@ -19962,6 +19956,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,050 feet above sea level",
     "value": "1050",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 43% Democratic and 55% Republican",
+    "value": "43-55",
+    "review": false
    }
   ]
  },
@@ -19978,21 +19978,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Berkshire County, in western Massachusetts",
-    "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town was essentially tied — roughly 49% Democratic and 47% Republican",
-    "value": "49-47",
-    "review": false
-   },
-   {
     "type": "superlative",
     "text": "Sits at the highest elevation of any municipality in Massachusetts",
     "value": "highest",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Berkshire County, in western Massachusetts",
+    "value": "berkshire",
     "review": false
    },
    {
@@ -20018,6 +20012,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 2,064 feet above sea level",
     "value": "2064",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town was essentially tied — roughly 49% Democratic and 47% Republican",
+    "value": "49-47",
+    "review": false
    }
   ]
  },
@@ -20034,21 +20034,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Franklin County, in western Massachusetts",
-    "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 61% Democratic and 35% Republican",
-    "value": "61-35",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This area was initially called 'Gardner's Canada'",
     "value": "gardner's canada",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Franklin County, in western Massachusetts",
+    "value": "franklin",
     "review": false
    },
    {
@@ -20080,6 +20074,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 922 feet above sea level",
     "value": "922",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 61% Democratic and 35% Republican",
+    "value": "61-35",
+    "review": false
    }
   ]
  },
@@ -20096,21 +20096,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Berkshire County, in western Massachusetts",
-    "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 51% Democratic and 47% Republican",
-    "value": "51-47",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This town's Shaker Village is famous for its Round Stone Barn",
     "value": "shaker round barn",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Berkshire County, in western Massachusetts",
+    "value": "berkshire",
     "review": false
    },
    {
@@ -20142,6 +20136,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,056 feet above sea level",
     "value": "1056",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 51% Democratic and 47% Republican",
+    "value": "51-47",
+    "review": false
    }
   ]
  },
@@ -20158,21 +20158,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Franklin County, in western Massachusetts",
-    "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 64% Democratic and 32% Republican",
-    "value": "64-32",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This town is named for the Dutch city where the Pilgrims found refuge",
     "value": "leiden pilgrim refuge",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Franklin County, in western Massachusetts",
+    "value": "franklin",
     "review": false
    },
    {
@@ -20204,6 +20198,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 928 feet above sea level",
     "value": "928",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 64% Democratic and 32% Republican",
+    "value": "64-32",
+    "review": false
    }
   ]
  },
@@ -20220,21 +20220,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Franklin County, in western Massachusetts",
-    "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 60% Democratic and 38% Republican",
-    "value": "60-38",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "A Pre-Columbian stone circle, Burnt Hill, stands in this town",
     "value": "burnt hill stone circle",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Franklin County, in western Massachusetts",
+    "value": "franklin",
     "review": false
    },
    {
@@ -20266,6 +20260,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,729 feet above sea level",
     "value": "1729",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 60% Democratic and 38% Republican",
+    "value": "60-38",
+    "review": false
    }
   ]
  },
@@ -20282,22 +20282,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Berkshire County, in western Massachusetts",
-    "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 45% Democratic and 53% Republican",
-    "value": "45-53",
-    "review": false
-   },
-   {
     "type": "homeOf",
     "text": "Is home to the east portal of the Hoosac Tunnel",
     "value": "the east portal of the hoosac tunnel",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Berkshire County, in western Massachusetts",
+    "value": "berkshire",
+    "review": false
    },
    {
     "type": "established",
@@ -20328,6 +20322,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,896 feet above sea level",
     "value": "1896",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 45% Democratic and 53% Republican",
+    "value": "45-53",
+    "review": false
    }
   ]
  },
@@ -20344,21 +20344,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Berkshire County, in western Massachusetts",
-    "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town was essentially tied — roughly 49% Democratic and 49% Republican",
-    "value": "49-49",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This town was originally called 'New Seconk' by its settlers",
     "value": "new seconk",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Berkshire County, in western Massachusetts",
+    "value": "berkshire",
     "review": false
    },
    {
@@ -20390,6 +20384,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,719 feet above sea level",
     "value": "1719",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town was essentially tied — roughly 49% Democratic and 49% Republican",
+    "value": "49-49",
+    "review": false
    }
   ]
  },
@@ -20406,21 +20406,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Hampshire County, in western Massachusetts",
-    "value": "hampshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 64% Democratic and 32% Republican",
-    "value": "64-32",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Is the birthplace of Charles Dudley Warner, an author and editor of the Hartford Courant",
     "value": "charles dudley warner",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Hampshire County, in western Massachusetts",
+    "value": "hampshire",
     "review": false
    },
    {
@@ -20452,6 +20446,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,677 feet above sea level",
     "value": "1677",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 64% Democratic and 32% Republican",
+    "value": "64-32",
+    "review": false
    }
   ]
  },
@@ -20468,21 +20468,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Berkshire County, in western Massachusetts",
-    "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 61% Democratic and 36% Republican",
-    "value": "61-36",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "James Taylor, a singer-songwriter, is among the notable people associated with this place",
     "value": "james taylor",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Berkshire County, in western Massachusetts",
+    "value": "berkshire",
     "review": false
    },
    {
@@ -20514,6 +20508,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,410 feet above sea level",
     "value": "1410",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 61% Democratic and 36% Republican",
+    "value": "61-36",
+    "review": false
    }
   ]
  },
@@ -20530,21 +20530,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Berkshire County, in western Massachusetts",
-    "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 79% Democratic and 18% Republican",
-    "value": "79-18",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Is the birthplace of John W. Hulbert, a lawyer and congressman",
     "value": "john w. hulbert",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Berkshire County, in western Massachusetts",
+    "value": "berkshire",
     "review": false
    },
    {
@@ -20576,6 +20570,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 840 feet above sea level",
     "value": "840",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 79% Democratic and 18% Republican",
+    "value": "79-18",
+    "review": false
    }
   ]
  },
@@ -20592,21 +20592,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Hampden County, in western Massachusetts",
-    "value": "hampden",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 46% Democratic and 54% Republican",
-    "value": "46-54",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This is the smallest town in Hampden County by population",
     "value": "smallest hampden county",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Hampden County, in western Massachusetts",
+    "value": "hampden",
     "review": false
    },
    {
@@ -20638,6 +20632,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,519 feet above sea level",
     "value": "1519",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 46% Democratic and 54% Republican",
+    "value": "46-54",
+    "review": false
    }
   ]
  },
@@ -20654,21 +20654,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Dukes County, in the Islands",
-    "value": "dukes",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 88% Democratic and 11% Republican",
-    "value": "88-11",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "From 1870 to 1997, this town was incorporated as Gay Head",
     "value": "gay head",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Dukes County, in the Islands",
+    "value": "dukes",
     "review": false
    },
    {
@@ -20700,6 +20694,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 98 feet above sea level",
     "value": "98",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 88% Democratic and 11% Republican",
+    "value": "88-11",
+    "review": false
    }
   ]
  },
@@ -20716,21 +20716,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Berkshire County, in western Massachusetts",
-    "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 71% Democratic and 26% Republican",
-    "value": "71-26",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Grover Cleveland, a U.S. President, is among the notable people associated with this place",
     "value": "grover cleveland",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Berkshire County, in western Massachusetts",
+    "value": "berkshire",
     "review": false
    },
    {
@@ -20762,6 +20756,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 902 feet above sea level",
     "value": "902",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 71% Democratic and 26% Republican",
+    "value": "71-26",
+    "review": false
    }
   ]
  },
@@ -20778,21 +20778,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Franklin County, in western Massachusetts",
-    "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 53% Democratic and 46% Republican",
-    "value": "53-46",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This town was once named 'Myrifield', from the Greek word for 'thousand'",
     "value": "myrifield",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Franklin County, in western Massachusetts",
+    "value": "franklin",
     "review": false
    },
    {
@@ -20824,6 +20818,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,467 feet above sea level",
     "value": "1467",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 53% Democratic and 46% Republican",
+    "value": "53-46",
+    "review": false
    }
   ]
  },
@@ -20840,21 +20840,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Hampshire County, in western Massachusetts",
-    "value": "hampshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 59% Democratic and 40% Republican",
-    "value": "59-40",
-    "review": false
-   },
-   {
     "type": "notable",
     "text": "Elijah Churchill, a Revolutionary War hero, is among the notable people associated with this place",
     "value": "elijah churchill",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Hampshire County, in western Massachusetts",
+    "value": "hampshire",
     "review": false
    },
    {
@@ -20886,6 +20880,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,677 feet above sea level",
     "value": "1677",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 59% Democratic and 40% Republican",
+    "value": "59-40",
+    "review": false
    }
   ]
  },
@@ -20902,21 +20902,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Franklin County, in western Massachusetts",
-    "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 62% Democratic and 35% Republican",
-    "value": "62-35",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This town was called the 'Hatfield Reserve' before its 1792 incorporation",
     "value": "hatfield reserve",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Franklin County, in western Massachusetts",
+    "value": "franklin",
     "review": false
    },
    {
@@ -20948,6 +20942,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,404 feet above sea level",
     "value": "1404",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 62% Democratic and 35% Republican",
+    "value": "62-35",
+    "review": false
    }
   ]
  },
@@ -20964,21 +20964,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Berkshire County, in western Massachusetts",
-    "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 57% Democratic and 40% Republican",
-    "value": "57-40",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "For a few years after 1916, this town cast the first vote in US presidential elections",
     "value": "first presidential vote",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Berkshire County, in western Massachusetts",
+    "value": "berkshire",
     "review": false
    },
    {
@@ -21010,6 +21004,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,257 feet above sea level",
     "value": "1257",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 57% Democratic and 40% Republican",
+    "value": "57-40",
+    "review": false
    }
   ]
  },
@@ -21026,22 +21026,16 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Berkshire County, in western Massachusetts",
-    "value": "berkshire",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 78% Democratic and 19% Republican",
-    "value": "78-19",
-    "review": false
-   },
-   {
     "type": "nickname",
     "text": "Locals know it as “The Town Among the Clouds”",
     "value": "the town among the clouds",
     "review": true
+   },
+   {
+    "type": "county",
+    "text": "Sits in Berkshire County, in western Massachusetts",
+    "value": "berkshire",
+    "review": false
    },
    {
     "type": "established",
@@ -21072,6 +21066,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,631 feet above sea level",
     "value": "1631",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 78% Democratic and 19% Republican",
+    "value": "78-19",
+    "review": false
    }
   ]
  },
@@ -21088,21 +21088,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Franklin County, in western Massachusetts",
-    "value": "franklin",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 36% Democratic and 59% Republican",
-    "value": "36-59",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This is the second-smallest town by population in Massachusetts",
     "value": "second-smallest in commonwealth",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Franklin County, in western Massachusetts",
+    "value": "franklin",
     "review": false
    },
    {
@@ -21134,6 +21128,12 @@ window.TOWN_QUIZ_DATA = [
     "text": "Sits about 1,903 feet above sea level",
     "value": "1903",
     "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 36% Democratic and 59% Republican",
+    "value": "36-59",
+    "review": false
    }
   ]
  },
@@ -21150,21 +21150,15 @@ window.TOWN_QUIZ_DATA = [
   "weak": false,
   "clues": [
    {
-    "type": "county",
-    "text": "Sits in Dukes County, in the Islands",
-    "value": "dukes",
-    "review": false
-   },
-   {
-    "type": "politics",
-    "text": "In the 2024 presidential election, this town voted roughly 76% Democratic and 22% Republican",
-    "value": "76-22",
-    "review": false
-   },
-   {
     "type": "essence",
     "text": "This is the least populous town in Massachusetts",
     "value": "least populous in massachusetts",
+    "review": false
+   },
+   {
+    "type": "county",
+    "text": "Sits in Dukes County, in the Islands",
+    "value": "dukes",
     "review": false
    },
    {
@@ -21183,6 +21177,12 @@ window.TOWN_QUIZ_DATA = [
     "type": "elevation",
     "text": "Sits about 85 feet above sea level",
     "value": "85",
+    "review": false
+   },
+   {
+    "type": "politics",
+    "text": "In the 2024 presidential election, this town voted roughly 76% Democratic and 22% Republican",
+    "value": "76-22",
     "review": false
    }
   ]

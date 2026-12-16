@@ -171,6 +171,24 @@ applies — a hook can't contain its town's name even inside a longer word
 drop 124 → 42; slot-3 front-loaded gems rise 218 → 300. With only 42 weak
 towns left (12%), the universal ladder is now the exception, not the rule.
 
+**Revision 13 (Dec 2026, playtest feedback):** Playtest direction: order the
+stack by how interesting and unique each clue is — lead with the genuinely
+unique aspects of each town and leave the dull, data-based clues for the
+end. Rev 13 flips the reveal ladder: `TYPE_ORDER` now runs interesting →
+dull. The round opens with the evocative tier (pop-culture ties, notable
+people, curated essence hooks, firsts, landmarks, nicknames, "home to" /
+birthplace, namesake and etymology stories, then county seats and demonyms),
+and the data rungs — county, founding year, population, age, income,
+elevation, and the 2024 vote share — close it out. 309 of 351 towns now
+open on a distinguishing clue; the 42 weak towns (no specific clue at all)
+still open on county. The rev-7 front-load hack — pulling one good clue up
+to slot 3 past the dry openers — is retired: the stack is natively
+interesting-first now, so slot 1 *is* the town's best clue. One knock-on
+effect to watch: the 5→1 scoring pays most for an early guess, and the
+early clues are now the *strongest* ones — early guesses are informed calls
+rather than gambles. If that inverts the risk/reward gradient too much, the
+scoring can be re-shaped in a later revision.
+
 ---
 
 ## 1. Concept
@@ -285,29 +303,30 @@ hand-verified and unflagged.
   distinct settlement years plus population and elevation. Concord's motto
   clue — "Quam Firma Res Concordia" — was itself caught by the name filter;
   Concord still clears the gate on years, population, elevation and county.
-- **The ladder is real, and its rungs are measured.** The early clues are
-  true of dozens of towns each — 60 share Worcester County, 54 share
-  Middlesex County — while years discriminate harder (165 distinct
-  incorporation years across 351 towns, though 1775 alone accounts for 35)
-  and elevations give 189 distinct values. Rev 6 sharpened population: the
-  old tier bands put 86 towns in one rung; the 2-significant-figure
-  approximations top out at 12 towns sharing a value (150 distinct values
-  across 351). Rev 7 put politics in slot 2: every town now carries its
-  2024 presidential vote share — interesting at any position, and sharp
-  (the clue value is the exact rounded D/R split, so only identical
-  splits share it). Rev 8 added age and income between population and
-  elevation (307 and 258 towns) and a curated NRHP landmark type (23 towns)
-  that can take the front-loaded slot 3. `namedFor`/`demonym`/`nickname`/`motto`/`homeOf` are
-  usually true of exactly one town. Guessing on clue 1 is a 1-in-3 coin
-  flip with extra steps; waiting for clue 8 is nearly knowing the answer.
-  That gradient is exactly what makes the 5→1 scoring honest.
+- **The ladder is real, and its rungs are measured.** Rev 13 flipped the
+  stack interesting-first, but the diagnostic gradient underneath is
+  unchanged: the data clues are still true of dozens of towns each — 60
+  share Worcester County, 54 share Middlesex County — while years
+  discriminate harder (165 distinct incorporation years across 351 towns,
+  though 1775 alone accounts for 35) and elevations give 189 distinct
+  values. Rev 6 sharpened population: the old tier bands put 86 towns in
+  one rung; the 2-significant-figure approximations top out at 12 towns
+  sharing a value (150 distinct values across 351). Rev 7's politics clue
+  (every town carries its 2024 presidential vote share — the value is the
+  exact rounded D/R split, so only identical splits share it) moved to the
+  bottom of the stack in rev 13. Rev 8 added age and income (307 and 258
+  towns) and a curated NRHP landmark type (23 towns). `namedFor`/`demonym`/
+  `nickname`/`motto`/`homeOf` are usually true of exactly one town — and
+  they now lead the round instead of trailing it. The 5→1 scoring still
+  pays for early guesses; rev 13 makes those early clues the *strongest*
+  ones, so an early guess is now an informed call rather than a coin flip.
 - **Honest caveat: a thin tail still rides the universal ladder.** 309
   of 351 towns (88%) now carry at least one *distinguishing* clue (county
   seat, namesake, demonym, nickname, motto, "home to", birthplace, plus the
   rev-3 firsts / college / pop-culture / etymology facts, the rev-8 curated
   NRHP landmark, the rev-10/11 curated notable people, and the rev-12
   curated essence one-liners). The other 42 rounds resolve on county →
-  politics → years → population → age → income → elevation — still
+  years → population → age → income → elevation → vote share — still
   diagnostic, just less flavorful. The curator flags those towns `weak` and
   the round sampler caps weak rounds at ≤4 per game. (Rev 6's name filter
   cost ~26 towns their sole distinguishing clue; rev 8's curated landmarks
